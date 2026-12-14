@@ -1,6 +1,6 @@
 {
  "edition": "06:00",
- "generated_at": "2026-12-13T05:55:06-03:00",
+ "generated_at": "2026-12-14T06:01:07-03:00",
  "hosts": {
   "M": "Andrés Ferreira",
   "F": "Laura Méndez"
@@ -13,7 +13,7 @@
    "lines": [
     {
      "h": "M",
-     "t": "Las 6 de la mañana en todo el país. Domingo 13 de diciembre. Radio CX20, el informativo.",
+     "t": "Las 6 de la mañana en todo el país. Lunes 14 de diciembre. Radio CX20, el informativo.",
      "hl": "Buenos días"
     },
     {
@@ -22,34 +22,30 @@
     },
     {
      "h": "F",
-     "t": "Montevideo y el área metropolitana, esta mañana: cielo nuboso a cubierto, con precipitaciones escasas y aisladas. Viento del noreste y del este, de 20 a 30 kilómetros por hora, con rachas de hasta 50. Para hoy, Inumet indica una mínima de 17 y una máxima de 28 grados.",
+     "t": "Montevideo, ahora: cielo cubierto, 21 grados y sensación térmica de 23. Humedad de 97 por ciento y viento del noreste, de 5 a 9 kilómetros por hora. Se esperan lluvias débiles en las próximas horas, según Meteored.",
      "hl": "Montevideo hoy"
     },
     {
      "h": "M",
-     "t": "Atención a la tarde y a la noche. Cielo cubierto, precipitaciones aisladas y baja probabilidad de tormentas en el área metropolitana. El mal tiempo llega primero al norte del país."
+     "t": "Para hoy, Inumet prevé en Montevideo y el área metropolitana una mañana cubierta, con neblinas y precipitaciones aisladas. Viento del noreste al sur, de 10 a 30 kilómetros por hora. La tarde seguirá cubierta, con precipitaciones escasas. Temperaturas de 19 a 27 grados."
     },
     {
      "h": "F",
-     "t": "Inumet mantiene una advertencia amarilla por tormentas fuertes, vigente desde las 5 y 40 de esta mañana.",
+     "t": "Los próximos tres días, según Meteored. Martes: mínima de 19 y máxima de 22 grados, con probabilidad de lluvia de 30 por ciento. Miércoles: de 19 a 22 grados. Jueves: de 19 a 27 grados.",
+     "hl": "Próximos días"
+    },
+    {
+     "h": "M",
+     "t": "El país en su conjunto tendrá hoy una jornada inestable, con cielo mayormente cubierto y temperaturas de 17 a 31 grados. Hay precipitaciones y tormentas, sobre todo en el norte y el oeste."
+    },
+    {
+     "h": "F",
+     "t": "Inumet mantiene una alerta amarilla por tormentas fuertes en seis departamentos, informó Montevideo Portal. Además rige un aviso a la población por tormentas muy fuertes y puntualmente severas, hasta esta mañana. Se esperan acumulados de 60 a 100 milímetros, con granizo y ráfagas muy fuertes.",
      "hl": "Alertas Inumet"
     },
     {
      "h": "M",
-     "t": "Además, emitió un aviso a la población por tormentas muy fuertes y puntualmente severas. Rige desde la tarde de hoy hasta la mañana del lunes."
-    },
-    {
-     "h": "F",
-     "t": "Se esperan acumulados de entre 60 y 100 milímetros. También ráfagas muy fuertes, granizo e intensa actividad eléctrica. La desmejora avanza del norte hacia el centro sur y el este."
-    },
-    {
-     "h": "M",
-     "t": "Lunes: cubierto, con neblinas y precipitaciones aisladas por la mañana. Escasas por la tarde. Mínima de 19, máxima de 27 grados.",
-     "hl": "Próximos días"
-    },
-    {
-     "h": "F",
-     "t": "Martes: cubierto a algo nuboso, con lluvias escasas. El viento rota al suroeste, con rachas de hasta 40. Mínima de 19, máxima de 25 grados. Hacia la tarde, el cielo se aclara."
+     "t": "Atención al conducir y al circular por zonas inundables. Seguimos con el informativo."
     }
    ]
   },
@@ -59,38 +55,57 @@
    "label": "Uruguay",
    "lines": [
     {
-     "h": "M",
-     "t": "Uruguay. La política sigue girando en torno a la ministra de Salud Pública, Cristina Lustemberg.",
-     "hl": "Caso Lustemberg"
-    },
-    {
      "h": "F",
-     "t": "El miércoles, la Asamblea General no aprobó la moción de censura. La votación terminó empatada, 65 a 65. Con el voto contrario del oficialismo, la censura no prosperó."
+     "t": "Uruguay. Comenzamos por la seguridad."
     },
     {
      "h": "M",
-     "t": "El cambio de posición de Cabildo Abierto fue decisivo. Ese partido había quedado afuera cuando la Cámara de Representantes aprobó tratar la moción."
+     "t": "Dos adolescentes de 14 años fueron asesinados y otras cuatro personas resultaron heridas en una balacera. Ocurrió en las inmediaciones de la plaza de Joaquín Suárez, en Canelones, informó el domingo la Policía.",
+     "hl": "Balacera en Canelones"
     },
     {
      "h": "F",
-     "t": "El caso nació de la interpelación por la situación de la anestesista Inés Miralles. Toda la oposición había calificado las explicaciones de la ministra como insuficientes."
+     "t": "Las víctimas murieron en la policlínica de la localidad. Entre los heridos hay un joven de menos de 21 años, internado en Pando en estado delicado. Según los primeros datos, los autores se movían en dos motos. Esa hipótesis aún no está confirmada."
     },
     {
      "h": "M",
-     "t": "Pero la oposición no da el tema por cerrado. Según El País, legisladores del Partido Nacional presentarán el 21 de diciembre una denuncia penal. Alcanza al presidente de ASSE, Álvaro Danza, y al subsecretario de Salud Pública, Leonel Briozzo."
+     "t": "La oposición cuestionó al gobierno por el caso. Habló de una seguridad pública que, dijo, está prendida fuego. Lo reportó Telenoche."
     },
     {
      "h": "F",
-     "t": "El diputado nacionalista Federico Casaretto, quien condujo la interpelación, también prevé citar a delegaciones sindicales a comisión."
+     "t": "En política, el miércoles la Asamblea General no censuró a la ministra de Salud Pública, Cristina Lustemberg. La sesión duró más de 4 horas y hubo 3 votaciones idénticas. Hacían falta 66 votos, recordó El País en su editorial del domingo.",
+     "hl": "Censura a Lustemberg"
     },
     {
      "h": "M",
-     "t": "En el Frente Amplio, diputados hablan de un circo mediático. Aun así, hacen autocrítica. Y consideran que la postura de Cabildo Abierto fue pragmática y coyuntural. El presidente Yamandú Orsi respaldó a la ministra en todo momento."
+     "t": "El presidente de la Cámara de Diputados, Rodrigo Goñi, criticó al gobierno. Dijo que el gobierno se equivocó. Lo publicó Montevideo Portal."
     },
     {
      "h": "F",
-     "t": "Otra noticia, desde Chuy. Según informó FM Gente, vecinos saquearon un depósito que se incendió, y se llevaron mercadería en camionetas. Es información de esta madrugada, sujeta a ampliación.",
-     "hl": "Incendio en Chuy"
+     "t": "Otro dato del Parlamento. En 2026 se presentaron 232 proyectos de ley y se aprobaron 17 leyes. La mayoría, del Poder Ejecutivo. Lo informó la diaria.",
+     "hl": "Balance parlamentario"
+    },
+    {
+     "h": "M",
+     "t": "Y el Frente Amplio reunió a su Agrupación Nacional de Gobierno. Busca trazar la estrategia para el resto del mandato, según Telenoche."
+    },
+    {
+     "h": "F",
+     "t": "Economía. El dólar cerró el viernes en 41 pesos con 53 centésimos, según El País. Subió por segunda semana consecutiva: cero coma sesenta y ocho por ciento en la semana.",
+     "hl": "Dólar y riesgo país"
+    },
+    {
+     "h": "M",
+     "t": "En lo que va del año, la divisa norteamericana sube 6 coma 33 por ciento. En el Banco República, 40 con 30 para la compra y 42 con 80 para la venta. El riesgo país cerró en 84 puntos básicos."
+    },
+    {
+     "h": "F",
+     "t": "El economista Aldo Lema advirtió en X que Brasil será más freno que impulso para la economía uruguaya durante 2027. Es el tema de su última columna.",
+     "hl": "Brasil y Uruguay"
+    },
+    {
+     "h": "M",
+     "t": "Seguimos con industria y telecomunicaciones."
     }
    ]
   },
@@ -100,51 +115,43 @@
    "label": "Industria y telecos",
    "lines": [
     {
+     "h": "F",
+     "t": "Industria y telecomunicaciones. Antel completó el jueves el despliegue de fibra óptica en todas las localidades del país con más de 500 habitantes.",
+     "hl": "Antel y la fibra"
+    },
+    {
      "h": "M",
-     "t": "Industria y telecomunicaciones. Empezamos por Uruguay.",
-     "hl": "Fibra de Antel"
+     "t": "El presidente de Antel, Alejandro Paz, habló de un hito. Dijo que Uruguay es el primer país de América con todos sus pueblos de más de 500 habitantes conectados por fibra. Lo informó la diaria."
     },
     {
      "h": "F",
-     "t": "Antel completó el despliegue de fibra óptica hasta el hogar en todas las localidades del país con más de 500 habitantes."
+     "t": "El acto fue en Capilla del Sauce, en Florida. Paz subrayó que un vecino del pueblo tendrá la misma velocidad y el mismo precio que quien vive en el mejor barrio de Montevideo. La próxima semana, personal comercial de Antel viajará a la localidad para ayudar con las conexiones."
     },
     {
      "h": "M",
-     "t": "El cierre de esta etapa fue en Capilla del Sauce, en Florida. Allí ya se habilitan los primeros servicios. También terminaron las obras en Gallinal, en Paysandú, en Garibaldi, en Salto, y en Lagos del Norte, en Rivera."
+     "t": "Brasil. La Anatel negó el miércoles dos pedidos de Telefônica Brasil, la dueña de Vivo. La empresa quería suspender los efectos de nuevas reglas del sector.",
+     "hl": "Anatel contra Vivo"
     },
     {
      "h": "F",
-     "t": "Ojo con el detalle. En esas tres localidades, la contratación se habilitaría en un plazo de 15 días. Terminar la infraestructura no es lo mismo que tener disponibilidad comercial."
+     "t": "Una de las normas obliga al roaming en rutas. Permite usar la red de otra operadora donde la propia no tiene cobertura. La otra actualiza el uso del espectro. Ambas siguen vigentes mientras se analizan los recursos, informó Canaltech."
     },
     {
      "h": "M",
-     "t": "En esa red ya están conectados centros CAIF, escuelas, liceos y policlínicas. En junio, la fibra había llegado a todas las localidades con más de 1.000 habitantes."
+     "t": "La Anatel dio un plazo de 240 días para que las operadoras se adapten al roaming rodoviario."
     },
     {
      "h": "F",
-     "t": "Ahora, Brasil. La Anatel mantuvo esta semana sus reglas contra el fraude por mensajes de texto. Rechazó un pedido de la operadora Vivo.",
-     "hl": "Anatel y Vivo"
+     "t": "Inflación en Brasil. El analista Dan Kawa informó que el IPCA de noviembre subió cero coma treinta y seis por ciento, algo por debajo de lo esperado. Pero el núcleo de servicios aceleró a 5 coma 41 por ciento en 12 meses.",
+     "hl": "Inflación brasileña"
     },
     {
      "h": "M",
-     "t": "El presidente interino, Alexandre Freire, firmó el despacho el viernes. Es la cuarta negativa de la semana a pedidos de la empresa de suspender medidas de la agencia, informó Teletime."
+     "t": "Esta semana, el mercado brasileño espera además el acta del Copom, para entender el rumbo de los intereses en 2027, según Exame y Jovem Pan."
     },
     {
      "h": "F",
-     "t": "Las reglas crean un directorio centralizado de códigos cortos. Se bloquean los envíos asociados a códigos no registrados. Vivo cuestionaba cómo se reparten las responsabilidades en la cadena. La Anatel dijo que no se demostró un riesgo concreto de daño irreversible."
-    },
-    {
-     "h": "M",
-     "t": "Las otras tres negativas fueron sobre roaming en carreteras, transferencia de espectro e Internet de las Cosas. El fondo del asunto lo analizará luego el Consejo Directivo."
-    },
-    {
-     "h": "F",
-     "t": "Y en el plano macroeconómico brasileño. El Banco Central mantuvo la tasa Selic en 13 coma 75 por ciento, por segunda vez consecutiva.",
-     "hl": "Selic sin cambios"
-    },
-    {
-     "h": "M",
-     "t": "Fue la última reunión del Copom de 2026. El comunicado elevó la proyección de inflación, según la prensa brasileña. Los economistas esperan una Selic estable por un tiempo, con actividad débil e inflación alta."
+     "t": "Pasamos a economía y geopolítica."
     }
    ]
   },
@@ -154,65 +161,49 @@
    "label": "Economía y geopolítica",
    "lines": [
     {
-     "h": "F",
-     "t": "Economía y geopolítica. Primero, los mercados.",
-     "hl": "Wall Street"
-    },
-    {
      "h": "M",
-     "t": "Wall Street cerró el viernes en terreno mixto, tras un jueves negro. El Dow Jones bajó cero coma 31 por ciento, hasta 48.993 puntos. El S&P 500 subió cero coma 28. El Nasdaq avanzó uno coma 09 por ciento."
-    },
-    {
-     "h": "F",
-     "t": "En la semana, el Dow y el S&P 500 perdieron cerca de 3 por ciento. El Nasdaq, 2. Pesaron las dudas sobre el negocio de la inteligencia artificial y un dato de inflación más alto."
-    },
-    {
-     "h": "M",
-     "t": "La Reserva Federal subió el miércoles las tasas un cuarto de punto, a un rango de 4 a 4 coma 25 por ciento. Es la segunda suba del año. El presidente Donald Trump la criticó, informó EFE."
-    },
-    {
-     "h": "F",
-     "t": "Ahora, Europa. España logró aplazar a enero la negociación del presupuesto de la Unión Europea.",
-     "hl": "Presupuesto europeo"
-    },
-    {
-     "h": "M",
-     "t": "El presidente del Consejo Europeo, António Costa, aceptó la propuesta del presidente del Gobierno español, Pedro Sánchez. Sánchez pidió esperar a que haya un gobierno con plenas funciones. Se barajan el 14 y 15 de enero."
-    },
-    {
-     "h": "F",
-     "t": "Sánchez y el líder del Partido Popular, Alberto Núñez Feijóo, trasladaron a Bruselas sus diferencias. El debate presupuestario europeo queda para el nuevo año."
-    },
-    {
-     "h": "M",
-     "t": "Serbia. Una serie de explosiones destruyó la madrugada del sábado la fábrica estatal Prva Iskra Namenska, en Baric, a 30 kilómetros de Belgrado.",
-     "hl": "Explosión en Serbia"
-    },
-    {
-     "h": "F",
-     "t": "Las autoridades hablan de al menos 11 muertos, entre ellos un bombero, y más de 1.600 heridos. Se declaró el estado de excepción en Obrenovac. El Gobierno no descarta un sabotaje."
-    },
-    {
-     "h": "M",
-     "t": "La presidenta de la Comisión Europea, Ursula von der Leyen, ofreció toda la ayuda necesaria. Los expertos piden vigilar una posible contaminación del río Sava."
-    },
-    {
-     "h": "F",
-     "t": "Estados Unidos. Comienza mañana, en Miami, la cumbre del G20. Pekín confirmó que el presidente Xi Jinping asistirá.",
+     "t": "Economía y geopolítica. Comienza hoy en Miami la cumbre del G20, presidida por Donald Trump. No se esperan grandes acuerdos, según RTVE.",
      "hl": "Cumbre del G20"
     },
     {
+     "h": "F",
+     "t": "El presidente chino, Xi Jinping, asiste en persona. Tendrá su cuarta reunión del año con Trump. Vladímir Putin participará por videoconferencia. Y no fue invitado el ucraniano Volodímir Zelenski."
+    },
+    {
      "h": "M",
-     "t": "Según El País, Washington busca cena privada con Xi, un cara a cara con el presidente turco Erdogan y un acuerdo comercial con Vietnam e India. Pekín no precisó si se prorrogará la tregua comercial con Estados Unidos."
+     "t": "Entre los temas, el comercio, las cadenas de suministro, la inteligencia artificial y la guerra de Ucrania. Un diplomático dijo a Reuters que el objetivo de la mayoría es evitar cualquier erupción. España está invitada y la representa el ministro de Economía en funciones, Carlos Cuerpo."
     },
     {
      "h": "F",
-     "t": "Y sobre Cuba. Trump dijo anoche que no contempla una acción militar inminente. Pero advirtió que algo sucederá en un futuro no muy lejano.",
-     "hl": "Trump y Cuba"
+     "t": "Para Alemania, la sede es incómoda. DW la describe como una provocación para el canciller Friedrich Merz.",
+     "hl": "Merz y el G20"
     },
     {
      "h": "M",
-     "t": "El presidente cubano, Miguel Díaz-Canel, respondió que ninguna fuerza del mundo podrá vencerlos. Pero insistió en la vía del diálogo."
+     "t": "España. El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027, informó El País. El incremento previsto es de 3 coma 5 por ciento, tras una inflación de 4 coma 1 por ciento en noviembre.",
+     "hl": "Pensiones en España"
+    },
+    {
+     "h": "F",
+     "t": "Energía. BP acordó vender su negocio en el Mar del Norte británico a Serica Energy. La operación vale hasta 3.600 millones de dólares, entre pagos base y contingentes. Es el fin de más de 60 años de presencia, según la BBC.",
+     "hl": "BP deja el Mar del Norte"
+    },
+    {
+     "h": "M",
+     "t": "Mercados. El analista Dan Kawa resume que los activos de riesgo arrancan la semana con tono más positivo, pero sin impulso claro.",
+     "hl": "Mercados"
+    },
+    {
+     "h": "F",
+     "t": "Recuerda que la Reserva Federal subió la tasa 25 puntos básicos y señaló dos alzas más en 2027. El rendimiento del bono del Tesoro a 10 años cayó 12 puntos básicos en la semana."
+    },
+    {
+     "h": "M",
+     "t": "El estratega Michael Hartnett, del Bank of America, mantiene una visión cautelosa. Cree que el mercado subestima el riesgo de un aterrizaje forzoso de la economía estadounidense y de una crisis de crédito en el sector de inteligencia artificial."
+    },
+    {
+     "h": "F",
+     "t": "Y un cierre de color. A continuación, la noticia de la mañana."
     }
    ]
   },
@@ -222,93 +213,133 @@
    "label": "Noticia de color",
    "lines": [
     {
-     "h": "F",
-     "t": "Cerramos con una noticia de color. Es de hace dos semanas, pero vale la pena.",
-     "hl": "Colibrí récord"
-    },
-    {
      "h": "M",
-     "t": "National Geographic recopiló las buenas noticias de la semana. Una de ellas: un colibrí de apenas 3 gramos recorrió 6.526 kilómetros, de Alabama a Alaska, en solo 38 días."
+     "t": "Un fósil de Nueva Zelanda está cambiando la historia de los delfines.",
+     "hl": "Fósil de delfín"
     },
     {
      "h": "F",
-     "t": "Los investigadores lo siguieron con un transmisor solar diminuto. Pesa 60 miligramos, como un grano de arroz, y emite señales Bluetooth que captan teléfonos cercanos. Así no hizo falta recapturar al ave."
+     "t": "Fue hallado en Kahurangi Point, en la costa noroccidental de la Isla Sur, en 2022. Cuatro años después, un equipo internacional dirigido por el paleontólogo Felix Marx identificó una nueva especie. Se llama Olympicetus kahurangi."
     },
     {
      "h": "M",
-     "t": "La misma recopilación recoge que la Gran Barrera de Coral recuperó 12 especies que se creían desaparecidas."
+     "t": "Vivió hace entre 26 y 30 millones de años. Es el miembro más antiguo de su grupo hallado en el hemisferio sur. El estudio se presentó en la revista Current Biology, según Gizmodo."
     },
     {
      "h": "F",
-     "t": "Eso fue el informativo de las 6 de la mañana de Radio CX20. Volvemos con más información."
+     "t": "El hallazgo sugiere que los primeros cetáceos dentados estaban más extendidos de lo que se creía. Y abre preguntas sobre el origen de la ecolocalización, la capacidad de los delfines modernos para orientarse con sonidos."
     },
     {
      "h": "M",
-     "t": "Gracias por acompañarnos. Que tengan un buen domingo, y lleven paraguas esta tarde."
+     "t": "Así cerramos esta edición de las 6. Soy Andrés Ferreira."
+    },
+    {
+     "h": "F",
+     "t": "Y yo, Laura Méndez. Gracias por acompañarnos. Que tengan un buen lunes."
+    },
+    {
+     "h": "M",
+     "t": "Radio CX20, el informativo. Hasta la próxima edición."
     }
    ]
   }
  ],
  "sources": [
   {
-   "title": "Inumet: pronóstico",
-   "url": "https://www.inumet.gub.uy/pronostico"
+   "title": "Meteored: Tiempo en Montevideo",
+   "url": "https://www.meteored.com.uy/tiempo-en_Montevideo-America+Sur-Uruguay-Montevideo-SUMU-1-13027.html"
   },
   {
-   "title": "Inumet en X: advertencia amarilla por tormentas fuertes",
-   "url": "https://x.com/Inumet_/status/2132034263822274804"
+   "title": "El País: pronóstico para el lunes 14 según Inumet (vía iNoticias)",
+   "url": "https://inoticias.cl/el-pronostico-para-el-lunes-14-de-diciembre-de-2026-como-estara-el-tiempo-en-cada-zona-del-pais-segun-inumet"
   },
   {
-   "title": "Teledoce: Inumet advierte por tormentas muy fuertes",
-   "url": "https://www.teledoce.com/telemundo/nacionales/inumet-advierte-por-tormentas-muy-fuertes-y-algunas-severas-desde-el-domingo-se-esperan-lluvias-de-hasta-100-milimetros/"
+   "title": "Telenoche: Inumet advirtió por tormentas muy fuertes",
+   "url": "https://www.telenoche.com.uy/nacionales/inumet-advirtio-tormentas-muy-fuertes-y-puntualmente-severas-este-domingo-n5408534"
   },
   {
-   "title": "la diaria: Censura a Lustemberg",
-   "url": "https://ladiaria.com.uy/politica/articulo/2026/12/censura-a-lustemberg-la-oposicion-anuncia-acciones-penales-diputados-del-fa-critican-circo-pero-hacen-autocritica/"
+   "title": "Montevideo Portal: Inumet mantiene alerta amarilla",
+   "url": "https://www.montevideo.com.uy/Noticias/Inumet-mantiene-alerta-amarilla-por-tormentas-fuertes-en-seis-departamentos-del-pais-uc985396"
   },
   {
-   "title": "FM Gente en X: saqueo en Chuy",
-   "url": "https://x.com/fmgenteradio/status/2131995218576560528"
+   "title": "El Observador: balacera en Joaquín Suárez",
+   "url": "https://www.elobservador.com.uy/nacional/dos-adolescentes-14-anos-fueron-asesinados-y-cuatro-personas-resultaron-heridas-una-balacera-joaquin-suarez-n6067075"
   },
   {
-   "title": "TeleSemana: Antel completó fibra óptica",
-   "url": "https://www.telesemana.com/blog/2026/12/10/uruguay-antel-completo-el-despliegue-de-fibra-optica-en-las-localidades-con-mas-de-500-habitantes/"
+   "title": "Telenoche: oposición cuestionó al gobierno tras el doble homicidio",
+   "url": "https://www.telenoche.com.uy/sociedad/oposicion-cuestiono-al-gobierno-el-doble-homicidio-joaquin-suarez-la-seguridad-publica-esta-prendida-fuego-n5408538"
   },
   {
-   "title": "Teletime: Anatel nega pedido da Vivo",
-   "url": "https://teletime.com.br/11/12/2026/sms-vivo-anatel/"
+   "title": "El País: Pase lo que pase (editorial)",
+   "url": "https://www.elpais.com.uy/opinion/editorial/pase-lo-que-pase"
   },
   {
-   "title": "Folha: Copom mantém Selic",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/banco-central-mantem-selic-em-1375-pela-segunda-vez-seguida-no-ultimo-encontro-de-2026.shtml"
+   "title": "Montevideo Portal: Rodrigo Goñi",
+   "url": "https://www.montevideo.com.uy/Noticias/Rodrigo-Goni--El-gobierno-se-equivoco-y-el-presidente-Orsi-se-dejo-arrastrar--uc985190"
   },
   {
-   "title": "Infobae/EFE: Wall Street",
-   "url": "https://www.infobae.com/america/agencias/2026/12/11/wall-street-termina-en-terreno-mixto-una-semana-marcada-de-nuevo-por-el-sector-de-la-ia/"
+   "title": "la diaria: productividad parlamentaria 2026",
+   "url": "https://ladiaria.com.uy/politica/articulo/2026/12/productividad-parlamentaria-en-2026-se-presentaron-232-proyectos-y-se-aprobaron-17-leyes-en-su-mayoria-del-poder-ejecutivo/"
   },
   {
-   "title": "El País: Sánchez aplaza presupuesto europeo",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html"
+   "title": "Telenoche: Frente Amplio y estrategia del mandato",
+   "url": "https://www.telenoche.com.uy/nacionales/el-frente-amplio-reunio-su-agrupacion-nacional-gobierno-trazar-la-estrategia-del-resto-del-mandato-n5408516"
   },
   {
-   "title": "El País: Serbia",
-   "url": "https://elpais.com/expres/2026-12-13/lo-que-se-sabe-del-accidente-en-la-fabrica-de-explosivos-de-serbia-que-ha-provocado-al-menos-11-muertos-y-mas-de-1600-heridos.html"
+   "title": "El País: el dólar en Uruguay",
+   "url": "https://www.elpais.com.uy/negocios/noticias/el-dolar-en-uruguay-aumento-por-segunda-semana-consecutiva-y-se-negocia-en-torno-a-los-41-50"
   },
   {
-   "title": "El País: objetivos de Trump para el G20",
-   "url": "https://elpais.com/us/2026-12-12/los-objetivos-de-trump-para-el-g-20-cena-privada-con-xi-jinping-cara-a-cara-con-erdogan-y-acuerdo-comercial-con-vietnam-e-india.html"
+   "title": "Aldo Lema en X: Brasil y la economía uruguaya",
+   "url": "https://x.com/AldoLema_uy/status/2132399439872487730"
   },
   {
-   "title": "El País: Trump y Cuba",
-   "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html"
+   "title": "la diaria: Antel y la fibra óptica",
+   "url": "https://ladiaria.com.uy/politica/articulo/2026/12/antel-completo-la-instalacion-de-fibra-optica-en-todas-las-localidades-del-pais-con-mas-de-500-habitantes/"
   },
   {
-   "title": "El País: Díaz-Canel",
-   "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html"
+   "title": "Canaltech: Anatel dice no a Vivo",
+   "url": "https://canaltech.com.br/telecom/anatel-diz-nao-a-vivo-em-disputa-que-pode-mudar-internet-nas-estradas/"
   },
   {
-   "title": "National Geographic: buenas noticias de la semana",
-   "url": "https://www.nationalgeographic.com.es/ciencia/buenas-noticias-semana-segun-national-geographic-colibri-recorre-6500-kilometros-y-otros-descubrimientos-extraordinarios_29981"
+   "title": "Dan Kawa en X: IPCA de noviembre",
+   "url": "https://x.com/DanKawa2/status/2132395672431128891"
+  },
+  {
+   "title": "Dan Kawa en X: escenario económico 14Dez26",
+   "url": "https://x.com/DanKawa2/status/2132395654991188053"
+  },
+  {
+   "title": "Exame en X: semana de mercado y Copom",
+   "url": "https://x.com/exame/status/2132393540453838981"
+  },
+  {
+   "title": "RTVE: cumbre del G20 en Miami",
+   "url": "https://www.rtve.es/noticias/20261214/cumbre-g20-miami-trump-xi-ia-economia/17355941.shtml"
+  },
+  {
+   "title": "DW: la cumbre del G20 y Merz",
+   "url": "https://www.dw.com/es/la-cumbre-del-g20-en-miami-es-una-provocaci%C3%B3n-para-friedrich-merz/a-80204845"
+  },
+  {
+   "title": "El País en X: pensiones 2027",
+   "url": "https://x.com/el_pais/status/2132400134604354000"
+  },
+  {
+   "title": "El País: las pensiones subirán un 3,5% en 2027",
+   "url": "https://elpais.com/economia/2026-11-27/las-pensiones-subiran-un-35-en-2027.html"
+  },
+  {
+   "title": "BBC: BP deja el Mar del Norte",
+   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o"
+  },
+  {
+   "title": "BP: venta a Serica Energy",
+   "url": "https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy"
+  },
+  {
+   "title": "Gizmodo: fósil de 30 millones de años y los delfines",
+   "url": "https://es.gizmodo.com/evolucion-delfines-fosil-nueva-zelanda-origen-ecolocalizacion-2000277748"
   }
  ]
 }
