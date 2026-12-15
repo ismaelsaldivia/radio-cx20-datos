@@ -1,6 +1,6 @@
 {
  "edition": "06:00",
- "generated_at": "2026-12-14T06:01:07-03:00",
+ "generated_at": "2026-12-15T05:52:45-03:00",
  "hosts": {
   "M": "Andrés Ferreira",
   "F": "Laura Méndez"
@@ -13,7 +13,7 @@
    "lines": [
     {
      "h": "M",
-     "t": "Las 6 de la mañana en todo el país. Lunes 14 de diciembre. Radio CX20, el informativo.",
+     "t": "Las 6 de la mañana en todo el país. Martes 15 de diciembre. Radio CX20, el informativo.",
      "hl": "Buenos días"
     },
     {
@@ -21,31 +21,26 @@
      "t": "Buenos días. Comenzamos con el tiempo."
     },
     {
+     "h": "M",
+     "t": "Según el último pronóstico de Inumet, actualizado a la una y 47 de la madrugada, hoy martes la mañana será nubosa, con precipitaciones y tormentas. Mejorando hacia el mediodía, con neblinas.",
+     "hl": "Pronóstico de hoy"
+    },
+    {
      "h": "F",
-     "t": "Montevideo, ahora: cielo cubierto, 21 grados y sensación térmica de 23. Humedad de 97 por ciento y viento del noreste, de 5 a 9 kilómetros por hora. Se esperan lluvias débiles en las próximas horas, según Meteored.",
-     "hl": "Montevideo hoy"
+     "t": "La tarde y la noche, claras o algo nubosas. Viento del sudoeste, de 10 a 30 kilómetros por hora, con ráfagas de hasta 40. Temperaturas de 19 a 25 grados."
     },
     {
      "h": "M",
-     "t": "Para hoy, Inumet prevé en Montevideo y el área metropolitana una mañana cubierta, con neblinas y precipitaciones aisladas. Viento del noreste al sur, de 10 a 30 kilómetros por hora. La tarde seguirá cubierta, con precipitaciones escasas. Temperaturas de 19 a 27 grados."
-    },
-    {
-     "h": "F",
-     "t": "Los próximos tres días, según Meteored. Martes: mínima de 19 y máxima de 22 grados, con probabilidad de lluvia de 30 por ciento. Miércoles: de 19 a 22 grados. Jueves: de 19 a 27 grados.",
+     "t": "Miércoles 16: mínima de 17 y máxima de 27 grados. Cielo claro o algo nuboso, con nieblas y neblinas en la mañana. Viento de 10 a 20 kilómetros por hora.",
      "hl": "Próximos días"
     },
     {
-     "h": "M",
-     "t": "El país en su conjunto tendrá hoy una jornada inestable, con cielo mayormente cubierto y temperaturas de 17 a 31 grados. Hay precipitaciones y tormentas, sobre todo en el norte y el oeste."
-    },
-    {
      "h": "F",
-     "t": "Inumet mantiene una alerta amarilla por tormentas fuertes en seis departamentos, informó Montevideo Portal. Además rige un aviso a la población por tormentas muy fuertes y puntualmente severas, hasta esta mañana. Se esperan acumulados de 60 a 100 milímetros, con granizo y ráfagas muy fuertes.",
-     "hl": "Alertas Inumet"
+     "t": "Jueves 17: se espera calor. Mínima de 15 y máxima de 31 grados. Por la tarde aumenta la nubosidad, con precipitaciones y probables tormentas."
     },
     {
      "h": "M",
-     "t": "Atención al conducir y al circular por zonas inundables. Seguimos con el informativo."
+     "t": "Atención en la ruta por neblinas y lluvias en las primeras horas. Seguimos con el informativo."
     }
    ]
   },
@@ -60,52 +55,51 @@
     },
     {
      "h": "M",
-     "t": "Dos adolescentes de 14 años fueron asesinados y otras cuatro personas resultaron heridas en una balacera. Ocurrió en las inmediaciones de la plaza de Joaquín Suárez, en Canelones, informó el domingo la Policía.",
-     "hl": "Balacera en Canelones"
+     "t": "La oposición cuestiona la política de seguridad del gobierno. Dirigentes de la Coalición Republicana hablan de un Estado fallido. Dijeron que el país está prendido fuego, informó Ámbito.",
+     "hl": "Seguridad en debate"
     },
     {
      "h": "F",
-     "t": "Las víctimas murieron en la policlínica de la localidad. Entre los heridos hay un joven de menos de 21 años, internado en Pando en estado delicado. Según los primeros datos, los autores se movían en dos motos. Esa hipótesis aún no está confirmada."
+     "t": "El detonante fue el homicidio de dos adolescentes de 14 años en Joaquín Suárez, Canelones, el domingo de madrugada. La oposición anunció que convocará al ministro del Interior en régimen de Comisión Permanente."
     },
     {
      "h": "M",
-     "t": "La oposición cuestionó al gobierno por el caso. Habló de una seguridad pública que, dijo, está prendida fuego. Lo reportó Telenoche."
+     "t": "Carlos Negro respondió que el ministerio, dijo, responde con trabajo. Afirmó que la investigación continúa. Y prometió: los resultados se van a dar. Lo recogió la diaria."
     },
     {
      "h": "F",
-     "t": "En política, el miércoles la Asamblea General no censuró a la ministra de Salud Pública, Cristina Lustemberg. La sesión duró más de 4 horas y hubo 3 votaciones idénticas. Hacían falta 66 votos, recordó El País en su editorial del domingo.",
-     "hl": "Censura a Lustemberg"
+     "t": "Negro agregó que habló con el presidente Yamandú Orsi el domingo. Y que resolvió convocar al comando de la Policía. Según dijo, Orsi está preocupado y ocupado por la situación."
     },
     {
      "h": "M",
-     "t": "El presidente de la Cámara de Diputados, Rodrigo Goñi, criticó al gobierno. Dijo que el gobierno se equivocó. Lo publicó Montevideo Portal."
+     "t": "Otro tema político. Una encuesta de Factum, difundida el lunes, mide la imagen del presidente Orsi. Un 52 por ciento desaprueba su gestión. Un 26 por ciento la aprueba.",
+     "hl": "Encuesta Factum"
     },
     {
      "h": "F",
-     "t": "Otro dato del Parlamento. En 2026 se presentaron 232 proyectos de ley y se aprobaron 17 leyes. La mayoría, del Poder Ejecutivo. Lo informó la diaria.",
-     "hl": "Balance parlamentario"
+     "t": "La consultora habla de una fase de estabilización. El saldo sigue negativo, de menos 26 puntos. Es igual al bimestre anterior. Y seis puntos menos negativo que el punto más bajo, a mediados de año."
     },
     {
      "h": "M",
-     "t": "Y el Frente Amplio reunió a su Agrupación Nacional de Gobierno. Busca trazar la estrategia para el resto del mandato, según Telenoche."
+     "t": "En el plano regional, Orsi participó en Tarija, Bolivia, de una cumbre de Urupabol. Es el bloque de Uruguay, Paraguay y Bolivia.",
+     "hl": "Cumbre Urupabol"
     },
     {
      "h": "F",
-     "t": "Economía. El dólar cerró el viernes en 41 pesos con 53 centésimos, según El País. Subió por segunda semana consecutiva: cero coma sesenta y ocho por ciento en la semana.",
-     "hl": "Dólar y riesgo país"
+     "t": "Propuso modernizar el mecanismo y fortalecer la Hidrovía Paraguay-Paraná. También articular los sistemas portuarios de los tres países. La declaración final fija compromisos en ese sentido, informó Diario La R."
     },
     {
      "h": "M",
-     "t": "En lo que va del año, la divisa norteamericana sube 6 coma 33 por ciento. En el Banco República, 40 con 30 para la compra y 42 con 80 para la venta. El riesgo país cerró en 84 puntos básicos."
+     "t": "Lo acompañaron la ministra Lucía Etcheverry y el canciller Mario Lubetkin. Paraguay estuvo representado por su vicepresidente, por una emergencia por temporales en ese país."
     },
     {
      "h": "F",
-     "t": "El economista Aldo Lema advirtió en X que Brasil será más freno que impulso para la economía uruguaya durante 2027. Es el tema de su última columna.",
-     "hl": "Brasil y Uruguay"
+     "t": "En la economía, el dólar. La divisa estadounidense alcanzó el viernes 4 de diciembre su nivel más alto desde junio del año pasado, por encima de 41 pesos. Es un dato que publicó la diaria el 7 de diciembre.",
+     "hl": "Dólar en alza"
     },
     {
      "h": "M",
-     "t": "Seguimos con industria y telecomunicaciones."
+     "t": "En lo que va de 2026 sube un 5 coma 6 por ciento. La causa principal es global. Se espera que la Reserva Federal suba tasas en diciembre y también en 2027. Eso fortalece al dólar frente a las monedas emergentes."
     }
    ]
   },
@@ -116,42 +110,21 @@
    "lines": [
     {
      "h": "F",
-     "t": "Industria y telecomunicaciones. Antel completó el jueves el despliegue de fibra óptica en todas las localidades del país con más de 500 habitantes.",
-     "hl": "Antel y la fibra"
+     "t": "Industria y telecomunicaciones. Vamos a Brasil."
     },
     {
      "h": "M",
-     "t": "El presidente de Antel, Alejandro Paz, habló de un hito. Dijo que Uruguay es el primer país de América con todos sus pueblos de más de 500 habitantes conectados por fibra. Lo informó la diaria."
+     "t": "La agencia reguladora Anatel negó dos pedidos de Telefônica Brasil, la dueña de Vivo. La empresa buscaba suspender nuevas reglas del sector. Fue el miércoles 9 de diciembre.",
+     "hl": "Anatel y Vivo"
     },
     {
      "h": "F",
-     "t": "El acto fue en Capilla del Sauce, en Florida. Paz subrayó que un vecino del pueblo tendrá la misma velocidad y el mismo precio que quien vive en el mejor barrio de Montevideo. La próxima semana, personal comercial de Antel viajará a la localidad para ayudar con las conexiones."
+     "t": "Una de las reglas obliga al roaming en rutas. Es decir, usar la red de otra operadora donde la propia no tiene cobertura. La otra regula el uso del espectro. Ambas siguen vigentes mientras se resuelven los recursos de la empresa, informó Canaltech."
     },
     {
      "h": "M",
-     "t": "Brasil. La Anatel negó el miércoles dos pedidos de Telefônica Brasil, la dueña de Vivo. La empresa quería suspender los efectos de nuevas reglas del sector.",
-     "hl": "Anatel contra Vivo"
-    },
-    {
-     "h": "F",
-     "t": "Una de las normas obliga al roaming en rutas. Permite usar la red de otra operadora donde la propia no tiene cobertura. La otra actualiza el uso del espectro. Ambas siguen vigentes mientras se analizan los recursos, informó Canaltech."
-    },
-    {
-     "h": "M",
-     "t": "La Anatel dio un plazo de 240 días para que las operadoras se adapten al roaming rodoviario."
-    },
-    {
-     "h": "F",
-     "t": "Inflación en Brasil. El analista Dan Kawa informó que el IPCA de noviembre subió cero coma treinta y seis por ciento, algo por debajo de lo esperado. Pero el núcleo de servicios aceleró a 5 coma 41 por ciento en 12 meses.",
-     "hl": "Inflación brasileña"
-    },
-    {
-     "h": "M",
-     "t": "Esta semana, el mercado brasileño espera además el acta del Copom, para entender el rumbo de los intereses en 2027, según Exame y Jovem Pan."
-    },
-    {
-     "h": "F",
-     "t": "Pasamos a economía y geopolítica."
+     "t": "Y la norma de roaming ya rige en general. Desde diciembre, los usuarios móviles pueden usar de forma automática la red de otra operadora donde no hay cobertura. Se prioriza a ciudades de menos de 30 mil habitantes, según TechTudo.",
+     "hl": "Roaming en Brasil"
     }
    ]
   },
@@ -161,49 +134,53 @@
    "label": "Economía y geopolítica",
    "lines": [
     {
+     "h": "F",
+     "t": "Economía y geopolítica. Vamos al G20 en Miami."
+    },
+    {
      "h": "M",
-     "t": "Economía y geopolítica. Comienza hoy en Miami la cumbre del G20, presidida por Donald Trump. No se esperan grandes acuerdos, según RTVE.",
-     "hl": "Cumbre del G20"
+     "t": "Donald Trump recibirá hoy al presidente chino, Xi Jinping, para conversaciones comerciales y una cena privada. Es su cuarto encuentro este año. Lo informó Reuters.",
+     "hl": "Trump y Xi"
     },
     {
      "h": "F",
-     "t": "El presidente chino, Xi Jinping, asiste en persona. Tendrá su cuarta reunión del año con Trump. Vladímir Putin participará por videoconferencia. Y no fue invitado el ucraniano Volodímir Zelenski."
+     "t": "La tregua comercial entre ambas potencias vence el 10 de enero. Trump pronosticó que se prorrogará. Pero crecen las tensiones por tecnología, controles de exportación y seguridad nacional."
     },
     {
      "h": "M",
-     "t": "Entre los temas, el comercio, las cadenas de suministro, la inteligencia artificial y la guerra de Ucrania. Un diplomático dijo a Reuters que el objetivo de la mayoría es evitar cualquier erupción. España está invitada y la representa el ministro de Economía en funciones, Carlos Cuerpo."
+     "t": "El analista Josh Lipsky, del Atlantic Council, dijo que hay que ver si pueden prolongarla más allá del comienzo del invierno. Y advirtió que volver a los aranceles del punto más alto sacudiría a los mercados."
     },
     {
      "h": "F",
-     "t": "Para Alemania, la sede es incómoda. DW la describe como una provocación para el canciller Friedrich Merz.",
-     "hl": "Merz y el G20"
+     "t": "En la cumbre, Vladimir Putin intervino por videoconferencia para defender su posición sobre Ucrania. Volodímir Zelenski no fue invitado. Europa observa cómo se negocia el nuevo equilibrio, sin garantías de ser escuchada, según El Debate.",
+     "hl": "Europa al margen"
     },
     {
      "h": "M",
-     "t": "España. El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027, informó El País. El incremento previsto es de 3 coma 5 por ciento, tras una inflación de 4 coma 1 por ciento en noviembre.",
-     "hl": "Pensiones en España"
+     "t": "Sobre la inteligencia artificial, EFE informa que, tras casi tres meses de diálogo, Pekín y Washington no logran avances. Y suman nuevas tensiones tecnológicas.",
+     "hl": "IA entre potencias"
     },
     {
      "h": "F",
-     "t": "Energía. BP acordó vender su negocio en el Mar del Norte británico a Serica Energy. La operación vale hasta 3.600 millones de dólares, entre pagos base y contingentes. Es el fin de más de 60 años de presencia, según la BBC.",
-     "hl": "BP deja el Mar del Norte"
+     "t": "Pasamos a España. El Instituto de Estudios Económicos, el centro de estudios de la CEOE, prevé que el crecimiento baje del 2 coma 6 por ciento este año al 1 coma 9 en 2027.",
+     "hl": "Freno en España"
     },
     {
      "h": "M",
-     "t": "Mercados. El analista Dan Kawa resume que los activos de riesgo arrancan la semana con tono más positivo, pero sin impulso claro.",
+     "t": "Los empresarios ven margen para amortiguarlo. Proponen más inversión en energía, transporte y agua. Y atraer mano de obra inmigrante, informó El Español."
+    },
+    {
+     "h": "F",
+     "t": "Los mercados. Wall Street cerró el lunes en rojo. El S&P 500 cayó 1 coma 2 por ciento. El Nasdaq perdió otro 1 coma 2. Nvidia cayó 3 coma 1 por ciento, a su nivel más bajo desde mayo de 2025.",
      "hl": "Mercados"
     },
     {
-     "h": "F",
-     "t": "Recuerda que la Reserva Federal subió la tasa 25 puntos básicos y señaló dos alzas más en 2027. El rendimiento del bono del Tesoro a 10 años cayó 12 puntos básicos en la semana."
-    },
-    {
      "h": "M",
-     "t": "El estratega Michael Hartnett, del Bank of America, mantiene una visión cautelosa. Cree que el mercado subestima el riesgo de un aterrizaje forzoso de la economía estadounidense y de una crisis de crédito en el sector de inteligencia artificial."
+     "t": "Pero esta mañana los futuros recuperan terreno. Oracle informó ingresos de 22.090 millones de dólares, un 38 por ciento más que hace un año, y superó lo esperado. Sus acciones suben cerca de 6 por ciento fuera de horario."
     },
     {
      "h": "F",
-     "t": "Y un cierre de color. A continuación, la noticia de la mañana."
+     "t": "Mientras tanto, el dólar se fortalece frente a las principales monedas. Y el gas natural europeo bajó de 70 euros por megavatio hora, por primera vez en esta temporada de calefacción. Según Saxo, citado por Euribor punto com punto es."
     }
    ]
   },
@@ -213,133 +190,89 @@
    "label": "Noticia de color",
    "lines": [
     {
+     "h": "F",
+     "t": "Y cerramos con la noticia de color."
+    },
+    {
      "h": "M",
-     "t": "Un fósil de Nueva Zelanda está cambiando la historia de los delfines.",
-     "hl": "Fósil de delfín"
+     "t": "En el G20 de Miami, la propuesta de la presidenta mexicana Claudia Sheinbaum tuvo eco. Plantea medir el desarrollo de un país también por la felicidad y el bienestar de su gente.",
+     "hl": "La felicidad, en agenda"
     },
     {
      "h": "F",
-     "t": "Fue hallado en Kahurangi Point, en la costa noroccidental de la Isla Sur, en 2022. Cuatro años después, un equipo internacional dirigido por el paleontólogo Felix Marx identificó una nueva especie. Se llama Olympicetus kahurangi."
+     "t": "El presidente de Finlandia, Alexander Stubb, recordó que su país es el más feliz del mundo desde hace nueve años consecutivos. Y el vicepresidente español, Carlos Cuerpo, la retomó al hablar de inteligencia artificial."
     },
     {
      "h": "M",
-     "t": "Vivió hace entre 26 y 30 millones de años. Es el miembro más antiguo de su grupo hallado en el hemisferio sur. El estudio se presentó en la revista Current Biology, según Gizmodo."
+     "t": "Que los beneficios de la tecnología se traduzcan en mejores condiciones de vida. Trump agradeció a Sheinbaum y calificó su participación de hermosa. Lo contó Revista Fortuna."
     },
     {
      "h": "F",
-     "t": "El hallazgo sugiere que los primeros cetáceos dentados estaban más extendidos de lo que se creía. Y abre preguntas sobre el origen de la ecolocalización, la capacidad de los delfines modernos para orientarse con sonidos."
+     "t": "Hasta aquí el informativo de las 6. Soy Andrés Ferreira."
     },
     {
      "h": "M",
-     "t": "Así cerramos esta edición de las 6. Soy Andrés Ferreira."
-    },
-    {
-     "h": "F",
-     "t": "Y yo, Laura Méndez. Gracias por acompañarnos. Que tengan un buen lunes."
-    },
-    {
-     "h": "M",
-     "t": "Radio CX20, el informativo. Hasta la próxima edición."
+     "t": "Y yo, Laura Méndez. Que tengan un buen martes. Radio CX20."
     }
    ]
   }
  ],
  "sources": [
   {
-   "title": "Meteored: Tiempo en Montevideo",
-   "url": "https://www.meteored.com.uy/tiempo-en_Montevideo-America+Sur-Uruguay-Montevideo-SUMU-1-13027.html"
+   "title": "Inumet: pronóstico",
+   "url": "https://www.inumet.gub.uy/"
   },
   {
-   "title": "El País: pronóstico para el lunes 14 según Inumet (vía iNoticias)",
-   "url": "https://inoticias.cl/el-pronostico-para-el-lunes-14-de-diciembre-de-2026-como-estara-el-tiempo-en-cada-zona-del-pais-segun-inumet"
+   "title": "Ámbito: La oposición vuelve a cargar contra la política de seguridad",
+   "url": "https://www.ambito.com/uruguay/politica/la-oposicion-vuelve-cargar-contra-la-politica-seguridad-del-gobierno-esta-prendida-fuego-n6355592"
   },
   {
-   "title": "Telenoche: Inumet advirtió por tormentas muy fuertes",
-   "url": "https://www.telenoche.com.uy/nacionales/inumet-advirtio-tormentas-muy-fuertes-y-puntualmente-severas-este-domingo-n5408534"
+   "title": "la diaria: Negro, el ministro responde con trabajo",
+   "url": "https://ladiaria.com.uy/justicia/articulo/2026/12/el-ministro-responde-con-trabajo-dijo-negro-sobre-la-convocatoria-de-la-oposicion-en-regimen-de-comision-permanente/"
   },
   {
-   "title": "Montevideo Portal: Inumet mantiene alerta amarilla",
-   "url": "https://www.montevideo.com.uy/Noticias/Inumet-mantiene-alerta-amarilla-por-tormentas-fuertes-en-seis-departamentos-del-pais-uc985396"
+   "title": "la diaria: Factum, fase de estabilización",
+   "url": "https://ladiaria.com.uy/politica/articulo/2026/12/el-gobierno-alcanzo-una-fase-de-estabilizacion-y-la-desaprobacion-de-yamandu-orsi-se-mantiene-en-52-segun-factum/"
   },
   {
-   "title": "El Observador: balacera en Joaquín Suárez",
-   "url": "https://www.elobservador.com.uy/nacional/dos-adolescentes-14-anos-fueron-asesinados-y-cuatro-personas-resultaron-heridas-una-balacera-joaquin-suarez-n6067075"
+   "title": "Diario La R: Orsi en Urupabol",
+   "url": "https://grupormultimedio.com/orsi-impulso-en-bolivia-una-agenda-logistica-regional-y-el-fortalecimiento-del-papel-de-los-puertos-uruguayos-id213908/"
   },
   {
-   "title": "Telenoche: oposición cuestionó al gobierno tras el doble homicidio",
-   "url": "https://www.telenoche.com.uy/sociedad/oposicion-cuestiono-al-gobierno-el-doble-homicidio-joaquin-suarez-la-seguridad-publica-esta-prendida-fuego-n5408538"
-  },
-  {
-   "title": "El País: Pase lo que pase (editorial)",
-   "url": "https://www.elpais.com.uy/opinion/editorial/pase-lo-que-pase"
-  },
-  {
-   "title": "Montevideo Portal: Rodrigo Goñi",
-   "url": "https://www.montevideo.com.uy/Noticias/Rodrigo-Goni--El-gobierno-se-equivoco-y-el-presidente-Orsi-se-dejo-arrastrar--uc985190"
-  },
-  {
-   "title": "la diaria: productividad parlamentaria 2026",
-   "url": "https://ladiaria.com.uy/politica/articulo/2026/12/productividad-parlamentaria-en-2026-se-presentaron-232-proyectos-y-se-aprobaron-17-leyes-en-su-mayoria-del-poder-ejecutivo/"
-  },
-  {
-   "title": "Telenoche: Frente Amplio y estrategia del mandato",
-   "url": "https://www.telenoche.com.uy/nacionales/el-frente-amplio-reunio-su-agrupacion-nacional-gobierno-trazar-la-estrategia-del-resto-del-mandato-n5408516"
-  },
-  {
-   "title": "El País: el dólar en Uruguay",
-   "url": "https://www.elpais.com.uy/negocios/noticias/el-dolar-en-uruguay-aumento-por-segunda-semana-consecutiva-y-se-negocia-en-torno-a-los-41-50"
-  },
-  {
-   "title": "Aldo Lema en X: Brasil y la economía uruguaya",
-   "url": "https://x.com/AldoLema_uy/status/2132399439872487730"
-  },
-  {
-   "title": "la diaria: Antel y la fibra óptica",
-   "url": "https://ladiaria.com.uy/politica/articulo/2026/12/antel-completo-la-instalacion-de-fibra-optica-en-todas-las-localidades-del-pais-con-mas-de-500-habitantes/"
+   "title": "la diaria: El peso uruguayo ante el dólar",
+   "url": "https://ladiaria.com.uy/economia/articulo/2026/12/el-peso-uruguayo-ante-el-fortalecimiento-global-del-dolar/"
   },
   {
    "title": "Canaltech: Anatel dice no a Vivo",
    "url": "https://canaltech.com.br/telecom/anatel-diz-nao-a-vivo-em-disputa-que-pode-mudar-internet-nas-estradas/"
   },
   {
-   "title": "Dan Kawa en X: IPCA de noviembre",
-   "url": "https://x.com/DanKawa2/status/2132395672431128891"
+   "title": "TechTudo: Anatel y roaming",
+   "url": "https://www.techtudo.com.br/noticias/2026/12/anatel-agora-permite-usar-sinal-de-outra-operadora-em-areas-sem-cobertura-edmobile.ghtml"
   },
   {
-   "title": "Dan Kawa en X: escenario económico 14Dez26",
-   "url": "https://x.com/DanKawa2/status/2132395654991188053"
+   "title": "Reuters: Trump y Xi protagonizan el G20",
+   "url": "https://es-us.noticias.yahoo.com/trump-xi-protagonizan-g20-tregua-073348896.html"
   },
   {
-   "title": "Exame en X: semana de mercado y Copom",
-   "url": "https://x.com/exame/status/2132393540453838981"
+   "title": "El Debate: Trump, Xi y Putin en el G20",
+   "url": "https://www.eldebate.com/internacional/20261215/trump-xi-putin-disputan-nuevo-tablero-mundial-g20-mientras-europa-teme-quedar-margen_491727.html"
   },
   {
-   "title": "RTVE: cumbre del G20 en Miami",
-   "url": "https://www.rtve.es/noticias/20261214/cumbre-g20-miami-trump-xi-ia-economia/17355941.shtml"
+   "title": "EFE: China y EE. UU., diálogo sobre IA",
+   "url": "https://es-us.noticias.yahoo.com/china-ee-uu-meses-di%C3%A1logo-063804082.html"
   },
   {
-   "title": "DW: la cumbre del G20 y Merz",
-   "url": "https://www.dw.com/es/la-cumbre-del-g20-en-miami-es-una-provocaci%C3%B3n-para-friedrich-merz/a-80204845"
+   "title": "El Español: España y la desaceleración",
+   "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261215/empresas-ven-margen-espana-siga-creciendo-pese-herencia-desaceleracion-deja-sanchez-feijoo/1003744494234_0.html"
   },
   {
-   "title": "El País en X: pensiones 2027",
-   "url": "https://x.com/el_pais/status/2132400134604354000"
+   "title": "Euribor.com.es: análisis de mercados",
+   "url": "https://www.euribor.com.es/2026/12/15/analisis-de-mercados-15-de-diciembre-de-2026-15-diciembre-2026/"
   },
   {
-   "title": "El País: las pensiones subirán un 3,5% en 2027",
-   "url": "https://elpais.com/economia/2026-11-27/las-pensiones-subiran-un-35-en-2027.html"
-  },
-  {
-   "title": "BBC: BP deja el Mar del Norte",
-   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o"
-  },
-  {
-   "title": "BP: venta a Serica Energy",
-   "url": "https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy"
-  },
-  {
-   "title": "Gizmodo: fósil de 30 millones de años y los delfines",
-   "url": "https://es.gizmodo.com/evolucion-delfines-fosil-nueva-zelanda-origen-ecolocalizacion-2000277748"
+   "title": "Revista Fortuna: felicidad en el G20",
+   "url": "https://revistafortuna.com.mx/2026/12/15/espana-y-finlandia-retoman-propuesta-de-sheinbaum-sobre-la-felicidad-trump-la-elogia-en-el-g20/"
   }
  ]
 }
