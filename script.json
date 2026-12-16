@@ -1,6 +1,6 @@
 {
  "edition": "06:00",
- "generated_at": "2026-12-15T05:52:45-03:00",
+ "generated_at": "2026-12-16T05:59:02-03:00",
  "hosts": {
   "M": "Andrés Ferreira",
   "F": "Laura Méndez"
@@ -13,7 +13,7 @@
    "lines": [
     {
      "h": "M",
-     "t": "Las 6 de la mañana en todo el país. Martes 15 de diciembre. Radio CX20, el informativo.",
+     "t": "Las 6 de la mañana en todo el país. Miércoles 16 de diciembre. Radio CX20, el informativo.",
      "hl": "Buenos días"
     },
     {
@@ -22,25 +22,26 @@
     },
     {
      "h": "M",
-     "t": "Según el último pronóstico de Inumet, actualizado a la una y 47 de la madrugada, hoy martes la mañana será nubosa, con precipitaciones y tormentas. Mejorando hacia el mediodía, con neblinas.",
+     "t": "Montevideo, ahora: neblina. En el aeropuerto de Carrasco, a las 5 y 31, había 17 grados. Pocas nubes. Viento del norte, muy leve. La visibilidad estaba reducida a unos 1.800 metros, con posibles bancos de niebla. Precaución en las rutas.",
+     "hl": "Montevideo hoy"
+    },
+    {
+     "h": "F",
+     "t": "El pronóstico. Según Inumet, en su actualización de las 5 y 55, hoy miércoles en el área metropolitana la mínima será de 16 grados y la máxima, de 26.",
      "hl": "Pronóstico de hoy"
     },
     {
-     "h": "F",
-     "t": "La tarde y la noche, claras o algo nubosas. Viento del sudoeste, de 10 a 30 kilómetros por hora, con ráfagas de hasta 40. Temperaturas de 19 a 25 grados."
+     "h": "M",
+     "t": "La mañana, clara y algo nubosa, con neblinas. La tarde y la noche, claras y algo nubosas, con períodos nubosos. El viento rotará al noreste, de 10 a 30 kilómetros por hora."
     },
     {
-     "h": "M",
-     "t": "Miércoles 16: mínima de 17 y máxima de 27 grados. Cielo claro o algo nuboso, con nieblas y neblinas en la mañana. Viento de 10 a 20 kilómetros por hora.",
+     "h": "F",
+     "t": "Mañana jueves 17, calor. Mínima de 15 y máxima de 32 grados. Por la tarde aumenta la nubosidad, con precipitaciones y probables tormentas. En la noche, el viento rotará al sur, con rachas de hasta 50 kilómetros por hora.",
      "hl": "Próximos días"
     },
     {
-     "h": "F",
-     "t": "Jueves 17: se espera calor. Mínima de 15 y máxima de 31 grados. Por la tarde aumenta la nubosidad, con precipitaciones y probables tormentas."
-    },
-    {
      "h": "M",
-     "t": "Atención en la ruta por neblinas y lluvias en las primeras horas. Seguimos con el informativo."
+     "t": "El viernes 18, mínima de 19 y máxima de 27 grados. La mañana, nubosa y cubierta, con precipitaciones y probables tormentas. Luego, cielo cubierto, con viento del sudeste al este. Seguimos con el informativo."
     }
    ]
   },
@@ -51,55 +52,66 @@
    "lines": [
     {
      "h": "F",
-     "t": "Uruguay. Comenzamos por la seguridad."
+     "t": "Uruguay. Comenzamos por el Parlamento."
     },
     {
      "h": "M",
-     "t": "La oposición cuestiona la política de seguridad del gobierno. Dirigentes de la Coalición Republicana hablan de un Estado fallido. Dijeron que el país está prendido fuego, informó Ámbito.",
-     "hl": "Seguridad en debate"
+     "t": "El Senado sancionó la Ley de Competitividad y Reducción del Costo de Vida, con 23 votos en 27. Es una de las principales iniciativas de este año del ministro de Economía, Gabriel Oddone, informó Uypress.",
+     "hl": "Ley de competitividad"
     },
     {
      "h": "F",
-     "t": "El detonante fue el homicidio de dos adolescentes de 14 años en Joaquín Suárez, Canelones, el domingo de madrugada. La oposición anunció que convocará al ministro del Interior en régimen de Comisión Permanente."
+     "t": "El proyecto fue presentado por el Ejecutivo en junio y aprobado por Diputados el 9 de diciembre. Tiene más de 200 artículos. Busca estimular la inversión, aumentar la productividad y simplificar trámites."
     },
     {
      "h": "M",
-     "t": "Carlos Negro respondió que el ministerio, dijo, responde con trabajo. Afirmó que la investigación continúa. Y prometió: los resultados se van a dar. Lo recogió la diaria."
+     "t": "La sanción llegó con críticas por los cambios hechos en Diputados. El senador colorado Pedro Bordaberry no la acompañó. Habló del viejo y querido lobby, y dijo que los intereses corporativos preservaron posiciones que el proyecto original buscaba modificar."
     },
     {
      "h": "F",
-     "t": "Negro agregó que habló con el presidente Yamandú Orsi el domingo. Y que resolvió convocar al comando de la Policía. Según dijo, Orsi está preocupado y ocupado por la situación."
+     "t": "El senador nacionalista Sergio Botana votó a favor. Pero consideró que el resultado no cumple del todo las expectativas de bajar el costo de vida. Y reclamó nuevas reformas."
     },
     {
      "h": "M",
-     "t": "Otro tema político. Una encuesta de Factum, difundida el lunes, mide la imagen del presidente Orsi. Un 52 por ciento desaprueba su gestión. Un 26 por ciento la aprueba.",
-     "hl": "Encuesta Factum"
+     "t": "En la economía, el Banco Central informó que el producto interno bruto creció 1 coma 5 por ciento interanual en el tercer trimestre. Es una recuperación, tras la caída de 0 coma 5 por ciento del informe anterior, según la diaria.",
+     "hl": "Economía en alza"
     },
     {
      "h": "F",
-     "t": "La consultora habla de una fase de estabilización. El saldo sigue negativo, de menos 26 puntos. Es igual al bimestre anterior. Y seis puntos menos negativo que el punto más bajo, a mediados de año."
+     "t": "La actividad subió 1 coma 1 por ciento respecto del trimestre previo. El impulso vino del agro, la pesca y la minería, y de la generación de energía. La construcción avanzó 1 coma 9 por ciento, con la obra de un centro de datos. La industria manufacturera, en cambio, cayó 2 por ciento."
     },
     {
      "h": "M",
-     "t": "En el plano regional, Orsi participó en Tarija, Bolivia, de una cumbre de Urupabol. Es el bloque de Uruguay, Paraguay y Bolivia.",
-     "hl": "Cumbre Urupabol"
+     "t": "El Gobierno y HIF Global firmaron un acuerdo para avanzar en la planta de combustibles sintéticos en Paysandú. Lo presentaron el martes el presidente Yamandú Orsi y el director ejecutivo de la empresa, César Norton.",
+     "hl": "Acuerdo con HIF"
     },
     {
      "h": "F",
-     "t": "Propuso modernizar el mecanismo y fortalecer la Hidrovía Paraguay-Paraná. También articular los sistemas portuarios de los tres países. La declaración final fija compromisos en ese sentido, informó Diario La R."
+     "t": "La primera etapa es un parque eólico de 250 megavatios, cuya construcción comenzaría en 2027 y generaría unos 500 puestos de trabajo. La decisión final sobre la inversión industrial quedó para 2028. La ministra de Industria, Fernanda Cardona, dijo que la empresa deberá conseguir la financiación, y afirmó: la UTE no pierde. Lo informó Diario La R."
     },
     {
      "h": "M",
-     "t": "Lo acompañaron la ministra Lucía Etcheverry y el canciller Mario Lubetkin. Paraguay estuvo representado por su vicepresidente, por una emergencia por temporales en ese país."
+     "t": "La Caja de Profesionales comunicó que desde el 1 de enero la tasa de aporte subirá del 20 coma 5 al 21 coma 5 por ciento del sueldo ficto. Es parte del cronograma de la ley aprobada en 2025. En enero de 2028 llegará al 22 coma 5 por ciento.",
+     "hl": "Caja de Profesionales"
     },
     {
      "h": "F",
-     "t": "En la economía, el dólar. La divisa estadounidense alcanzó el viernes 4 de diciembre su nivel más alto desde junio del año pasado, por encima de 41 pesos. Es un dato que publicó la diaria el 7 de diciembre.",
-     "hl": "Dólar en alza"
+     "t": "En política exterior, el Comité Central de la Comunidad Judía Uruguaya pidió a la Cancillería declarar persona no grata al embajador de Palestina, Ahmad Alsweis. El motivo es una publicación en redes que llama al sionismo un virus que debe ser erradicado.",
+     "hl": "Embajador palestino"
     },
     {
      "h": "M",
-     "t": "En lo que va de 2026 sube un 5 coma 6 por ciento. La causa principal es global. Se espera que la Reserva Federal suba tasas en diciembre y también en 2027. Eso fortalece al dólar frente a las monedas emergentes."
+     "t": "El canciller Mario Lubetkin dijo que analizará la documentación. Y agregó: tomaremos las medidas que tengamos que tomar según los parámetros. Lo informó Telemundo."
+    },
+    {
+     "h": "F",
+     "t": "En salud, la ministra Cristina Lustemberg informó que circula una nueva cepa de covid en Uruguay. Aseguró que, por ahora, no generó más consultas ni casos graves. Y exhortó a vacunarse contra el covid, el meningococo y el sarampión.",
+     "hl": "Nueva cepa de covid"
+    },
+    {
+     "h": "M",
+     "t": "Y sigue el debate por la seguridad. El senador Pedro Bordaberry pidió al gobierno dejar lo que llamó el enfoque sociológico frente a la inseguridad, y elogió la política carcelaria del presidente salvadoreño, Nayib Bukele.",
+     "hl": "Debate por seguridad"
     }
    ]
   },
@@ -110,21 +122,27 @@
    "lines": [
     {
      "h": "F",
-     "t": "Industria y telecomunicaciones. Vamos a Brasil."
+     "t": "Industria y telecomunicaciones. La Confederación de Cámaras Empresariales hizo su asamblea de balance anual y expresó preocupación por la conflictividad laboral, informó la diaria.",
+     "hl": "Cámaras empresariales"
     },
     {
      "h": "M",
-     "t": "La agencia reguladora Anatel negó dos pedidos de Telefônica Brasil, la dueña de Vivo. La empresa buscaba suspender nuevas reglas del sector. Fue el miércoles 9 de diciembre.",
-     "hl": "Anatel y Vivo"
+     "t": "En Brasil, desde hoy rige la nueva jornada laboral, la escala 5 por 2, con dos días libres por semana, en lugar de la escala 6 por 1.",
+     "hl": "Jornada laboral en Brasil"
     },
     {
      "h": "F",
-     "t": "Una de las reglas obliga al roaming en rutas. Es decir, usar la red de otra operadora donde la propia no tiene cobertura. La otra regula el uso del espectro. Ambas siguen vigentes mientras se resuelven los recursos de la empresa, informó Canaltech."
+     "t": "El Supremo Tribunal Federal mantuvo el cronograma por 8 votos a 2. Las entidades patronales, entre ellas la Confederación Nacional de la Industria, pedían más plazo para adaptarse. La CNI criticó que el cambio empiece en vísperas de Navidad, y las empresas alertan por mayores costos."
     },
     {
      "h": "M",
-     "t": "Y la norma de roaming ya rige en general. Desde diciembre, los usuarios móviles pueden usar de forma automática la red de otra operadora donde no hay cobertura. Se prioriza a ciudades de menos de 30 mil habitantes, según TechTudo.",
-     "hl": "Roaming en Brasil"
+     "t": "En telecomunicaciones de Brasil, las familias de bajos ingresos tendrán un descuento en las facturas de celular e internet desde enero de 2027. Es el cashback de la CBS, un tributo de la reforma tributaria. El tope será de 37 reales por boleta, informó el sitio Minha Operadora.",
+     "hl": "Descuento en telecomunicaciones"
+    },
+    {
+     "h": "F",
+     "t": "En Europa, el gobierno británico aprobó el acuerdo de rescate del grupo BT sobre su rival de telecomunicaciones TalkTalk, según el Wall Street Journal.",
+     "hl": "BT y TalkTalk"
     }
    ]
   },
@@ -134,53 +152,50 @@
    "label": "Economía y geopolítica",
    "lines": [
     {
+     "h": "M",
+     "t": "Economía y geopolítica. El cierre del G20."
+    },
+    {
      "h": "F",
-     "t": "Economía y geopolítica. Vamos al G20 en Miami."
+     "t": "La cumbre del G20 en Doral, Miami, terminó con una declaración final que no menciona a Ucrania. Según Politico, es la primera vez desde la invasión rusa de 2022 que ocurre algo así.",
+     "hl": "Cumbre del G20"
     },
     {
      "h": "M",
-     "t": "Donald Trump recibirá hoy al presidente chino, Xi Jinping, para conversaciones comerciales y una cena privada. Es su cuarto encuentro este año. Lo informó Reuters.",
+     "t": "Según El País, Brasil fue el único país que rechazó el texto. El presidente Lula da Silva objetó la falta de referencias al cambio climático y a una regulación más estricta de la inteligencia artificial."
+    },
+    {
+     "h": "F",
+     "t": "Después de la cumbre, Trump y el presidente chino, Xi Jinping, cenaron en privado durante más de dos horas y media. Acordaron cooperar en semiconductores y explorar la prórroga de su tregua comercial, que vence el 10 de enero. El acuerdo no implica, por ahora, levantar los controles a la exportación de chips.",
      "hl": "Trump y Xi"
     },
     {
+     "h": "M",
+     "t": "En España, la compraventa de viviendas cayó 22 coma 4 por ciento en octubre, su mayor descenso en tres años. La vivienda usada bajó 23 coma 6 por ciento, informó elEconomista.",
+     "hl": "Vivienda en España"
+    },
+    {
      "h": "F",
-     "t": "La tregua comercial entre ambas potencias vence el 10 de enero. Trump pronosticó que se prorrogará. Pero crecen las tensiones por tecnología, controles de exportación y seguridad nacional."
+     "t": "En Europa, los índices adelantados de actividad de diciembre fueron mixtos. En Alemania, el índice compuesto de gerentes de compras bajó a 53 coma 1 puntos, menos de lo esperado. En Francia quedó en 46, en zona de contracción. Y el banco central de Suecia mantuvo su tasa en 2 por ciento.",
+     "hl": "Actividad en Europa"
     },
     {
      "h": "M",
-     "t": "El analista Josh Lipsky, del Atlantic Council, dijo que hay que ver si pueden prolongarla más allá del comienzo del invierno. Y advirtió que volver a los aranceles del punto más alto sacudiría a los mercados."
-    },
-    {
-     "h": "F",
-     "t": "En la cumbre, Vladimir Putin intervino por videoconferencia para defender su posición sobre Ucrania. Volodímir Zelenski no fue invitado. Europa observa cómo se negocia el nuevo equilibrio, sin garantías de ser escuchada, según El Debate.",
-     "hl": "Europa al margen"
-    },
-    {
-     "h": "M",
-     "t": "Sobre la inteligencia artificial, EFE informa que, tras casi tres meses de diálogo, Pekín y Washington no logran avances. Y suman nuevas tensiones tecnológicas.",
-     "hl": "IA entre potencias"
-    },
-    {
-     "h": "F",
-     "t": "Pasamos a España. El Instituto de Estudios Económicos, el centro de estudios de la CEOE, prevé que el crecimiento baje del 2 coma 6 por ciento este año al 1 coma 9 en 2027.",
-     "hl": "Freno en España"
-    },
-    {
-     "h": "M",
-     "t": "Los empresarios ven margen para amortiguarlo. Proponen más inversión en energía, transporte y agua. Y atraer mano de obra inmigrante, informó El Español."
-    },
-    {
-     "h": "F",
-     "t": "Los mercados. Wall Street cerró el lunes en rojo. El S&P 500 cayó 1 coma 2 por ciento. El Nasdaq perdió otro 1 coma 2. Nvidia cayó 3 coma 1 por ciento, a su nivel más bajo desde mayo de 2025.",
+     "t": "Los mercados. Wall Street cerró el martes a la baja, pese a los buenos resultados de Oracle. El Dow Jones cayó 1 coma 62 por ciento. El S&P 500, 1 coma 30. Y el Nasdaq, 0 coma 87, según AFP.",
      "hl": "Mercados"
     },
     {
+     "h": "F",
+     "t": "El analista Patrick O'Hare, de Briefing.com, habló de una clara falta de interés comprador. Esta mañana, las bolsas de Asia tocaron su nivel más bajo en más de ocho meses, antes de recortar pérdidas. El Ibex 35 baja 0 coma 7 por ciento, mientras los futuros del Nasdaq suben."
+    },
+    {
      "h": "M",
-     "t": "Pero esta mañana los futuros recuperan terreno. Oracle informó ingresos de 22.090 millones de dólares, un 38 por ciento más que hace un año, y superó lo esperado. Sus acciones suben cerca de 6 por ciento fuera de horario."
+     "t": "El analista brasileño Dan Kawa señala que, debajo de la superficie, el mercado empieza a poner precio a una desaceleración global más amplia. Lo ve en la presión sobre las acciones cíclicas, la baja de las materias primas y el cierre de las tasas de interés.",
+     "hl": "Mirada de analistas"
     },
     {
      "h": "F",
-     "t": "Mientras tanto, el dólar se fortalece frente a las principales monedas. Y el gas natural europeo bajó de 70 euros por megavatio hora, por primera vez en esta temporada de calefacción. Según Saxo, citado por Euribor punto com punto es."
+     "t": "En la región, el Fondo Monetario Internacional aprobó la tercera revisión del acuerdo con Argentina y un desembolso de unos 900 millones de dólares."
     }
    ]
   },
@@ -190,89 +205,137 @@
    "label": "Noticia de color",
    "lines": [
     {
-     "h": "F",
+     "h": "M",
      "t": "Y cerramos con la noticia de color."
     },
     {
+     "h": "F",
+     "t": "Un hallazgo de la paleontología. Fue descrito un dinosaurio emparentado con las aves que tenía brazos cortos, como los de un tiranosaurio. Se llama Vividavenatrix pandonyx y vivió en Mongolia hace entre 85 y 100 millones de años.",
+     "hl": "Dinosaurio de brazos cortos"
+    },
+    {
      "h": "M",
-     "t": "En el G20 de Miami, la propuesta de la presidenta mexicana Claudia Sheinbaum tuvo eco. Plantea medir el desarrollo de un país también por la felicidad y el bienestar de su gente.",
-     "hl": "La felicidad, en agenda"
+     "t": "Su esqueleto, de excepcional conservación, revela giros anatómicos inesperados en el camino evolutivo hacia las alas. Lo difundió Ciencia de la cadena Cope."
     },
     {
      "h": "F",
-     "t": "El presidente de Finlandia, Alexander Stubb, recordó que su país es el más feliz del mundo desde hace nueve años consecutivos. Y el vicepresidente español, Carlos Cuerpo, la retomó al hablar de inteligencia artificial."
+     "t": "Hasta aquí el informativo de las 6. Soy Laura Méndez."
     },
     {
      "h": "M",
-     "t": "Que los beneficios de la tecnología se traduzcan en mejores condiciones de vida. Trump agradeció a Sheinbaum y calificó su participación de hermosa. Lo contó Revista Fortuna."
-    },
-    {
-     "h": "F",
-     "t": "Hasta aquí el informativo de las 6. Soy Andrés Ferreira."
-    },
-    {
-     "h": "M",
-     "t": "Y yo, Laura Méndez. Que tengan un buen martes. Radio CX20."
+     "t": "Y yo, Andrés Ferreira. Que tengan un buen miércoles. Radio CX20."
     }
    ]
   }
  ],
  "sources": [
   {
-   "title": "Inumet: pronóstico",
-   "url": "https://www.inumet.gub.uy/"
+   "title": "Inumet: pronóstico del área metropolitana",
+   "url": "https://www.inumet.gub.uy/tiempo/pronostico"
   },
   {
-   "title": "Ámbito: La oposición vuelve a cargar contra la política de seguridad",
-   "url": "https://www.ambito.com/uruguay/politica/la-oposicion-vuelve-cargar-contra-la-politica-seguridad-del-gobierno-esta-prendida-fuego-n6355592"
+   "title": "METAR Carrasco (SUMU), Aviation Weather Center",
+   "url": "https://aviationweather.gov/data/metar/?ids=SUMU"
   },
   {
-   "title": "la diaria: Negro, el ministro responde con trabajo",
-   "url": "https://ladiaria.com.uy/justicia/articulo/2026/12/el-ministro-responde-con-trabajo-dijo-negro-sobre-la-convocatoria-de-la-oposicion-en-regimen-de-comision-permanente/"
+   "title": "Uypress: El Senado sancionó la ley de competitividad",
+   "url": "https://www.uypress.net/Politica/El-Senado-sanciono-la-ley-de-competitividad-con-23-votos-en-27-uc158659"
   },
   {
-   "title": "la diaria: Factum, fase de estabilización",
-   "url": "https://ladiaria.com.uy/politica/articulo/2026/12/el-gobierno-alcanzo-una-fase-de-estabilizacion-y-la-desaprobacion-de-yamandu-orsi-se-mantiene-en-52-segun-factum/"
+   "title": "la diaria: el PIB creció 1,5% interanual en el tercer trimestre",
+   "url": "https://ladiaria.com.uy/economia/articulo/2026/12/el-pib-crecio-15-interanual-en-el-tercer-trimestre-y-la-actividad-economica-subio-11-frente-al-trimestre-previo-segun-el-bcu/"
   },
   {
-   "title": "Diario La R: Orsi en Urupabol",
-   "url": "https://grupormultimedio.com/orsi-impulso-en-bolivia-una-agenda-logistica-regional-y-el-fortalecimiento-del-papel-de-los-puertos-uruguayos-id213908/"
+   "title": "Diario La R: Gobierno acordó con HIF una primera etapa",
+   "url": "https://grupormultimedio.com/gobierno-acordo-con-hif-una-primera-etapa-de-inversion-y-la-decision-final-quedo-para-2028-id213961/"
   },
   {
-   "title": "la diaria: El peso uruguayo ante el dólar",
-   "url": "https://ladiaria.com.uy/economia/articulo/2026/12/el-peso-uruguayo-ante-el-fortalecimiento-global-del-dolar/"
+   "title": "Uypress: Caja de Profesionales, aportes al 21,5%",
+   "url": "https://www.uypress.net/Economia/Caja-de-Profesionales-los-aportes-subiran-al-21-5-en-enero-uc158660"
   },
   {
-   "title": "Canaltech: Anatel dice no a Vivo",
-   "url": "https://canaltech.com.br/telecom/anatel-diz-nao-a-vivo-em-disputa-que-pode-mudar-internet-nas-estradas/"
+   "title": "Telemundo: Comunidad Judía y embajador palestino",
+   "url": "https://www.teledoce.com/telemundo/nacionales/comunidad-judia-uruguaya-pide-que-se-declare-persona-non-grata-a-embajador-palestino-tomaremos-las-medidas-segun-los-parametros-dijo-lubetkin/"
   },
   {
-   "title": "TechTudo: Anatel y roaming",
-   "url": "https://www.techtudo.com.br/noticias/2026/12/anatel-agora-permite-usar-sinal-de-outra-operadora-em-areas-sem-cobertura-edmobile.ghtml"
+   "title": "Telemundo: nueva cepa de covid",
+   "url": "https://www.teledoce.com/telemundo/nacionales/nueva-cepa-de-covid-en-circulacion-al-momento-no-ha-generado-pico-de-consultas-ni-casos-graves-pero-msp-exhorta-a-vacunarse/"
   },
   {
-   "title": "Reuters: Trump y Xi protagonizan el G20",
-   "url": "https://es-us.noticias.yahoo.com/trump-xi-protagonizan-g20-tregua-073348896.html"
+   "title": "Telemundo: Bordaberry y la seguridad",
+   "url": "https://www.teledoce.com/telemundo/nacionales/bordaberry-llamo-al-gobierno-a-dejar-el-enfoque-sociologico-en-el-combate-a-la-inseguridad-y-elogio-la-politica-carcelaria-de-bukele/"
   },
   {
-   "title": "El Debate: Trump, Xi y Putin en el G20",
-   "url": "https://www.eldebate.com/internacional/20261215/trump-xi-putin-disputan-nuevo-tablero-mundial-g20-mientras-europa-teme-quedar-margen_491727.html"
+   "title": "la diaria: Confederación de Cámaras Empresariales",
+   "url": "https://ladiaria.com.uy/trabajo/articulo/2026/12/confederacion-de-camaras-empresariales-realizo-una-asamblea-de-balance-anual-y-expreso-preocupacion-por-la-conflictividad-laboral/"
   },
   {
-   "title": "EFE: China y EE. UU., diálogo sobre IA",
-   "url": "https://es-us.noticias.yahoo.com/china-ee-uu-meses-di%C3%A1logo-063804082.html"
+   "title": "SBT News: STF mantém início da escala 5x2",
+   "url": "https://sbtnews.sbt.com.br/noticia/brasil/stf-deve-concluir-julgamento-da-escala-5x2-nesta-terca"
   },
   {
-   "title": "El Español: España y la desaceleración",
-   "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261215/empresas-ven-margen-espana-siga-creciendo-pese-herencia-desaceleracion-deja-sanchez-feijoo/1003744494234_0.html"
+   "title": "Jovem Pan News: CNI critica início da escala 5x2",
+   "url": "https://x.com/JovemPanNews/status/2133121069913395406"
   },
   {
-   "title": "Euribor.com.es: análisis de mercados",
-   "url": "https://www.euribor.com.es/2026/12/15/analisis-de-mercados-15-de-diciembre-de-2026-15-diciembre-2026/"
+   "title": "Minha Operadora: desconto de até R$ 37 na conta de celular e internet",
+   "url": "https://www.minhaoperadora.com.br/2026/12/conta-de-celular-e-internet-tera-desconto-de-ate-r-37-em-janeiro.html"
   },
   {
-   "title": "Revista Fortuna: felicidad en el G20",
-   "url": "https://revistafortuna.com.mx/2026/12/15/espana-y-finlandia-retoman-propuesta-de-sheinbaum-sobre-la-felicidad-trump-la-elogia-en-el-g20/"
+   "title": "WSJ: BT Group rescue deal for TalkTalk",
+   "url": "https://x.com/WSJbusiness/status/2133114771465470405"
+  },
+  {
+   "title": "El País: el G-20 aprueba la Declaración de Doral",
+   "url": "https://elpais.com/internacional/2026-12-15/el-g-20-aprueba-la-declaracion-de-doral-sin-el-respaldo-de-brasil-y-ninguna-mencion-a-ucrania.html"
+  },
+  {
+   "title": "Politico Europe: G20 declaration without Ukraine",
+   "url": "https://x.com/POLITICOEurope/status/2133122258717544867"
+  },
+  {
+   "title": "Business Insider España: Nvidia y el acuerdo Trump-Xi",
+   "url": "https://x.com/BIEspana/status/2133111660906783155"
+  },
+  {
+   "title": "20minutos: la compraventa de viviendas cae 22,4%",
+   "url": "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html"
+  },
+  {
+   "title": "elEconomista: vivienda usada",
+   "url": "https://x.com/elEconomistaes/status/2133119346545463385"
+  },
+  {
+   "title": "financialjuice: PMI de Alemania",
+   "url": "https://x.com/financialjuice/status/2133117599957618982"
+  },
+  {
+   "title": "financialjuice: PMI de Francia",
+   "url": "https://x.com/financialjuice/status/2133113773619622080"
+  },
+  {
+   "title": "financialjuice: Riksbank",
+   "url": "https://x.com/financialjuice/status/2133118446934311329"
+  },
+  {
+   "title": "Unitel / AFP: Wall Street cierra a la baja",
+   "url": "https://unitel.bo/noticias/agencias/wall-street-cierra-a-la-baja-pese-a-buena-acogida-de-resultados-de-oracle-OG25546844"
+  },
+  {
+   "title": "Cinco Días: las Bolsas no levantan cabeza",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/la-bolsa-y-el-ibex-35.html"
+  },
+  {
+   "title": "Dan Kawa: Precificando a desaceleração",
+   "url": "https://x.com/DanKawa2/status/2133120211201015814"
+  },
+  {
+   "title": "Aldo Lema (RT): FMI y Argentina",
+   "url": "https://x.com/AldoLema_uy/status/2133081949975593312"
+  },
+  {
+   "title": "Ciencia de Cope: dinosaurio Vividavenatrix",
+   "url": "https://x.com/CienciaDelCope/status/2133093141666213956"
   }
  ]
 }
