@@ -1,407 +1,385 @@
 {
- "edition": "06:00",
- "generated_at": "2026-12-18T05:59:44-03:00",
- "hosts": {
-  "M": "Andrés Ferreira",
-  "F": "Laura Méndez"
- },
- "blocks": [
-  {
-   "id": "tiempo",
-   "title": "El tiempo",
-   "label": "El tiempo",
-   "lines": [
+  "edition": "06:00",
+  "generated_at": "2026-12-19T06:02:06-03:00",
+  "hosts": {
+    "M": "Andrés Ferreira",
+    "F": "Laura Méndez"
+  },
+  "blocks": [
     {
-     "h": "M",
-     "t": "Las 6 de la mañana en todo el país. Viernes 18 de diciembre. Radio CX20, el informativo.",
-     "hl": "Buenos días"
+      "id": "tiempo",
+      "title": "El tiempo",
+      "label": "El tiempo",
+      "lines": [
+        {
+          "h": "M",
+          "t": "Las 6 de la mañana en todo el país. Sábado 19 de diciembre. Radio CX20, el informativo.",
+          "hl": "Buenos días"
+        },
+        {
+          "h": "F",
+          "t": "Buenos días. Comenzamos con el tiempo."
+        },
+        {
+          "h": "M",
+          "t": "Montevideo, ahora: cielo con pocas nubes. En el aeropuerto de Carrasco, a las 5, había 21 grados. Viento del este-sudeste, leve, de unos 15 kilómetros por hora.",
+          "hl": "Montevideo hoy"
+        },
+        {
+          "h": "F",
+          "t": "El pronóstico. Según Inumet, hoy sábado en el área metropolitana la mínima será de 17 grados y la máxima, de 27.",
+          "hl": "Pronóstico de hoy"
+        },
+        {
+          "h": "M",
+          "t": "Por la mañana, cielo algo nuboso y nuboso, con probable formación de tormentas aisladas. Viento del sector este, de 10 a 30 kilómetros por hora, con rachas de hasta 40 en zonas costeras. Por la tarde y la noche, algo nuboso, con períodos nubosos, y ventoso. Viento del este al noreste, de 20 a 40 kilómetros por hora, con rachas de hasta 60."
+        },
+        {
+          "h": "F",
+          "t": "Mañana domingo 20, mínima de 17 y máxima de 30 grados. Por la mañana, cielo nuboso, con períodos cubiertos y probables precipitaciones. Viento del noreste al este, de 20 a 40 kilómetros por hora, con rachas de hasta 50. Por la tarde y la noche, nuboso, con períodos cubiertos y probables precipitaciones aisladas.",
+          "hl": "Próximos días"
+        },
+        {
+          "h": "M",
+          "t": "El lunes 21, mínima de 19 y máxima de 28 grados. Cielo nuboso y cubierto. Por la mañana, neblinas y bancos de niebla. Viento del sector este. Por la tarde y la noche, viento del sudeste, de 20 a 40 kilómetros por hora. Seguimos con el informativo."
+        }
+      ]
     },
     {
-     "h": "F",
-     "t": "Buenos días. Comenzamos con el tiempo."
+      "id": "uruguay",
+      "title": "Uruguay",
+      "label": "Uruguay",
+      "lines": [
+        {
+          "h": "F",
+          "t": "Uruguay."
+        },
+        {
+          "h": "M",
+          "t": "Comercio y servicios. Las ventas del sector acumulan nueve meses de retroceso. Así lo indica la última encuesta de actividad de la Cámara de Comercio y Servicios del Uruguay, difundida hoy sábado.",
+          "hl": "Comercio y servicios"
+        },
+        {
+          "h": "F",
+          "t": "En el tercer trimestre, las ventas reales bajaron cero coma seis por ciento frente al mismo período del año anterior. El relevamiento abarcó 272 empresas, con más de 11.000 trabajadores."
+        },
+        {
+          "h": "M",
+          "t": "Las más afectadas son las empresas más chicas. Las microempresas registraron una caída de 9,4 por ciento. Las pequeñas retrocedieron 4,7 por ciento. Las grandes mantuvieron su nivel de actividad."
+        },
+        {
+          "h": "F",
+          "t": "Por rubros, los servicios cayeron 7,6 por ciento, mientras que el comercio creció apenas cero coma dos. La gastronomía acumula seis trimestres consecutivos de baja."
+        },
+        {
+          "h": "M",
+          "t": "Alejandro Cavallo, de Equipos Consultores, vinculó el debilitamiento del consumo con el estancamiento del empleo y la desaceleración de los salarios."
+        },
+        {
+          "h": "F",
+          "t": "Opinión pública. El gobierno de Yamandú Orsi cierra 2026 con 49 por ciento de desaprobación, según la última encuesta de la Usina de Percepción Ciudadana, publicada el viernes por la diaria.",
+          "hl": "Evaluación del gobierno"
+        },
+        {
+          "h": "M",
+          "t": "El 27 por ciento aprueba la gestión del presidente. El 21 por ciento se ubica en una posición intermedia. Los resultados son prácticamente iguales a los de agosto."
+        },
+        {
+          "h": "F",
+          "t": "El 62 por ciento de los encuestados menciona la seguridad pública entre los principales desaciertos del gobierno. Diez de los 14 ministros tienen saldo negativo."
+        },
+        {
+          "h": "M",
+          "t": "Transporte. La Justicia condenó a la Intendencia de Montevideo a entregar información detallada sobre la reforma del transporte metropolitano.",
+          "hl": "Reforma del transporte"
+        },
+        {
+          "h": "F",
+          "t": "La demanda la presentó el diputado colorado Juan Martín Jorge, que pidió conocer los fundamentos de la elección del sistema de ómnibus de tránsito rápido, el BRT, frente al tranvía."
+        },
+        {
+          "h": "M",
+          "t": "El juez Alejandro Martínez de las Heras consideró insuficiente la respuesta de la comuna y le dio diez días corridos para cumplir. Lo informó Uypress."
+        },
+        {
+          "h": "F",
+          "t": "Patrimonio. El director de la Comisión del Patrimonio Cultural de la Nación, Marcel Suárez, renunció el viernes ante el ministro de Educación y Cultura, José Carlos Mahía.",
+          "hl": "Renuncia en Patrimonio"
+        },
+        {
+          "h": "M",
+          "t": "Suárez habló de diferencias con autoridades del ministerio y dijo que la decisión fue personal. Es la novena renuncia en el organismo en lo que va del año. Lo informó la diaria."
+        },
+        {
+          "h": "F",
+          "t": "Salud. El sindicato del Hospital Vilardebó denunció que la muerte de una paciente a manos de otra usuaria ocurrió en un comedor usado como sala de aislamiento por un brote infeccioso.",
+          "hl": "Caso Vilardebó"
+        },
+        {
+          "h": "M",
+          "t": "Desde el sindicato señalaron que venían reclamando que ese comedor no era un lugar adecuado para aislar pacientes. ASSE cerró hasta el lunes la emergencia del hospital."
+        },
+        {
+          "h": "F",
+          "t": "Seguridad social. El viernes asumieron los nuevos directores sociales del Banco de Previsión Social. Lorena Roqueta representa a los activos, Estela Ovelar a los pasivos y Jorge Fernández a las empresas.",
+          "hl": "Directorio del BPS"
+        },
+        {
+          "h": "M",
+          "t": "Dólar. El dólar cerró la semana a la baja. La cotización del Banco Central, promedio de Bevsa, fue de 41 pesos con 524 milésimos. Bajó cero coma doce por ciento en la jornada y sube 6,36 por ciento en el año.",
+          "hl": "Dólar"
+        }
+      ]
     },
     {
-     "h": "M",
-     "t": "Montevideo, ahora: cielo nuboso. En el aeropuerto de Carrasco, a las 5, había 20 grados. La humedad rondaba el 94 por ciento. Viento del noroeste, leve, de unos 6 kilómetros por hora.",
-     "hl": "Montevideo hoy"
+      "id": "industria",
+      "title": "Industria y telecomunicaciones",
+      "label": "Industria y telecos",
+      "lines": [
+        {
+          "h": "F",
+          "t": "Industria y telecomunicaciones."
+        },
+        {
+          "h": "M",
+          "t": "Brasil. El salario mínimo será de 1.743 reales a partir de enero de 2027, con pago en febrero. Lo confirmó el Ministerio de Planeamiento y Presupuesto.",
+          "hl": "Salario mínimo"
+        },
+        {
+          "h": "F",
+          "t": "Hoy el mínimo es de 1.621 reales. El aumento será de 122 reales, un 7,52 por ciento."
+        },
+        {
+          "h": "M",
+          "t": "Según el Dieese, el salario mínimo es referencia para 62,6 millones de brasileños. El decreto presidencial debería publicarse antes de Navidad. Lo informó G1."
+        },
+        {
+          "h": "F",
+          "t": "Apuestas en línea. La Abogacía General de la Unión de Brasil presentó el viernes una acción civil pública contra Meta y TikTok por difundir anuncios pagos de casas de apuestas después de la prohibición de esa actividad.",
+          "hl": "Anuncios de apuestas"
+        },
+        {
+          "h": "M",
+          "t": "La Unión reclama la restitución de al menos 3,14 millones de reales: 1,77 millones de Meta y 1,37 millones de TikTok. También pide indemnización por daño moral colectivo."
+        },
+        {
+          "h": "F",
+          "t": "Además, pide a la Justicia que obligue a las empresas a bloquear nuevos anuncios de apuestas dirigidos al público brasileño. Las apuestas de cuota fija fueron prohibidas en Brasil en setiembre."
+        },
+        {
+          "h": "M",
+          "t": "Europa. La Comisión Europea multó a TikTok con 1.910 millones de euros por el diseño adictivo de la aplicación. Es la mayor sanción aplicada hasta ahora bajo la Ley de Servicios Digitales.",
+          "hl": "Multa a TikTok"
+        },
+        {
+          "h": "F",
+          "t": "Bruselas cuestiona funciones como el desplazamiento infinito y la reproducción automática de videos. TikTok rechazó la sanción y anunció que la recurrirá. La multa fue anunciada el jueves 17."
+        },
+        {
+          "h": "M",
+          "t": "Telecomunicaciones. El analista Enrique Carrier señaló que la reforma de la ley Argentina Digital quedaría para 2027, y que Argentina todavía debe expandir su infraestructura de conectividad.",
+          "hl": "Conectividad regional"
+        },
+        {
+          "h": "F",
+          "t": "En Brasil, el Ministerio de Comunicaciones definió esta semana las directrices para aplicar el saldo de los compromisos del remate de frecuencias de 5G, según informó Teletime."
+        }
+      ]
     },
     {
-     "h": "F",
-     "t": "El pronóstico. Según Inumet, hoy viernes en el área metropolitana la mínima será de 19 grados y la máxima, de 27.",
-     "hl": "Pronóstico de hoy"
+      "id": "economia",
+      "title": "Economía y geopolítica",
+      "label": "Economía y geopolítica",
+      "lines": [
+        {
+          "h": "M",
+          "t": "Economía y geopolítica."
+        },
+        {
+          "h": "F",
+          "t": "Francia. La Asamblea Nacional aprobó de forma definitiva el viernes los presupuestos del Estado y de la Seguridad Social para 2027.",
+          "hl": "Presupuesto francés"
+        },
+        {
+          "h": "M",
+          "t": "El primer ministro, Sébastien Lecornu, recurrió varias veces al artículo 49.3 y superó otras tantas mociones de censura. El gobierno busca llevar el déficit público al 5 por ciento del producto."
+        },
+        {
+          "h": "F",
+          "t": "Migración. Al menos 15 migrantes murieron el viernes cuando la embarcación neumática en la que viajaban chocó contra una zona rocosa cerca de Lampedusa, en Italia. Otras 32 personas fueron rescatadas.",
+          "hl": "Tragedia en Lampedusa"
+        },
+        {
+          "h": "M",
+          "t": "Según la agencia ANSA, entre las víctimas hay mujeres y niños. Los más chicos tenían entre 5 y 10 años. La fiscalía de Agrigento investiga el naufragio. El ministro del Interior italiano, Matteo Piantedosi, era esperado en la isla."
+        },
+        {
+          "h": "F",
+          "t": "Estados Unidos. La Cámara de Representantes aprobó en forma definitiva el jueves un proyecto de ley para prohibir la importación de automóviles chinos y lo envió al presidente Donald Trump para su promulgación.",
+          "hl": "Autos chinos"
+        },
+        {
+          "h": "M",
+          "t": "La iniciativa tuvo amplio respaldo bipartidista y busca prohibir durante al menos 15 años la importación, fabricación y venta de vehículos vinculados a China. Pekín criticó la medida."
+        },
+        {
+          "h": "F",
+          "t": "Ucrania. El embajador de Ucrania en el Reino Unido y excomandante en jefe de las Fuerzas Armadas, Valeri Zaluzhni, presentó su renuncia al presidente Volodímir Zelenski, según informó su asesora de prensa a Radio Free Europe.",
+          "hl": "Renuncia de Zaluzhni"
+        },
+        {
+          "h": "M",
+          "t": "La carta fue enviada el viernes al Ministerio de Relaciones Exteriores. Muchos ven a Zaluzhni como un posible candidato presidencial en Ucrania."
+        },
+        {
+          "h": "F",
+          "t": "Europa y Rusia. El ex primer ministro sueco Carl Bildt rechazó este sábado la idea de que Europa prepare una guerra contra Rusia. Escribió que nadie tiene intención de iniciarla y que la única exigencia es que Rusia no haga la guerra contra otros.",
+          "hl": "Bildt y Rusia"
+        },
+        {
+          "h": "M",
+          "t": "Mercados. Wall Street cerró el viernes una semana ganadora. Según el economista Daniel Lacalle, el Dow Jones subió 600 puntos y el Nasdaq avanzó casi 2 por ciento, en el tercer día de rebote.",
+          "hl": "Bolsas del mundo"
+        },
+        {
+          "h": "F",
+          "t": "En España, el Ibex 35 cerró el viernes en 19.003 puntos, con una suba de 0,88 por ciento en la jornada. En la semana quedó prácticamente plano, con una baja de 0,2 por ciento, según Forbes España."
+        },
+        {
+          "h": "M",
+          "t": "El petróleo volvió a la zona de los 90 dólares por barril, con la atención puesta en Oriente Próximo."
+        }
+      ]
     },
     {
-     "h": "M",
-     "t": "Por la mañana, cielo nuboso y cubierto, con precipitaciones y tormentas, y mejoras temporarias. Viento del sudeste al sector oeste, de 10 a 30 kilómetros por hora, con rachas de hasta 40. Por la tarde y la noche, cielo nuboso y cubierto, con baja probabilidad de precipitaciones."
-    },
-    {
-     "h": "F",
-     "t": "Mañana sábado 19, mínima de 17 y máxima de 27 grados. Cielo algo nuboso, con períodos nubosos. Por la tarde y la noche, ventoso, con viento del sector este y rachas de hasta 60 kilómetros por hora.",
-     "hl": "Próximos días"
-    },
-    {
-     "h": "M",
-     "t": "El domingo 20, mínima de 17 y máxima de 27 grados. Cielo nuboso, con períodos cubiertos por la mañana. Viento del noreste, de 20 a 40 kilómetros por hora, con rachas de hasta 50. Por la tarde, nuboso y viento del sector norte. Seguimos con el informativo."
+      "id": "color",
+      "title": "Noticia de color",
+      "label": "Noticia de color",
+      "lines": [
+        {
+          "h": "F",
+          "t": "Y cerramos con la noticia de color."
+        },
+        {
+          "h": "M",
+          "t": "Planetas inflados. Un astrónomo de la Universidad de Concepción, en Chile, lideró el hallazgo de dos planetas gigantes de densidad inusualmente baja.",
+          "hl": "Planetas inflados"
+        },
+        {
+          "h": "F",
+          "t": "El equipo encabezado por Jhon Yana Galarza confirmó la existencia de TOI 1927 b y TOI 2643 b, en el disco grueso de la Vía Láctea. Son los primeros planetas inflados descubiertos en esa región de la galaxia."
+        },
+        {
+          "h": "M",
+          "t": "El hallazgo desafía los modelos actuales de formación planetaria, porque el disco grueso está compuesto sobre todo por estrellas antiguas y pobres en metales. El estudio fue publicado en The Astronomical Journal."
+        },
+        {
+          "h": "F",
+          "t": "Hasta aquí el informativo de las 6. Soy Laura Méndez."
+        },
+        {
+          "h": "M",
+          "t": "Y yo, Andrés Ferreira. Que tengan un buen sábado. Radio CX20."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "uruguay",
-   "title": "Uruguay",
-   "label": "Uruguay",
-   "lines": [
+  ],
+  "sources": [
     {
-     "h": "F",
-     "t": "Uruguay. Comenzamos por la economía."
+      "title": "Inumet: pronóstico del área metropolitana",
+      "url": "https://www.inumet.gub.uy/tiempo/pronostico"
     },
     {
-     "h": "M",
-     "t": "El ministro de Economía y Finanzas, Gabriel Oddone, reconoció que la economía uruguaya cerrará 2026 con un crecimiento menor al proyectado por el gobierno.",
-     "hl": "Crecimiento económico"
+      "title": "METAR Carrasco (SUMU), Aviation Weather Center",
+      "url": "https://aviationweather.gov/data/metar/?ids=SUMU"
     },
     {
-     "h": "F",
-     "t": "En declaraciones al programa Quién es Quién, de Diamante FM y Canal 5, recogidas este viernes por El País, situó la expansión del producto entre 1,2 y 1,4 por ciento. La Rendición de Cuentas preveía 1,6 por ciento."
+      "title": "Uypress: Comercio y servicios, tres trimestres de caída",
+      "url": "https://www.uypress.net/Economia/Comercio-y-servicios-tres-trimestres-de-caida-y-un-2027-incierto-uc158732"
     },
     {
-     "h": "M",
-     "t": "Oddone relativizó la diferencia. Dijo que no es una situación dramática, sobre todo frente a las dificultades de otros países de la región."
+      "title": "Uypress: Orsi cierra 2026 con 49% de rechazo, según Usina",
+      "url": "https://www.uypress.net/Politica/Orsi-cierra-2026-con-49-de-rechazo-y-diez-ministros-con-saldo-negativo-segun-Usina-de-Percepcion-Ciudadana-uc158729"
     },
     {
-     "h": "F",
-     "t": "Según sus estimaciones, la inflación terminará el año próxima al 5 por ciento, algo por encima del objetivo de 4,5 por ciento del Banco Central. La última encuesta del Banco Central ubica en 1 por ciento la mediana de las estimaciones privadas de crecimiento para 2026."
+      "title": "Uypress: Justicia ordena a la IM informar sobre la reforma del transporte",
+      "url": "https://www.uypress.net/Actualidad/Justicia-ordena-a-la-IM-informar-sobre-la-reforma-del-transporte-uc158731"
     },
     {
-     "h": "M",
-     "t": "El ministro anticipó además un dólar más alto en 2027 y anunció nuevas reformas, en particular una revisión de las tarifas portuarias. Lo informó Uypress."
+      "title": "la diaria: renunció el director de la Comisión del Patrimonio, Marcel Suárez",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/renuncio-el-director-de-la-comision-del-patrimonio-cultural-de-la-nacion-marcel-suarez/"
     },
     {
-     "h": "F",
-     "t": "Precisamente en los puertos, Gerardo Rey asumió la presidencia de la Administración Nacional de Puertos y presentó los lineamientos de su gestión.",
-     "hl": "Presidencia de ANP"
+      "title": "Telemundo: paciente que asesinó a otra en el Vilardebó estaba aislada en el comedor",
+      "url": "https://www.teledoce.com/telemundo/nacionales/paciente-que-asesino-a-otra-en-el-vilardebo-estaba-aislada-en-el-comedor-del-hospital-por-brote-de-enfermedad-segun-sindicato/"
     },
     {
-     "h": "M",
-     "t": "Rey planteó tres pilares: confiabilidad, competitividad y sustentabilidad. Sostuvo que Uruguay puede convertirse en un hub regional."
+      "title": "Caras y Caretas: ASSE cerró hasta el lunes la emergencia del Vilardebó",
+      "url": "https://www.carasycaretas.com.uy/sociedad/asse-cerro-el-lunes-la-emergencia-del-vilardebo-la-muerte-una-interna-n102092"
     },
     {
-     "h": "F",
-     "t": "Confirmó que la revisión de las tarifas portuarias está en la etapa final de los estudios, y adelantó novedades en el corto plazo. Lo informó Diario La R."
+      "title": "la diaria: asumieron los nuevos directores sociales del BPS",
+      "url": "https://ladiaria.com.uy/articulo/2026/12/asumieron-los-nuevos-directores-sociales-del-bps/"
     },
     {
-     "h": "M",
-     "t": "En política, la vicepresidenta Carolina Cosse se refirió a la evaluación del gobierno en las encuestas.",
-     "hl": "Ritmo del gobierno"
+      "title": "Caras y Caretas: Pit-Cnt exige liberación de ciudadana uruguaya detenida en Argentina",
+      "url": "https://www.carasycaretas.com.uy/politica/pit-cnt-exige-liberacion-ciudadana-uruguaya-detenida-argentina-n102090"
     },
     {
-     "h": "F",
-     "t": "Consultada por mediciones de Equipos Consultores que ubican la aprobación del presidente Yamandú Orsi en 28 por ciento y la desaprobación en 46, Cosse separó dos planos. Dijo que hay temas de rumbo y temas de ritmo."
+      "title": "Bevsa: el dólar cerró la semana a la baja",
+      "url": "https://x.com/BevsaUruguay/status/2134004135741526179"
     },
     {
-     "h": "M",
-     "t": "Y agregó: \"Quizá no haya problemas en el rumbo, porque creo que hay una cantidad de cosas que están bien que se hagan. Quizá el problema está en el ritmo\"."
+      "title": "g1: salário mínimo de R$ 1.743 a partir de janeiro",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml"
     },
     {
-     "h": "F",
-     "t": "Sobre las diferencias dentro del Frente Amplio, afirmó que los desacuerdos a veces le parecen sanos. Lo informó Diario La R."
+      "title": "Agência Gov: AGU processa Meta e TikTok por anúncios de bets",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets"
     },
     {
-     "h": "M",
-     "t": "En derechos humanos, el Ministerio de Defensa entregó a la Institución Nacional de Derechos Humanos documentación del período 1973 a 1985.",
-     "hl": "Archivos de Defensa"
+      "title": "Reuters: la UE impone una multa de 1.910 millones a TikTok",
+      "url": "https://www.reuters.com/es/tecnologia/YPBMXPLPUZLHXIVMXUGKUDRUDU-2026-12-17/"
     },
     {
-     "h": "F",
-     "t": "La transferencia fue encabezada por la ministra de Defensa, Sandra Lazo. En representación de la institución participó la doctora Mariana Mota, que asumió la custodia de todo el material."
+      "title": "Enrique Carrier: la reforma de la ley Argentina Digital quedaría para 2027",
+      "url": "https://x.com/enriquecarrier/status/2133906889557598401"
     },
     {
-     "h": "M",
-     "t": "Parte de la documentación estaba guardada en una caja fuerte del despacho de la ministra. También se entregaron 19 cajas que permanecían precintadas, y otras cuatro con material fotográfico, microfilmaciones y documentos. Lo informó Diario La R."
+      "title": "Teletime: MCom define diretrizes para saldo dos compromissos do leilão 5G",
+      "url": "https://x.com/TeletimeNews/status/2133900069120418075"
     },
     {
-     "h": "F",
-     "t": "Y en el sistema financiero, el Banco Central informó que el Parlamento aprobó la creación del Sistema de Finanzas Abiertas, en el marco de la Ley de Competitividad y Reducción del Costo de Vida.",
-     "hl": "Finanzas abiertas"
+      "title": "ICI: budgets 2027 définitivement adoptés à l'Assemblée",
+      "url": "https://www.ici.fr/infos/economie-social/budget-2027-les-grandes-mesures-du-texte-en-passe-d-etre-definitivement-adopte-8867547"
     },
     {
-     "h": "M",
-     "t": "Según el Banco Central, la nueva legislación fortalece el control de las personas y las empresas sobre sus datos financieros, y abre oportunidades para acceder a mejores condiciones de financiamiento."
+      "title": "ANSA: gommone contro gli scogli a Lampedusa, almeno 15 morti",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-con-migranti-a-bordo-contro-la-scogliera-a-lampedusa-almeno-15-morti_96342136-aa0e-4895-a866-eb2905301958.html"
     },
     {
-     "h": "F",
-     "t": "El dólar, según Bevsa, cerró el jueves a la baja, en 41 pesos con 572 milésimos."
+      "title": "Telemundo: Congreso de EE.UU. aprobó ley para prohibir la importación de autos chinos",
+      "url": "https://www.teledoce.com/telemundo/internacionales/con-amplio-respaldo-republicano-y-democrata-congreso-de-ee-uu-aprobo-ley-para-prohibir-la-importacion-de-autos-chinos/"
+    },
+    {
+      "title": "RFE/RL: Zaluzhniy submits resignation as ambassador to UK",
+      "url": "https://www.rferl.org/a/ukraine-zaluzhniy-britain-ambassador-war-russia/33923749.html"
+    },
+    {
+      "title": "Carl Bildt sobre la narrativa del Kremlin",
+      "url": "https://x.com/carlbildt/status/2134210789242277972"
+    },
+    {
+      "title": "Daniel Lacalle: Dow gains 600 points, Nasdaq rises almost 2%",
+      "url": "https://x.com/dlacalle_IA/status/2134061019798335711"
+    },
+    {
+      "title": "Forbes España: el Ibex 35 cierra la semana plano",
+      "url": "https://forbes.es/ultima-hora/1093124/el-ibex-35-cierra-la-semana-plano-en-los-19-000-puntos-02-con-el-crudo-en-90-dolares-el-barril/"
+    },
+    {
+      "title": "Cooperativa Ciencia: dos inéditos planetas inflados",
+      "url": "https://www.cooperativaciencia.cl/ciencia/2026/12/18/astronomo-udec-lidera-hallazgo-de-dos-ineditos-planetas-inflados-que-desafian-teorias/"
     }
-   ]
-  },
-  {
-   "id": "industria",
-   "title": "Industria y telecomunicaciones",
-   "label": "Industria y telecos",
-   "lines": [
-    {
-     "h": "M",
-     "t": "Industria y telecomunicaciones. Vamos a Brasil."
-    },
-    {
-     "h": "F",
-     "t": "El Ministerio de Comunicaciones de Brasil estudia un préstamo externo para viabilizar la construcción de un cable submarino a lo largo de la costa brasileña.",
-     "hl": "Cable submarino"
-    },
-    {
-     "h": "M",
-     "t": "Lo planteó el jueves el secretario de Telecomunicaciones, Hermano Tercius, tras un intento frustrado de obtener recursos este año. Según el ministerio, la operación sería económicamente viable, y un crédito con intereses reducidos podría alcanzar para concretarla."
-    },
-    {
-     "h": "F",
-     "t": "El cable uniría Fortaleza con San Pablo, con ramales hacia ciudades como Recife, Natal, João Pessoa, Salvador, Vitória y Río de Janeiro. También se analiza extenderlo hasta la región sur. Lo informó Teletime."
-    },
-    {
-     "h": "M",
-     "t": "El mismo ministerio estudia reducir exigencias a las empresas que instalen centros de datos en regiones con excedente de energía renovable.",
-     "hl": "Centros de datos"
-    },
-    {
-     "h": "F",
-     "t": "Esas empresas podrían quedar exentas de construir infraestructura adicional de generación y distribución de electricidad. El objetivo es aprovechar la energía que hoy deja de generarse por falta de demanda."
-    },
-    {
-     "h": "M",
-     "t": "La propuesta todavía debe discutirse con el Ministerio de Minas y Energía. Entre los estados que podrían ser contemplados figuran Río Grande del Norte y Bahía. Lo informó Teletime."
-    },
-    {
-     "h": "F",
-     "t": "En la industria tecnológica, Reuters informó que Huawei busca duplicar en 2027 el volumen de chips de inteligencia artificial que envía, hasta más de 2 millones de unidades.",
-     "hl": "Chips de Huawei"
-    },
-    {
-     "h": "M",
-     "t": "La compañía china busca ganar participación frente a su rival estadounidense Nvidia. Según Reuters, pidió a algunos clientes que consigan por su cuenta la memoria de alto ancho de banda, debido a las restricciones de exportación de Estados Unidos."
-    },
-    {
-     "h": "F",
-     "t": "En Uruguay, el economista Gustavo Gómez Germano destacó la política aprobada por la ANEP, con la colaboración de Ceibal, sobre el uso de celulares en las aulas.",
-     "hl": "Celulares en aulas"
-    },
-    {
-     "h": "M",
-     "t": "Gómez Germano señaló que Uruguay apuesta a la regulación y no a la prohibición, con criterios comunes para todo el sistema educativo."
-    }
-   ]
-  },
-  {
-   "id": "economia",
-   "title": "Economía y geopolítica",
-   "label": "Economía y geopolítica",
-   "lines": [
-    {
-     "h": "F",
-     "t": "Economía y geopolítica. El Banco Central Europeo subió los tipos de interés."
-    },
-    {
-     "h": "M",
-     "t": "El Banco Central Europeo subió ayer sus tres tipos de interés oficiales en 25 puntos básicos. La tasa de depósito pasará al 2,75 por ciento desde el 23 de diciembre. Es la tercera suba de este año.",
-     "hl": "Suba del BCE"
-    },
-    {
-     "h": "F",
-     "t": "El banco central explicó que la perturbación energética que comenzó en marzo resultó más persistente, y que generará mayores presiones inflacionarias, sobre todo a corto plazo."
-    },
-    {
-     "h": "M",
-     "t": "Las nuevas proyecciones sitúan la inflación general en un promedio de 3,1 por ciento en 2026 y en 2027, de 2,3 por ciento en 2028 y de 2 por ciento en 2029."
-    },
-    {
-     "h": "F",
-     "t": "La presidenta del BCE, Christine Lagarde, en una entrevista a Televisión Española, no descartó nuevas subas de tipos en 2027, ya con Pablo Hernández de Cos al frente."
-    },
-    {
-     "h": "M",
-     "t": "En Asia, el Banco de Japón elevó su tasa de interés en 25 puntos básicos, al 1,5 por ciento, el nivel más alto en 31 años. La decisión no fue unánime: se aprobó por 7 votos a 2.",
-     "hl": "Banco de Japón"
-    },
-    {
-     "h": "F",
-     "t": "El analista brasileño Dan Kawa señaló que fue la tercera alza del año, algo que no ocurría desde 1989. Según Kawa, su presidente, Kazuo Ueda, indicó que el ciclo de ajuste continuará."
-    },
-    {
-     "h": "M",
-     "t": "En Estados Unidos, el Congreso anuló el jueves el veto del presidente Donald Trump a la ley que exige la publicación de más archivos del caso Jeffrey Epstein.",
-     "hl": "Veto anulado"
-    },
-    {
-     "h": "F",
-     "t": "La Cámara de Representantes y el Senado votaron en rápida sucesión. Según CNN, es la primera anulación de un veto en el segundo mandato de Trump. La ley ya entra en vigor."
-    },
-    {
-     "h": "M",
-     "t": "El secretario de Justicia, Todd Blanche, dijo que el Departamento de Justicia está preparado para impugnar partes de la nueva ley ante los tribunales."
-    },
-    {
-     "h": "F",
-     "t": "En la región, el Senado argentino aprobó con modificaciones el presupuesto para 2027. El texto deberá volver a la Cámara de Diputados.",
-     "hl": "Presupuesto argentino"
-    },
-    {
-     "h": "M",
-     "t": "Fue respaldado por 44 votos a favor, 27 en contra y una abstención. La Cámara Alta elevó la partida para las universidades nacionales. El proyecto prevé para 2027 un crecimiento del 4 por ciento y una inflación del 18. Lo informó Infobae."
-    },
-    {
-     "h": "F",
-     "t": "Los mercados. Wall Street cerró ayer con fuertes subas, impulsado por la recuperación de las acciones vinculadas a la inteligencia artificial y los semiconductores.",
-     "hl": "Bolsas del mundo"
-    },
-    {
-     "h": "M",
-     "t": "El Nasdaq subió 4,14 por ciento. El S&P 500 avanzó 3,19 por ciento, su segunda mejor jornada del año. Y el Dow Jones ganó 2,21 por ciento, más de 1.000 puntos, según El Boletín."
-    },
-    {
-     "h": "F",
-     "t": "Nvidia subió 11,75 por ciento y AMD, 11,60. Después del cierre, Micron perdió más de 6 por ciento, pese a presentar resultados récord."
-    },
-    {
-     "h": "M",
-     "t": "Esta mañana, la Bolsa española abría con una leve baja del 0,14 por ciento, por encima de los 18.800 puntos, después de cerrar ayer con una suba de más del 1 por ciento, según EFE."
-    },
-    {
-     "h": "F",
-     "t": "Dan Kawa observa que el jueves hubo una fuerte recuperación de los activos de riesgo en todo el mundo, después de una primera quincena de diciembre marcada por la presión vendedora.",
-     "hl": "Mirada de analistas"
-    },
-    {
-     "h": "M",
-     "t": "Kawa agrega que esta mañana esos activos devolvían una parte pequeña de las ganancias de ayer. Y señala que grandes gestores globales han ampliado sus posiciones en bonos del Tesoro de Estados Unidos, con rendimientos cercanos al 5 por ciento."
-    }
-   ]
-  },
-  {
-   "id": "color",
-   "title": "Noticia de color",
-   "label": "Noticia de color",
-   "lines": [
-    {
-     "h": "F",
-     "t": "Y cerramos con la noticia de color."
-    },
-    {
-     "h": "M",
-     "t": "Un docente uruguayo creó una plataforma para que la tecnología ayude a aprender sin dejar a nadie atrás. Pablo Buydid, profesor de informática y robótica, con más de 15 años de aula, impulsó Stemio, un conjunto de aplicaciones educativas con inteligencia artificial.",
-     "hl": "Plataforma educativa"
-    },
-    {
-     "h": "F",
-     "t": "La propuesta busca aliviar parte del trabajo de los docentes y atender distintas formas de aprendizaje, incluidas las de estudiantes neurodivergentes. Buydid contó que un diagnóstico de Asperger lo llevó a revisar su propia experiencia en el sistema educativo."
-    },
-    {
-     "h": "M",
-     "t": "Stemio cuenta hoy con más de 250 usuarios, también en Chile, México y Perú. Lo informó la diaria."
-    },
-    {
-     "h": "F",
-     "t": "Hasta aquí el informativo de las 6. Soy Laura Méndez."
-    },
-    {
-     "h": "M",
-     "t": "Y yo, Andrés Ferreira. Que tengan un buen viernes. Radio CX20."
-    }
-   ]
-  }
- ],
- "sources": [
-  {
-   "title": "Inumet: pronóstico del área metropolitana",
-   "url": "https://www.inumet.gub.uy/tiempo/pronostico"
-  },
-  {
-   "title": "Inumet: advertencias meteorológicas",
-   "url": "https://www.inumet.gub.uy/alerta"
-  },
-  {
-   "title": "METAR Carrasco (SUMU), Aviation Weather Center",
-   "url": "https://aviationweather.gov/data/metar/?ids=SUMU"
-  },
-  {
-   "title": "Inumet: condiciones de la advertencia mejoraron en forma temporaria",
-   "url": "https://x.com/Inumet_/status/2133751673621258374"
-  },
-  {
-   "title": "Uypress: Oddone admite menor crecimiento y prepara nuevas reformas",
-   "url": "https://www.uypress.net/Economia/Oddone-admite-menor-crecimiento-y-prepara-nuevas-reformas-uc158711"
-  },
-  {
-   "title": "Diario La R: Gerardo Rey asumió la presidencia de la ANP",
-   "url": "https://grupormultimedio.com/gerardo-rey-asumio-la-presidencia-de-la-anp-y-definio-tres-pilares-para-la-gestion-portuaria-id214191/"
-  },
-  {
-   "title": "Diario La R: Cosse y la gestión de gobierno",
-   "url": "https://grupormultimedio.com/cosse-y-la-gestion-de-gobierno-quizas-no-haya-problemas-en-el-rumbo-quizas-el-problema-esta-en-el-ritmo-id214188/"
-  },
-  {
-   "title": "Diario La R: Defensa entregó documentación 1973-1985 a la INDDHH",
-   "url": "https://grupormultimedio.com/defensa-entrego-documentacion-del-periodo-1973-1985-a-la-institucion-nacional-de-derechos-humanos-id214109/"
-  },
-  {
-   "title": "Banco Central del Uruguay: Sistema de Finanzas Abiertas",
-   "url": "https://x.com/BancoCentral_Uy/status/2133658427134206044"
-  },
-  {
-   "title": "Bevsa: dólar del jueves",
-   "url": "https://x.com/BevsaUruguay/status/2133643999013396580"
-  },
-  {
-   "title": "Teletime: MCom estuda empréstimo para cabo submarino",
-   "url": "https://teletime.com.br/17/12/2026/mcom-estuda-emprestimo-cabo-submarino/"
-  },
-  {
-   "title": "Teletime: data centers em áreas com sobra de energia",
-   "url": "https://teletime.com.br/17/12/2026/data-centers-sobra-energia/"
-  },
-  {
-   "title": "Reuters: Huawei aims to double AI chip shipments in 2027",
-   "url": "https://x.com/ReutersTech/status/2133828382760538320"
-  },
-  {
-   "title": "Gustavo Gómez Germano: uso de celulares en las aulas",
-   "url": "https://x.com/gusgomezgermano/status/2133674274099790201"
-  },
-  {
-   "title": "BCE: decisiones de política monetaria, 17 de diciembre de 2026",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
-  },
-  {
-   "title": "RTVE: Lagarde no descarta más subidas de tipos en 2027",
-   "url": "https://x.com/rtvenoticias/status/2133828360060952604"
-  },
-  {
-   "title": "Dan Kawa: Banco de Japón elevó la tasa a 1,5%",
-   "url": "https://x.com/DanKawa2/status/2133843487447458035"
-  },
-  {
-   "title": "CNN en Español: el Congreso anula el veto de Trump sobre los archivos de Epstein",
-   "url": "https://cnnespanol.cnn.com/2026/12/17/eeuu/camara-anula-veto-trump-epstein-trax"
-  },
-  {
-   "title": "Infobae: el Senado argentino aprueba con modificaciones el Presupuesto 2027",
-   "url": "https://www.infobae.com/america/agencias/2026/12/18/el-senado-aprueba-con-modificaciones-el-presupuesto-2027-que-vuelve-a-la-camara-de-diputados/"
-  },
-  {
-   "title": "El Boletín: Wall Street se dispara",
-   "url": "https://www.elboletin.com/wall-street-se-dispara-con-una-subida-del-414-del-nasdaq-y-mas-de-1-000-puntos-de-avance-del-dow-jones/"
-  },
-  {
-   "title": "EFE: la Bolsa española abre con leve caída",
-   "url": "https://x.com/EFEnoticias/status/2133840009899676013"
-  },
-  {
-   "title": "Dan Kawa: Risk-on & Risk-off, 18 de diciembre",
-   "url": "https://x.com/DanKawa2/status/2133843468195627186"
-  },
-  {
-   "title": "Dan Kawa: gestores amplían posiciones en Treasuries",
-   "url": "https://x.com/DanKawa2/status/2133843477456728322"
-  },
-  {
-   "title": "la diaria: un docente uruguayo creó una plataforma para aprender",
-   "url": "https://ladiaria.com.uy/futuro/articulo/2026/12/un-docente-uruguayo-creo-una-plataforma-para-que-la-tecnologia-ayude-a-aprender-sin-dejar-a-nadie-atras/"
-  }
- ]
+  ]
 }
