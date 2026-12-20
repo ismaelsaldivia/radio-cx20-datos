@@ -1,6 +1,6 @@
 {
   "edition": "06:00",
-  "generated_at": "2026-12-19T06:02:06-03:00",
+  "generated_at": "2026-12-20T05:55:45-03:00",
   "hosts": {
     "M": "Andrés Ferreira",
     "F": "Laura Méndez"
@@ -13,7 +13,7 @@
       "lines": [
         {
           "h": "M",
-          "t": "Las 6 de la mañana en todo el país. Sábado 19 de diciembre. Radio CX20, el informativo.",
+          "t": "Las 6 de la mañana en todo el país. Domingo 20 de diciembre. Radio CX20, el informativo.",
           "hl": "Buenos días"
         },
         {
@@ -22,26 +22,39 @@
         },
         {
           "h": "M",
-          "t": "Montevideo, ahora: cielo con pocas nubes. En el aeropuerto de Carrasco, a las 5, había 21 grados. Viento del este-sudeste, leve, de unos 15 kilómetros por hora.",
+          "t": "Montevideo, ahora: cielo con nubes altas. En el aeropuerto de Carrasco, a las 5, había 20 grados. La humedad era de 88 por ciento. Viento del este-sudeste, leve, de unos 9 kilómetros por hora.",
           "hl": "Montevideo hoy"
         },
         {
           "h": "F",
-          "t": "El pronóstico. Según Inumet, hoy sábado en el área metropolitana la mínima será de 17 grados y la máxima, de 27.",
+          "t": "El pronóstico. Según Inumet, hoy domingo en el área metropolitana la mínima será de 20 grados y la máxima, de 30.",
           "hl": "Pronóstico de hoy"
         },
         {
           "h": "M",
-          "t": "Por la mañana, cielo algo nuboso y nuboso, con probable formación de tormentas aisladas. Viento del sector este, de 10 a 30 kilómetros por hora, con rachas de hasta 40 en zonas costeras. Por la tarde y la noche, algo nuboso, con períodos nubosos, y ventoso. Viento del este al noreste, de 20 a 40 kilómetros por hora, con rachas de hasta 60."
+          "t": "Por la mañana, cielo nuboso a cubierto, con precipitaciones y probables tormentas. Viento del noreste al norte, de 20 a 40 kilómetros por hora, con rachas de hasta 50. Luego irá amainando."
         },
         {
           "h": "F",
-          "t": "Mañana domingo 20, mínima de 17 y máxima de 30 grados. Por la mañana, cielo nuboso, con períodos cubiertos y probables precipitaciones. Viento del noreste al este, de 20 a 40 kilómetros por hora, con rachas de hasta 50. Por la tarde y la noche, nuboso, con períodos cubiertos y probables precipitaciones aisladas.",
-          "hl": "Próximos días"
+          "t": "Por la tarde y la noche, cielo nuboso, con períodos de cubierto, y probable formación de tormentas aisladas. Viento variable, de 0 a 10 kilómetros por hora, rotando al sector este, de 10 a 40."
         },
         {
           "h": "M",
-          "t": "El lunes 21, mínima de 19 y máxima de 28 grados. Cielo nuboso y cubierto. Por la mañana, neblinas y bancos de niebla. Viento del sector este. Por la tarde y la noche, viento del sudeste, de 20 a 40 kilómetros por hora. Seguimos con el informativo."
+          "t": "Advertencia de Inumet. Rige una advertencia amarilla por tormentas fuertes, vigente hasta las 8 y 50 de esta mañana.",
+          "hl": "Alertas Inumet"
+        },
+        {
+          "h": "F",
+          "t": "Alcanza localidades de Salto, Paysandú, Tacuarembó, Durazno, Cerro Largo, Florida y Treinta y Tres, y también de Colonia, San José y Soriano. Puede haber lluvias abundantes, granizo y rachas muy fuertes."
+        },
+        {
+          "h": "M",
+          "t": "Los próximos días. Mañana lunes 21, mínima de 19 y máxima de 32 grados. Cielo nuboso y cubierto, con probable formación de tormentas aisladas.",
+          "hl": "Próximos días"
+        },
+        {
+          "h": "F",
+          "t": "El martes 22, mínima de 19 y máxima de 27 grados. Cielo cubierto, con precipitaciones y tormentas aisladas. Seguimos con el informativo."
         }
       ]
     },
@@ -51,83 +64,78 @@
       "label": "Uruguay",
       "lines": [
         {
-          "h": "F",
+          "h": "M",
           "t": "Uruguay."
         },
         {
+          "h": "F",
+          "t": "Competitividad. El Ministerio de Economía y Finanzas espera que la ley de competitividad tenga impacto a mediano plazo, y busca continuar la desregulación con mesas de simplificación.",
+          "hl": "Ley de competitividad"
+        },
+        {
           "h": "M",
-          "t": "Comercio y servicios. Las ventas del sector acumulan nueve meses de retroceso. Así lo indica la última encuesta de actividad de la Cámara de Comercio y Servicios del Uruguay, difundida hoy sábado.",
-          "hl": "Comercio y servicios"
+          "t": "La norma, impulsada por el ministro Gabriel Oddone, tuvo sanción definitiva el martes, tras cinco meses en el Parlamento."
         },
         {
           "h": "F",
-          "t": "En el tercer trimestre, las ventas reales bajaron cero coma seis por ciento frente al mismo período del año anterior. El relevamiento abarcó 272 empresas, con más de 11.000 trabajadores."
+          "t": "Crea la figura del importador subsiguiente, refuerza la defensa de la competencia y establece un sistema de finanzas abiertas."
         },
         {
           "h": "M",
-          "t": "Las más afectadas son las empresas más chicas. Las microempresas registraron una caída de 9,4 por ciento. Las pequeñas retrocedieron 4,7 por ciento. Las grandes mantuvieron su nivel de actividad."
+          "t": "Álvaro Lalanne, asesor del ministerio, dijo a la diaria que salió una ley mejor de la presentada. Señaló que las finanzas abiertas quedaron con más matices."
         },
         {
           "h": "F",
-          "t": "Por rubros, los servicios cayeron 7,6 por ciento, mientras que el comercio creció apenas cero coma dos. La gastronomía acumula seis trimestres consecutivos de baja."
+          "t": "Opinión pública. El politólogo Ignacio Zuasnabar, director de Opinión Pública de Equipos Consultores, afirmó que 2026 fue el peor año de evaluación del liderazgo político uruguayo desde que hay medición en el país.",
+          "hl": "Liderazgo político"
         },
         {
           "h": "M",
-          "t": "Alejandro Cavallo, de Equipos Consultores, vinculó el debilitamiento del consumo con el estancamiento del empleo y la desaceleración de los salarios."
+          "t": "Lo dijo en Punta del Este. Señaló que el desgaste alcanza al oficialismo y a la oposición."
         },
         {
           "h": "F",
-          "t": "Opinión pública. El gobierno de Yamandú Orsi cierra 2026 con 49 por ciento de desaprobación, según la última encuesta de la Usina de Percepción Ciudadana, publicada el viernes por la diaria.",
-          "hl": "Evaluación del gobierno"
+          "t": "Comparó el momento con la crisis política de 2017 y 2018, y dijo que la valoración de los dirigentes está hoy por debajo de aquella etapa."
         },
         {
           "h": "M",
-          "t": "El 27 por ciento aprueba la gestión del presidente. El 21 por ciento se ubica en una posición intermedia. Los resultados son prácticamente iguales a los de agosto."
+          "t": "La última medición de Equipos ubica la aprobación de la gestión del presidente Yamandú Orsi en 28 por ciento. La desaprobación es de 46 por ciento, y un 24 por ciento se ubica en una posición intermedia. Lo informó Uypress."
         },
         {
           "h": "F",
-          "t": "El 62 por ciento de los encuestados menciona la seguridad pública entre los principales desaciertos del gobierno. Diez de los 14 ministros tienen saldo negativo."
+          "t": "Turismo. La Cámara de Turismo pidió al presidente Orsi reforzar el presupuesto del Ministerio de Turismo. Su presidente, Fernando Tapia, dijo que esa partida está hoy 42 por ciento por debajo de la que tenía la cartera en 2013.",
+          "hl": "Presupuesto del turismo"
         },
         {
           "h": "M",
-          "t": "Transporte. La Justicia condenó a la Intendencia de Montevideo a entregar información detallada sobre la reforma del transporte metropolitano.",
-          "hl": "Reforma del transporte"
+          "t": "Tapia vio una gran oportunidad en Brasil y dijo que los pronósticos catastróficos sobre El Niño afectaron la actividad y prácticamente no se cumplieron. Lo informó Telemundo."
         },
         {
           "h": "F",
-          "t": "La demanda la presentó el diputado colorado Juan Martín Jorge, que pidió conocer los fundamentos de la elección del sistema de ómnibus de tránsito rápido, el BRT, frente al tranvía."
+          "t": "Derechos humanos. El Ministerio de Defensa incorporará a la formación de las Fuerzas Armadas el estudio de sentencias judiciales firmes por crímenes de la dictadura, a partir de febrero de 2027.",
+          "hl": "Formación militar"
         },
         {
           "h": "M",
-          "t": "El juez Alejandro Martínez de las Heras consideró insuficiente la respuesta de la comuna y le dio diez días corridos para cumplir. Lo informó Uypress."
+          "t": "La medida cumple la sentencia de 2021 de la Corte Interamericana en el caso Maidanik, vinculado a las Muchachas de Abril. Lo informó Uypress."
         },
         {
           "h": "F",
-          "t": "Patrimonio. El director de la Comisión del Patrimonio Cultural de la Nación, Marcel Suárez, renunció el viernes ante el ministro de Educación y Cultura, José Carlos Mahía.",
-          "hl": "Renuncia en Patrimonio"
+          "t": "Argentina. El consulado uruguayo sigue con atención el caso de Ana María Parnas, una militante uruguaya de los derechos humanos, de 75 años, detenida en el país vecino.",
+          "hl": "Detenida en Argentina"
         },
         {
           "h": "M",
-          "t": "Suárez habló de diferencias con autoridades del ministerio y dijo que la decisión fue personal. Es la novena renuncia en el organismo en lo que va del año. Lo informó la diaria."
+          "t": "La Justicia argentina la vincula a la fuga del italiano Leonardo Bertulazzi. Fue detenida el 17 de diciembre. El PIT-CNT repudió el caso. Lo informó la diaria."
         },
         {
           "h": "F",
-          "t": "Salud. El sindicato del Hospital Vilardebó denunció que la muerte de una paciente a manos de otra usuaria ocurrió en un comedor usado como sala de aislamiento por un brote infeccioso.",
-          "hl": "Caso Vilardebó"
+          "t": "Cultura. Murió el sábado en Buenos Aires el humorista y narrador argentino Luis Landriscina, el mismo día en que cumplía 91 años.",
+          "hl": "Adiós a Landriscina"
         },
         {
           "h": "M",
-          "t": "Desde el sindicato señalaron que venían reclamando que ese comedor no era un lugar adecuado para aislar pacientes. ASSE cerró hasta el lunes la emergencia del hospital."
-        },
-        {
-          "h": "F",
-          "t": "Seguridad social. El viernes asumieron los nuevos directores sociales del Banco de Previsión Social. Lorena Roqueta representa a los activos, Estela Ovelar a los pasivos y Jorge Fernández a las empresas.",
-          "hl": "Directorio del BPS"
-        },
-        {
-          "h": "M",
-          "t": "Dólar. El dólar cerró la semana a la baja. La cotización del Banco Central, promedio de Bevsa, fue de 41 pesos con 524 milésimos. Bajó cero coma doce por ciento en la jornada y sube 6,36 por ciento en el año.",
-          "hl": "Dólar"
+          "t": "El presidente Orsi se sumó a las condolencias y lo definió como un gigante de nuestra cultura rioplatense."
         }
       ]
     },
@@ -142,47 +150,47 @@
         },
         {
           "h": "M",
-          "t": "Brasil. El salario mínimo será de 1.743 reales a partir de enero de 2027, con pago en febrero. Lo confirmó el Ministerio de Planeamiento y Presupuesto.",
-          "hl": "Salario mínimo"
+          "t": "Transporte fluvial. Buquebus reforzará sus servicios ante la temporada alta, mientras supera dificultades operativas desde la llegada del China Zorrilla, el mayor ferry eléctrico del mundo.",
+          "hl": "China Zorrilla"
         },
         {
           "h": "F",
-          "t": "Hoy el mínimo es de 1.621 reales. El aumento será de 122 reales, un 7,52 por ciento."
+          "t": "Opera desde el 22 de octubre y ya llevó a más de 180.000 pasajeros. Tiene capacidad para 2.100 pasajeros y 225 vehículos."
         },
         {
           "h": "M",
-          "t": "Según el Dieese, el salario mínimo es referencia para 62,6 millones de brasileños. El decreto presidencial debería publicarse antes de Navidad. Lo informó G1."
+          "t": "Mide 130 metros de eslora y 32 de manga. Su incorporación supuso una inversión estimada en 170 millones de dólares."
         },
         {
           "h": "F",
-          "t": "Apuestas en línea. La Abogacía General de la Unión de Brasil presentó el viernes una acción civil pública contra Meta y TikTok por difundir anuncios pagos de casas de apuestas después de la prohibición de esa actividad.",
-          "hl": "Anuncios de apuestas"
+          "t": "La empresa atribuyó los inconvenientes a los sistemas de recarga eléctrica. Puertos amplía la terminal de Colonia por 31 millones de dólares. Lo informó Uypress."
         },
         {
           "h": "M",
-          "t": "La Unión reclama la restitución de al menos 3,14 millones de reales: 1,77 millones de Meta y 1,37 millones de TikTok. También pide indemnización por daño moral colectivo."
+          "t": "Brasil. Desde marzo de 2027, el Banco Central limitará el dinero recibido de noche, fines de semana y feriados que puede volver a transferirse de inmediato.",
+          "hl": "Límites contra fraudes"
         },
         {
           "h": "F",
-          "t": "Además, pide a la Justicia que obligue a las empresas a bloquear nuevos anuncios de apuestas dirigidos al público brasileño. Las apuestas de cuota fija fueron prohibidas en Brasil en setiembre."
+          "t": "El tope será de 7.000 reales para personas físicas y de 30.000 para empresas. Busca frenar el movimiento rápido de dinero de origen fraudulento. Lo informó Exame."
         },
         {
           "h": "M",
-          "t": "Europa. La Comisión Europea multó a TikTok con 1.910 millones de euros por el diseño adictivo de la aplicación. Es la mayor sanción aplicada hasta ahora bajo la Ley de Servicios Digitales.",
-          "hl": "Multa a TikTok"
+          "t": "Inteligencia artificial. El proyecto de marco legal de la inteligencia artificial en Brasil, el PL 2338, será votado el lunes 21 por el Congreso.",
+          "hl": "Ley de IA"
         },
         {
           "h": "F",
-          "t": "Bruselas cuestiona funciones como el desplazamiento infinito y la reproducción automática de videos. TikTok rechazó la sanción y anunció que la recurrirá. La multa fue anunciada el jueves 17."
+          "t": "La asociación AbraCloud pidió cambios. Sostiene que el texto encarece producir inteligencia artificial en el país."
         },
         {
           "h": "M",
-          "t": "Telecomunicaciones. El analista Enrique Carrier señaló que la reforma de la ley Argentina Digital quedaría para 2027, y que Argentina todavía debe expandir su infraestructura de conectividad.",
-          "hl": "Conectividad regional"
+          "t": "Espectro. El Tribunal de Cuentas de la Unión determinó que Anatel abra un procedimiento para anular la prórroga, hasta 2032, de las autorizaciones de espectro de TIM en las bandas de 900 y 1.800 megahercios.",
+          "hl": "Espectro de TIM"
         },
         {
           "h": "F",
-          "t": "En Brasil, el Ministerio de Comunicaciones definió esta semana las directrices para aplicar el saldo de los compromisos del remate de frecuencias de 5G, según informó Teletime."
+          "t": "El fallo se publicó el 16 de diciembre y da 15 días al regulador. Conexis, que representa a las grandes operadoras, anunció que recurrirá. Lo informó Teletime el viernes 18."
         }
       ]
     },
@@ -197,57 +205,57 @@
         },
         {
           "h": "F",
-          "t": "Francia. La Asamblea Nacional aprobó de forma definitiva el viernes los presupuestos del Estado y de la Seguridad Social para 2027.",
-          "hl": "Presupuesto francés"
+          "t": "Francia. Unas 73.000 personas se manifestaron el sábado en todo el país contra el alto costo de la vida y la falta de futuro para la juventud. Hubo 662 detenidos, 163 de ellos en París.",
+          "hl": "Protestas en Francia"
         },
         {
           "h": "M",
-          "t": "El primer ministro, Sébastien Lecornu, recurrió varias veces al artículo 49.3 y superó otras tantas mociones de censura. El gobierno busca llevar el déficit público al 5 por ciento del producto."
+          "t": "En la capital se congregaron unos 5.500 manifestantes. También hubo convocatorias en Rennes, Lyon, Estrasburgo y Marsella."
         },
         {
           "h": "F",
-          "t": "Migración. Al menos 15 migrantes murieron el viernes cuando la embarcación neumática en la que viajaban chocó contra una zona rocosa cerca de Lampedusa, en Italia. Otras 32 personas fueron rescatadas.",
-          "hl": "Tragedia en Lampedusa"
+          "t": "Hubo 70.000 policías y gendarmes desplegados. El ministro del Interior, Laurent Nuñez, dijo que se evitaron los disturbios y los saqueos, salvo un saqueo en Rennes."
         },
         {
           "h": "M",
-          "t": "Según la agencia ANSA, entre las víctimas hay mujeres y niños. Los más chicos tenían entre 5 y 10 años. La fiscalía de Agrigento investiga el naufragio. El ministro del Interior italiano, Matteo Piantedosi, era esperado en la isla."
+          "t": "Israel. Miles de seguidores de Benjamin Netanyahu volvieron a manifestarse en Tel Aviv contra el gobierno del primer ministro Gadi Eisenkot. La policía debió intervenir cuando los manifestantes cortaron la circunvalación.",
+          "hl": "Protestas en Israel"
         },
         {
           "h": "F",
-          "t": "Estados Unidos. La Cámara de Representantes aprobó en forma definitiva el jueves un proyecto de ley para prohibir la importación de automóviles chinos y lo envió al presidente Donald Trump para su promulgación.",
-          "hl": "Autos chinos"
+          "t": "El sábado hubo 11 arrestados y 10 policías heridos. Netanyahu pidió mantener la presión. Eisenkot dijo que no se rendirá y que esta semana se reunirá con Donald Trump."
         },
         {
           "h": "M",
-          "t": "La iniciativa tuvo amplio respaldo bipartidista y busca prohibir durante al menos 15 años la importación, fabricación y venta de vehículos vinculados a China. Pekín criticó la medida."
+          "t": "Estados Unidos. El Senado no logró aprobar la ley anual de política de defensa, por primera vez en más de 60 años. En la misma madrugada del domingo renovó por tres meses una autoridad clave de vigilancia, por 73 votos contra 25.",
+          "hl": "Senado estadounidense"
         },
         {
           "h": "F",
-          "t": "Ucrania. El embajador de Ucrania en el Reino Unido y excomandante en jefe de las Fuerzas Armadas, Valeri Zaluzhni, presentó su renuncia al presidente Volodímir Zelenski, según informó su asesora de prensa a Radio Free Europe.",
-          "hl": "Renuncia de Zaluzhni"
+          "t": "Cuba. El presidente Miguel Díaz-Canel dijo el sábado que su país no desea la confrontación con Estados Unidos, pero que cualquier agresor encontrará el infierno en la tierra.",
+          "hl": "Tensión con Cuba"
         },
         {
           "h": "M",
-          "t": "La carta fue enviada el viernes al Ministerio de Relaciones Exteriores. Muchos ven a Zaluzhni como un posible candidato presidencial en Ucrania."
+          "t": "Habló al clausurar la última sesión anual del Parlamento cubano, un día después de que Donald Trump dijera que algo muy dramático y positivo ocurrirá en Cuba en los próximos dos años."
         },
         {
           "h": "F",
-          "t": "Europa y Rusia. El ex primer ministro sueco Carl Bildt rechazó este sábado la idea de que Europa prepare una guerra contra Rusia. Escribió que nadie tiene intención de iniciarla y que la única exigencia es que Rusia no haga la guerra contra otros.",
-          "hl": "Bildt y Rusia"
+          "t": "España. El gobierno catalán estima que las exportaciones de Cataluña crecerán 3 por ciento en 2026 y superarán, por cuarto año consecutivo, los 100.000 millones de euros. Sería un nuevo máximo histórico.",
+          "hl": "Exportaciones catalanas"
         },
         {
           "h": "M",
-          "t": "Mercados. Wall Street cerró el viernes una semana ganadora. Según el economista Daniel Lacalle, el Dow Jones subió 600 puntos y el Nasdaq avanzó casi 2 por ciento, en el tercer día de rebote.",
-          "hl": "Bolsas del mundo"
+          "t": "Según Acció, la agencia de la Generalitat, las ventas a Estados Unidos se recuperaron entre enero y setiembre, con un alza de 12 por ciento, hasta 3.557 millones de euros. El número de empresas exportadoras regulares rozará las 19.000."
         },
         {
           "h": "F",
-          "t": "En España, el Ibex 35 cerró el viernes en 19.003 puntos, con una suba de 0,88 por ciento en la jornada. En la semana quedó prácticamente plano, con una baja de 0,2 por ciento, según Forbes España."
+          "t": "Ciencia. OpenAI anunció una prueba de la conjetura de Birch y Swinnerton-Dyer, uno de los siete Problemas del Milenio, cada uno con un premio de un millón de dólares.",
+          "hl": "Conjetura matemática"
         },
         {
           "h": "M",
-          "t": "El petróleo volvió a la zona de los 90 dólares por barril, con la atención puesta en Oriente Próximo."
+          "t": "La conjetura fue enunciada en 1965 y vincula el rango aritmético y el rango analítico de las curvas elípticas. El Mundo señala que estos anuncios siguen pendientes de la validación oficial del Instituto Clay de Matemáticas. Los matemáticos todavía deben verificar el resultado."
         }
       ]
     },
@@ -262,124 +270,124 @@
         },
         {
           "h": "M",
-          "t": "Planetas inflados. Un astrónomo de la Universidad de Concepción, en Chile, lideró el hallazgo de dos planetas gigantes de densidad inusualmente baja.",
-          "hl": "Planetas inflados"
+          "t": "Kiwis en Wellington. Las colinas que rodean Wellington, en Nueva Zelanda, volvieron a albergar kiwis después de unos 150 años de ausencia.",
+          "hl": "Kiwis en Wellington"
         },
         {
           "h": "F",
-          "t": "El equipo encabezado por Jhon Yana Galarza confirmó la existencia de TOI 1927 b y TOI 2643 b, en el disco grueso de la Vía Láctea. Son los primeros planetas inflados descubiertos en esa región de la galaxia."
+          "t": "El proyecto Capital Kiwi reintrodujo más de 250 ejemplares desde noviembre de 2022, con control de depredadores."
         },
         {
           "h": "M",
-          "t": "El hallazgo desafía los modelos actuales de formación planetaria, porque el disco grueso está compuesto sobre todo por estrellas antiguas y pobres en metales. El estudio fue publicado en The Astronomical Journal."
+          "t": "Su fundador, Paul Ward, estima que hoy viven más de 300, incluidas las crías. Para frenar a los armiños se instalaron unas 5.300 trampas en 24.000 hectáreas."
         },
         {
           "h": "F",
+          "t": "Más del 90 por ciento de las crías monitoreadas alcanzó alrededor de un kilo. Los pueblos maoríes acompañaron los traslados."
+        },
+        {
+          "h": "M",
           "t": "Hasta aquí el informativo de las 6. Soy Laura Méndez."
         },
         {
-          "h": "M",
-          "t": "Y yo, Andrés Ferreira. Que tengan un buen sábado. Radio CX20."
+          "h": "F",
+          "t": "Y yo, Andrés Ferreira. Que tengan un buen domingo. Radio CX20."
         }
       ]
     }
   ],
   "sources": [
     {
-      "title": "Inumet: pronóstico del área metropolitana",
-      "url": "https://www.inumet.gub.uy/tiempo/pronostico"
+      "title": "Inumet: pronóstico para el área metropolitana",
+      "url": "https://www.inumet.gub.uy/"
     },
     {
-      "title": "METAR Carrasco (SUMU), Aviation Weather Center",
-      "url": "https://aviationweather.gov/data/metar/?ids=SUMU"
+      "title": "Inumet: advertencia amarilla por tormentas fuertes",
+      "url": "https://www.inumet.gub.uy/alerta"
     },
     {
-      "title": "Uypress: Comercio y servicios, tres trimestres de caída",
-      "url": "https://www.uypress.net/Economia/Comercio-y-servicios-tres-trimestres-de-caida-y-un-2027-incierto-uc158732"
+      "title": "METAR Carrasco SUMU 20/12 08:00 UTC",
+      "url": "https://aviationweather.gov/api/data/metar?ids=SUMU&format=json"
     },
     {
-      "title": "Uypress: Orsi cierra 2026 con 49% de rechazo, según Usina",
-      "url": "https://www.uypress.net/Politica/Orsi-cierra-2026-con-49-de-rechazo-y-diez-ministros-con-saldo-negativo-segun-Usina-de-Percepcion-Ciudadana-uc158729"
+      "title": "la diaria: Ley de competitividad, el MEF espera impacto a mediano plazo",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/ley-de-competitividad-mef-espera-impacto-a-mediano-plazo-y-busca-continuidad-desregulatoria-mediante-mesas-de-simplificacion/"
     },
     {
-      "title": "Uypress: Justicia ordena a la IM informar sobre la reforma del transporte",
-      "url": "https://www.uypress.net/Actualidad/Justicia-ordena-a-la-IM-informar-sobre-la-reforma-del-transporte-uc158731"
+      "title": "Uypress: Zuasnabar advierte sobre el deterioro del liderazgo político",
+      "url": "https://www.uypress.net/Politica/Zuasnabar-advierte-sobre-el-deterioro-del-liderazgo-politico-uc158761"
     },
     {
-      "title": "la diaria: renunció el director de la Comisión del Patrimonio, Marcel Suárez",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/renuncio-el-director-de-la-comision-del-patrimonio-cultural-de-la-nacion-marcel-suarez/"
+      "title": "Telemundo: Cámara de Turismo pide a Orsi más presupuesto",
+      "url": "https://www.teledoce.com/telemundo/nacionales/camara-de-turismo-pide-a-orsi-mas-presupuesto-para-el-sector-y-afirma-que-pronosticos-catastroficos-de-el-nino-afectaron-la-actividad/"
     },
     {
-      "title": "Telemundo: paciente que asesinó a otra en el Vilardebó estaba aislada en el comedor",
-      "url": "https://www.teledoce.com/telemundo/nacionales/paciente-que-asesino-a-otra-en-el-vilardebo-estaba-aislada-en-el-comedor-del-hospital-por-brote-de-enfermedad-segun-sindicato/"
+      "title": "Uypress: Defensa, militares estudiarán las sentencias por crímenes de la dictadura",
+      "url": "https://www.uypress.net/Secciones/Defensa-Militares-estudiaran-las-sentencias-por-crimenes-de-la-dictadura-uc158760"
     },
     {
-      "title": "Caras y Caretas: ASSE cerró hasta el lunes la emergencia del Vilardebó",
-      "url": "https://www.carasycaretas.com.uy/sociedad/asse-cerro-el-lunes-la-emergencia-del-vilardebo-la-muerte-una-interna-n102092"
+      "title": "la diaria: consulado uruguayo y la militante detenida en Argentina",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/consulado-uruguayo-sigue-con-atencion-el-caso-de-una-militante-de-los-derechos-humanos-uruguaya-detenida-en-argentina/"
     },
     {
-      "title": "la diaria: asumieron los nuevos directores sociales del BPS",
-      "url": "https://ladiaria.com.uy/articulo/2026/12/asumieron-los-nuevos-directores-sociales-del-bps/"
+      "title": "Telemundo: murió Luis Landriscina",
+      "url": "https://www.teledoce.com/telemundo/internacionales/luto-en-el-humor-argentino-murio-a-los-91-anos-el-capocomico-luis-landriscina/"
     },
     {
-      "title": "Caras y Caretas: Pit-Cnt exige liberación de ciudadana uruguaya detenida en Argentina",
-      "url": "https://www.carasycaretas.com.uy/politica/pit-cnt-exige-liberacion-ciudadana-uruguaya-detenida-argentina-n102090"
+      "title": "El Observador: Orsi sobre Landriscina",
+      "url": "https://www.elobservador.com.uy/nacional/orsi-se-sumo-las-condolencias-la-muerte-landriscina-un-gigante-nuestra-cultura-rioplatense-n6067778"
     },
     {
-      "title": "Bevsa: el dólar cerró la semana a la baja",
-      "url": "https://x.com/BevsaUruguay/status/2134004135741526179"
+      "title": "Uypress: Buquebus y el China Zorrilla",
+      "url": "https://www.uypress.net/Empresariales/Buquebus-enfrenta-el-desafio-de-la-temporada-con-el-China-Zorrilla-uc158759"
     },
     {
-      "title": "g1: salário mínimo de R$ 1.743 a partir de janeiro",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml"
+      "title": "Exame: BC limita transferencias de noche y fines de semana",
+      "url": "https://exame.com/invest/minhas-financas/bc-limita-transferencias-a-noite-e-em-fins-de-semana-para-evitar-fraudes/"
     },
     {
-      "title": "Agência Gov: AGU processa Meta e TikTok por anúncios de bets",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets"
+      "title": "AbraCloud: el PL de la IA",
+      "url": "https://abracloud.com.br/o-pl-da-ia-pune-a-startup-pelo-que-ela-nunca-fez/"
     },
     {
-      "title": "Reuters: la UE impone una multa de 1.910 millones a TikTok",
-      "url": "https://www.reuters.com/es/tecnologia/YPBMXPLPUZLHXIVMXUGKUDRUDU-2026-12-17/"
+      "title": "Teletime: decisión del TCU sobre espectro de TIM",
+      "url": "https://teletime.com.br/18/12/2026/tcu-renovacao-espectro-tim/"
     },
     {
-      "title": "Enrique Carrier: la reforma de la ley Argentina Digital quedaría para 2027",
-      "url": "https://x.com/enriquecarrier/status/2133906889557598401"
+      "title": "Europa Press: más de 70.000 personas se manifiestan en Francia",
+      "url": "https://grupormultimedio.com/mas-de-70-000-personas-se-manifiestan-en-toda-francia-y-hay-662-detenidos-id214305/"
     },
     {
-      "title": "Teletime: MCom define diretrizes para saldo dos compromissos do leilão 5G",
-      "url": "https://x.com/TeletimeNews/status/2133900069120418075"
+      "title": "Telemundo: despliegue de 70.000 policías en Francia",
+      "url": "https://www.teledoce.com/telemundo/internacionales/protestas-y-enfrentamientos-en-francia-derivaron-en-el-despliegue-de-70-000-policias-y-gendarmes-en-el-pais/"
     },
     {
-      "title": "ICI: budgets 2027 définitivement adoptés à l'Assemblée",
-      "url": "https://www.ici.fr/infos/economie-social/budget-2027-les-grandes-mesures-du-texte-en-passe-d-etre-definitivement-adopte-8867547"
+      "title": "El País: Netanyahu promete manifestaciones hasta tumbar el gobierno de Eisenkot",
+      "url": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html"
     },
     {
-      "title": "ANSA: gommone contro gli scogli a Lampedusa, almeno 15 morti",
-      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-con-migranti-a-bordo-contro-la-scogliera-a-lampedusa-almeno-15-morti_96342136-aa0e-4895-a866-eb2905301958.html"
+      "title": "CNN: Senate passes surveillance bill, fails defense policy package",
+      "url": "https://www.cnn.com/2026/12/20/politics/senate-vote-ndaa-fisa-college-sports-hnk"
     },
     {
-      "title": "Telemundo: Congreso de EE.UU. aprobó ley para prohibir la importación de autos chinos",
-      "url": "https://www.teledoce.com/telemundo/internacionales/con-amplio-respaldo-republicano-y-democrata-congreso-de-ee-uu-aprobo-ley-para-prohibir-la-importacion-de-autos-chinos/"
+      "title": "Reuters: US Senate blocks defense policy bill; approves FISA renewal",
+      "url": "https://x.com/Reuters/status/2134572032046064075"
     },
     {
-      "title": "RFE/RL: Zaluzhniy submits resignation as ambassador to UK",
-      "url": "https://www.rferl.org/a/ukraine-zaluzhniy-britain-ambassador-war-russia/33923749.html"
+      "title": "Telemundo: presidente de Cuba responde a amenazas de Trump",
+      "url": "https://www.teledoce.com/telemundo/internacionales/presidente-de-cuba-promete-el-infierno-en-la-tierra-a-eventual-agresor-tras-amenazas-de-trump-contra-la-isla/"
     },
     {
-      "title": "Carl Bildt sobre la narrativa del Kremlin",
-      "url": "https://x.com/carlbildt/status/2134210789242277972"
+      "title": "El Economista: Cataluña superará los 100.000 millones en exportaciones",
+      "url": "https://www.eleconomista.es/economia/noticias/14038179/12/26/cataluna-batira-un-nuevo-record-de-exportaciones-en-2026-al-superar-los-100000-millones.html"
     },
     {
-      "title": "Daniel Lacalle: Dow gains 600 points, Nasdaq rises almost 2%",
-      "url": "https://x.com/dlacalle_IA/status/2134061019798335711"
+      "title": "El Mundo: OpenAI y la conjetura de Birch y Swinnerton-Dyer",
+      "url": "https://www.elmundo.es/ciencia/2026/12/20/6b279158e85ece6a088b457f.html"
     },
     {
-      "title": "Forbes España: el Ibex 35 cierra la semana plano",
-      "url": "https://forbes.es/ultima-hora/1093124/el-ibex-35-cierra-la-semana-plano-en-los-19-000-puntos-02-con-el-crudo-en-90-dolares-el-barril/"
-    },
-    {
-      "title": "Cooperativa Ciencia: dos inéditos planetas inflados",
-      "url": "https://www.cooperativaciencia.cl/ciencia/2026/12/18/astronomo-udec-lidera-hallazgo-de-dos-ineditos-planetas-inflados-que-desafian-teorias/"
+      "title": "Cadena del Mar: los kiwis volvieron a Wellington tras 150 años",
+      "url": "https://cadenadelmar.uy/internacional/regreso-silvestre-nueva-zelanda-los-kiwis-volvieron-tras-150-anos-27630"
     }
   ]
 }
