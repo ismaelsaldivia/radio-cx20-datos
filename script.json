@@ -1,6 +1,6 @@
 {
   "edition": "06:00",
-  "generated_at": "2026-12-22T06:01:19-03:00",
+  "generated_at": "2026-12-23T05:55:10-03:00",
   "hosts": {
     "M": "Andrés Ferreira",
     "F": "Laura Méndez"
@@ -13,31 +13,39 @@
       "lines": [
         {
           "h": "M",
-          "t": "Las 6 de la mañana en todo el país. Martes 22 de diciembre de 2026. Radio CX20, el informativo.",
+          "t": "Las 6 de la mañana en todo el país. Miércoles 23 de diciembre de 2026. Radio CX20, el informativo.",
           "hl": "Buenos días"
         },
         {
           "h": "F",
-          "t": "Buenos días. Comenzamos con el estado del tiempo en Montevideo y las alertas meteorológicas vigentes en gran parte del territorio nacional."
+          "t": "Buenos días. Abrimos la edición con el estado del tiempo en Montevideo, las advertencias meteorológicas en curso y el pronóstico para las fiestas."
         },
         {
           "h": "M",
-          "t": "En la capital, a esta hora, la temperatura es de 23 grados, con una sensación térmica de 27 grados y humedad muy elevada del 92 por ciento. El cielo está cubierto, se registran tormentas con precipitaciones débiles y el viento sopla leve del este-sureste a 6 kilómetros por hora.",
+          "t": "En la capital, a esta hora, la temperatura es de 24 grados, con una sensación térmica de 26 grados y una humedad muy alta del 93 por ciento. El cielo permanece cubierto y el viento sopla del sector norte-noroeste a 22 kilómetros por hora.",
           "hl": "Montevideo hoy"
         },
         {
           "h": "F",
-          "t": "Para el resto de este martes en Montevideo y el área metropolitana, el Instituto Uruguayo de Meteorología prevé una mañana cubierta con precipitaciones y probables tormentas, y una máxima de 28 grados. El viento rotará al sector norte entre 10 y 40 kilómetros por hora, con rachas de hasta 50. Hacia la tarde y la noche se esperan tormentas aisladas y mejoras temporarias."
+          "t": "Para el resto de este miércoles en Montevideo, se espera una jornada inestable, con alta probabilidad de tormentas y lluvias, cercana al 79 por ciento. La temperatura máxima alcanzará los 28 grados y la mínima se ubica en 23 grados."
         },
         {
           "h": "M",
-          "t": "La inestabilidad marcará toda la semana previa a la Navidad. Mañana miércoles la mínima será de 22 grados y la máxima de 27, con alta probabilidad de tormentas. El jueves 24, en Nochebuena, se anuncian entre 22 y 26 grados con tormentas aisladas. El viernes 25 seguirá húmedo, con mínima de 21, máxima de 25 grados y chaparrones.",
+          "t": "Atención con las alertas oficiales. El Instituto Uruguayo de Meteorología emitió a las 3 y 50 de esta madrugada una advertencia meteorológica de nivel naranja por tormentas muy fuertes y severas, junto a otra advertencia amarilla por tormentas fuertes.",
+          "hl": "Alertas Inumet"
+        },
+        {
+          "h": "F",
+          "t": "El organismo fijó la próxima actualización para las 6 y 30 de la mañana, o antes en caso de cambios significativos en la evolución del sistema de tormentas."
+        },
+        {
+          "h": "M",
+          "t": "En el pronóstico extendido para los próximos tres días en Montevideo, la inestabilidad se mantendrá durante Nochebuena y Navidad. Para mañana jueves 24 se prevén chaparrones con una probabilidad del 75 por ciento, mínima de 22 grados y máxima de 25 grados.",
           "hl": "Próximos días"
         },
         {
           "h": "F",
-          "t": "Atención a las advertencias de Inumet. Desde las 4 de la mañana rige una alerta naranja por tormentas muy fuertes y severas, y una alerta amarilla por tormentas fuertes. La próxima actualización oficial será a las 7 de la mañana, o antes ante cambios significativos. El organismo advirtió además que hasta el 26 de diciembre persistirán episodios de lluvias copiosas y fenómenos puntualmente severos.",
-          "hl": "Alertas Inumet"
+          "t": "El viernes 25, día de Navidad, seguirá húmedo y con lluvias probables del 74 por ciento, con temperaturas entre 21 y 25 grados. Para el sábado 26 se espera cielo cubierto con menor probabilidad de precipitaciones, del 43 por ciento, mínima de 21 y máxima de 27 grados."
         }
       ]
     },
@@ -48,46 +56,48 @@
       "lines": [
         {
           "h": "M",
-          "t": "Información nacional."
+          "t": "Uruguay."
         },
         {
           "h": "F",
-          "t": "Un temporal severo azotó durante la noche al litoral oeste y provocó importantes daños en Paysandú. El sistema de tormentas ingresó desde Argentina sobre las 21 horas con lluvias intensas y fuerte actividad eléctrica.",
+          "t": "El norte del país evalúa las consecuencias del violento temporal que azotó Paysandú entre la noche del lunes y la madrugada del martes. Según los registros oficiales de Inumet, en ese departamento se midió una racha máxima de viento de 139 kilómetros por hora.",
           "hl": "Temporal en Paysandú"
         },
         {
           "h": "M",
-          "t": "Según registros oficiales de las estaciones automáticas de Inumet, cerca de las 22 horas las ráfagas de viento alcanzaron los 140 kilómetros por hora en la capital sanducera. Un rayo partió al medio un árbol en la plaza Lavalleja y se reportaron voladuras, antenas caídas y cables sueltos en varias calles."
+          "t": "La tormenta provocó voladuras de techos, caída de árboles, inundaciones y daños en viviendas y en el hospital de Paysandú, además de personas evacuadas. En el pico del evento, UTE detectó unos 28 mil servicios interrumpidos, la gran mayoría concentrados en territorio sanducero."
         },
         {
           "h": "F",
-          "t": "El impacto dejó sin energía eléctrica a casi la mitad del departamento de Paysandú. Más al norte, en Salto, las precipitaciones nocturnas rondaron los 80 milímetros, con 65 milímetros acumulados en menos de una hora."
+          "t": "En el plano político, el presidente de la República, Yamandú Orsi, encabezará hoy miércoles el último Consejo de Ministros de 2026. La reunión comenzará a las 10 y 30 de la mañana en Torre Ejecutiva.",
+          "hl": "Consejo de Ministros"
         },
         {
           "h": "M",
-          "t": "En materia de seguridad pública, el presidente Yamandú Orsi calificó de \"terrible\" la seguidilla de seis homicidios ocurridos el fin de semana en el área metropolitana, que incluyó un triple crimen en Santa Lucía y el asesinato de un joven de 18 años en Ciudad del Plata.",
-          "hl": "Seguridad y militares"
+          "t": "El encuentro del gabinete se realizará con agenda abierta. El objetivo central es hacer un balance de las políticas aplicadas durante este año y fijar las prioridades de gestión para 2027, con la seguridad pública perfilada como uno de los ejes de la discusión."
         },
         {
           "h": "F",
-          "t": "Orsi anunció que hoy martes se reunirá con el ministro del Interior, Carlos Negro, para revisar los detalles del plan de seguridad diseñado específicamente para Montevideo, Canelones y San José. El Ministerio del Interior creó además un Comando Metropolitano tras alcanzarse los 400 homicidios."
+          "t": "En materia económica, el Banco Central del Uruguay define hoy por última vez en el año el rumbo de la Tasa de Política Monetaria. El directorio analiza un dilema clásico entre contener las presiones inflacionarias globales y no frenar el ritmo de la actividad económica.",
+          "hl": "Tasas del BCU"
         },
         {
           "h": "M",
-          "t": "Consultado sobre la propuesta del Partido Nacional para que efectivos militares colaboren en tareas de patrullaje, el mandatario sostuvo que siempre tuvo \"una visión bastante abierta a la discusión\" y recordó el trabajo castrense en el control de fronteras."
+          "t": "Analistas locales advierten que postergar una eventual suba de tasas podría consolidar una instancia expansiva que empuje los precios por encima de la meta oficial. Mientras tanto, en el mercado cambiario local, el dólar se mantiene firme en la franja de los 41 pesos."
         },
         {
           "h": "F",
-          "t": "El senador nacionalista Javier García insistió en una intervención acotada de las Fuerzas Armadas y declaró: \"O se deja a la gente regalada o se toma como prioridad cuidar a los uruguayos\". Desde filas oficiales, en cambio, advirtieron sobre los riesgos de ampliar el rol militar en seguridad interna."
+          "t": "En información policial de las últimas horas en Montevideo, un hombre de 31 años fue asesinado de un disparo de arma de fuego en el barrio Marconi, según reportó Telemundo.",
+          "hl": "Seguridad en Montevideo"
         },
         {
           "h": "M",
-          "t": "En la agenda económica y de infraestructura, hoy desde las 9 y cuarto de la mañana se celebra el Encuentro Anual 2026 de la Sociedad de Economistas del Uruguay, una cita destacada por analistas locales para evaluar el cierre del año y las perspectivas de inversión.",
-          "hl": "Agenda económica"
+          "t": "En otro operativo realizado en la capital, la Policía detuvo a dos hombres e incautó droga y dinero tras un allanamiento en una vivienda de la calle Defensa."
         },
         {
           "h": "F",
-          "t": "En ese marco, el economista Ignacio Munyo señaló en declaraciones a Diario La R que \"Uruguay necesita generar condiciones para que el inversor privado confíe en el país\". Por otra parte, el presidente Orsi y Abella inaugurarán 21 kilómetros de doble vía entre Ruta 8 y Gregorio Aznárez, tramo central de un proyecto vial de 27 kilómetros."
+          "t": "Antes de cerrar el bloque nacional, un aviso para quienes circulan temprano por Montevideo. La Intendencia reportó esta madrugada un carril obstruido hacia el norte en Bulevar General Artigas y Avenida Doctor Luis Morquio, y solicitó extremar precauciones.",
+          "hl": "Tránsito en Montevideo"
         }
       ]
     },
@@ -102,46 +112,38 @@
         },
         {
           "h": "F",
-          "t": "En Brasil, el presidente Luiz Inácio Lula da Silva invitó formalmente este lunes al diputado federal electo Jader Barbalho Filho, del MDB de Pará, para encabezar el Ministerio de Comunicaciones en su cuarto mandato.",
-          "hl": "Comunicaciones en Brasil"
+          "t": "En Brasil, la Agencia Nacional de Telecomunicaciones participó ayer en un operativo coordinado con la Secretaría Nacional del Consumidor del Ministerio de Justicia para sacar de circulación 2 mil 486 anuncios de productos con indicios de irregularidad.",
+          "hl": "Anatel contra ilegales"
         },
         {
           "h": "M",
-          "t": "Según informó Teletime News, Jader Filho ocupó la cartera de Ciudades durante el tercer gobierno de Lula. Aunque todavía no confirmó formalmente su aceptación, el sector de telecomunicaciones da por descontada su llegada en el marco de un acuerdo político que asigna otras dos carteras al MDB."
+          "t": "Del total relevado por el regulador brasileño, 548 ofertas corresponden a equipos de telecomunicaciones no homologados. La medida cautelar otorgó un plazo de 48 horas a siete plataformas de comercio electrónico, entre ellas Amazon, Mercado Libre y Shopee, para dar de baja esas publicaciones."
         },
         {
           "h": "F",
-          "t": "También en Brasil, el Congreso postergó para 2027 la votación definitiva del Proyecto de Ley 2.338, que crea el Marco Legal de la Inteligencia Artificial. Pese a contar con trámite de urgencia, el gobierno y el relator Aguinaldo Ribeiro no lograron un consenso mínimo para llevar el texto al plenario antes del receso.",
-          "hl": "Ley de IA"
+          "t": "También en Brasil, el presidente de Anatel, Alexandre Freire, ratificó la regla que permite bloquear llamadas masivas abusivas. La resolución se apoyó en un reporte de la operadora Claro, que detectó un pico de 32 mil 913 intentos de llamadas en un solo día vinculados a una administradora de consorcios.",
+          "hl": "Bloqueo de llamadas"
         },
         {
           "h": "M",
-          "t": "Diversas entidades empresariales y tecnológicas respaldaron el aplazamiento. Habían advertido que el informe final recién se había presentado el 16 de diciembre y que una aprobación acelerada sin debate pondría en riesgo la seguridad jurídica de la industria digital brasileña."
+          "t": "Según los datos técnicos presentados ante el regulador, el noventa y ocho coma seis por ciento de esos contactos fueron llamadas cortas de hasta seis segundos, una práctica habitual de marcadores automáticos que saturan las redes móviles."
         },
         {
           "h": "F",
-          "t": "En el plano tecnológico global, el Congreso de Estados Unidos avanzó con una nueva legislación que endurece los controles sobre la exportación de semiconductores avanzados hacia China, dificultando las ventas de chips de Nvidia.",
-          "hl": "Chips a China"
+          "t": "En el mercado global de infraestructura, la consultora Gartner ubicó a Huawei como líder en su Cuadrante Mágico 2026 para soluciones de red 5G Avanzado orientadas a operadores de telecomunicaciones, destacando su capacidad de ejecución y visión de despliegue.",
+          "hl": "Redes 5G Avanzado"
         },
         {
           "h": "M",
-          "t": "De acuerdo con NPR, la norma exige incorporar rastreadores de ubicación en los procesadores de alto rendimiento destinados al exterior y restringe además la venta de equipamiento avanzado para fabricar semiconductores. La medida refuerza el cerco tecnológico de Washington sobre la inteligencia artificial china."
-        },
-        {
-          "h": "F",
-          "t": "En conectividad satelital, nuevos datos de Speedtest correspondientes a noviembre de 2026, difundidos por el analista Mike Dano, indican que Starlink alcanzó en Estados Unidos una velocidad mediana fija de descarga de 102 coma cero nueve megabits por segundo.",
-          "hl": "Velocidad de Starlink"
-        },
-        {
-          "h": "M",
-          "t": "El registro confirma la madurez técnica de la constelación satelital de órbita baja, que compite de forma creciente con proveedores tradicionales de banda ancha fija y operadores móviles en zonas rurales y suburbanas."
+          "t": "Y en ciberseguridad e industria digital, el especialista Troy Hunt alertó en las últimas horas sobre un incidente de seguridad que compromete a la autoridad certificadora DigiCert. En paralelo, reportes técnicos encendieron alarmas de privacidad sobre la inteligencia artificial Muse de Meta en WhatsApp, señalando que puede leer correos privados enviados por terceros cuando un usuario conecta su casilla.",
+          "hl": "Alertas de ciberseguridad"
         }
       ]
     },
     {
       "id": "economia",
       "title": "Economía y geopolítica",
-      "label": "Economía y geo",
+      "label": "Economía y mundo",
       "lines": [
         {
           "h": "F",
@@ -149,40 +151,48 @@
         },
         {
           "h": "M",
-          "t": "La inmigración se convirtió en la primera preocupación a escala europea. Según el Eurobarómetro Standard 106 difundido este lunes por la Comisión Europea y publicado por El Mundo, el tema inquieta al 30 por ciento de los españoles, un aumento de 14 puntos porcentuales en solo seis meses.",
-          "hl": "Inmigración en Europa"
+          "t": "La Comisión Europea abonó a España 21 mil 300 millones de euros correspondientes al último desembolso de los fondos de recuperación comunitarios. Con esta transferencia, Madrid alcanza el noventa y siete coma siete por ciento de los recursos asignados.",
+          "hl": "Fondos para España"
         },
         {
           "h": "F",
-          "t": "El sondeo muestra que los ciudadanos perciben la gestión migratoria como un desafío que ningún Estado puede resolver por sí solo y que exige una respuesta común de la Unión Europea. Dentro de España, en tanto, la vivienda sigue siendo la principal preocupación nacional, seguida por el costo de vida."
+          "t": "Sin embargo, Bruselas retuvo una fracción del monto solicitado por el gobierno español al considerar que siete compromisos comprometidos en el plan no se cumplieron de manera satisfactoria."
         },
         {
           "h": "M",
-          "t": "En la guerra de Europa del Este, el presidente de Ucrania, Volodímir Zelenski, anunció esta madrugada que sus fuerzas utilizaron por primera vez y con éxito el misil balístico nacional FP-7 contra un objetivo militar ruso.",
-          "hl": "Misil ucraniano FP-7"
+          "t": "También en España, los datos del Eurobarómetro Estándar 106 situaron a la inmigración como la principal preocupación de los ciudadanos al evaluar a la Unión Europea, con un 30 por ciento de menciones tras crecer 14 puntos en seis meses.",
+          "hl": "Inmigración en España"
         },
         {
           "h": "F",
-          "t": "Zelenski destacó que se trata del primer ataque cien por ciento efectivo ejecutado con balística de fabricación propia y agradeció a ingenieros, fabricantes y soldados. El despliegue marca un salto en la capacidad de ataque de largo alcance de Kiev sin depender exclusivamente de armamento occidental."
+          "t": "En el ámbito estrictamente nacional español, la vivienda continúa al frente de las inquietudes ciudadanas con un 55 por ciento. Además, en el plano político, la elección de Cayetana Álvarez de Toledo como presidenta del Congreso reabrió el debate sobre el uso de las lenguas regionales en el Parlamento."
         },
         {
           "h": "M",
-          "t": "En los Balcanes, la policía de Serbia detuvo este lunes al ex primer ministro Milos Vucevic junto a otras ocho personas en un operativo anticorrupción. Según informó Al Jazeera, Vucevic, ex alcalde de Novi Sad, y los demás arrestados son investigados por presunto abuso de poder, lavado de dinero y evasión fiscal.",
-          "hl": "Detención en Serbia"
+          "t": "En Estados Unidos, el presidente Donald Trump se reunió ayer en su residencia de Mar-a-Lago, Florida, con el primer ministro de Israel, Gadi Eisenkot. Tras el encuentro, Trump aseguró que no existen planes inmediatos de lanzar nuevos ataques contra Irán.",
+          "hl": "Trump y Oriente Medio"
         },
         {
           "h": "F",
-          "t": "En Asia, la agencia Reuters informó esta mañana que Japón destina sumas récord a su presupuesto militar, pero su Armada se reducirá alrededor de un 15 por ciento durante la próxima década. Frente a los desafíos demográficos, Tokio apuesta con fuerza a drones y sistemas no tripulados para sostener su presencia naval.",
-          "hl": "Defensa de Japón"
+          "t": "Ambos mandatarios también analizaron el futuro de Gaza y la situación en Siria y el Líbano. En otro frente de seguridad, las fuerzas militares estadounidenses informaron que atacaron una embarcación en el Caribe, en una acción que dejó dos personas muertas."
         },
         {
           "h": "M",
-          "t": "Cerramos el bloque con los mercados financieros. Wall Street sumó este lunes su cuarta jornada consecutiva de ganancias, con el Nasdaq Composite avanzando cero coma cincuenta y dos por ciento, aunque lejos de sus máximos intradiarios tras las nuevas restricciones a la exportación de chips.",
-          "hl": "Mercados y tasas"
+          "t": "En los mercados financieros, las bolsas europeas sumaron ayer su cuarta sesión consecutiva al alza, sostenidas por las acciones bancarias y del sector de defensa. En Madrid, el índice IBEX 35 avanzó cero coma ochenta y cuatro por ciento y volvió a superar los 19 mil 300 puntos, acumulando una suba anual del once coma cincuenta y uno por ciento.",
+          "hl": "Bolsas y chips"
         },
         {
           "h": "F",
-          "t": "En el mercado de deuda, el rendimiento real del bono del Tesoro estadounidense a diez años trepó al dos coma ocho por ciento, cerca de su nivel más alto desde 2008. El economista español Daniel Lacalle advirtió esta madrugada que la desinflación en las materias primas es real y alertó contra decisiones de tasas basadas en datos atrasados."
+          "t": "En cambio, Wall Street cerró en baja presionado por las compañías tecnológicas, y el Nasdaq cedió más de uno por ciento. El retroceso siguió a la aprobación en el Congreso estadounidense de un proyecto que endurece los controles a la exportación de chips de inteligencia artificial hacia China."
+        },
+        {
+          "h": "M",
+          "t": "Esta mañana en Asia, la mayoría de las plazas bursátiles operaba en terreno positivo mientras los inversores esperan la definición de Donald Trump, quien dijo que todavía evalúa si vetará esa ley de restricciones a los semiconductores."
+        },
+        {
+          "h": "F",
+          "t": "En el cierre del panorama internacional, el mundo de la cultura despide a una leyenda. Murió a los 96 años Clint Eastwood, actor y director estadounidense ganador del Oscar que marcó más de medio siglo de la historia de Hollywood.",
+          "hl": "Murió Clint Eastwood"
         }
       ]
     },
@@ -193,117 +203,137 @@
       "lines": [
         {
           "h": "M",
-          "t": "Para el cierre, una noticia curiosa desde Japón. Quienes decidan escalar el Monte Fuji de manera imprudente fuera de temporada pronto recibirán una factura por minuto de rescate.",
-          "hl": "Rescates en Fuji"
+          "t": "Para cerrar esta edición, una noticia curiosa que llega desde el espacio profundo."
         },
         {
           "h": "F",
-          "t": "La prefectura de Yamanashi planea cobrar poco más de 10.000 yenes, unos 62 dólares, por cada cinco minutos de vuelo en helicóptero durante operativos de salvamento cuando las rutas oficiales están cerradas. Según informó el South China Morning Post citando a Kyodo, la tarifa regiría desde septiembre próximo para desalentar ascensos temerarios."
+          "t": "La nave espacial Hera, de la Agencia Espacial Europea, descubrió cientos de rocas flotando alrededor del sistema binario de asteroides Didymos y Dimorphos, el mismo que la misión DART de la NASA impactó en 2022 en la primera prueba real de defensa planetaria.",
+          "hl": "Rocas en asteroides"
         },
         {
           "h": "M",
-          "t": "Una forma directa de recordar que en la montaña, la prudencia siempre sale más barata. Hasta aquí el informativo de las 6 en Radio CX20.",
-          "hl": "Despedida"
+          "t": "La inesperada nube de fragmentos obligó a los ingenieros europeos a modificar el plan de vuelo y extremar las precauciones antes de liberar dos pequeños vehículos que estudiarán de cerca los rastros del choque cósmico."
         },
         {
           "h": "F",
-          "t": "Acompañaron Andrés Ferreira y Laura Méndez. Sigan informados y tengan una buena jornada en todo el país."
+          "t": "Hasta aquí la edición de las 6 de la mañana de Radio CX20, el informativo. Soy Laura Méndez.",
+          "hl": "Cierre informativo"
+        },
+        {
+          "h": "M",
+          "t": "Y quien les habla, Andrés Ferreira. Que tengan un muy buen miércoles en la víspera de Nochebuena. Gracias por la compañía."
         }
       ]
     }
   ],
   "sources": [
     {
-      "title": "Inumet: Advertencia meteorológica naranja y amarilla (04:00)",
-      "url": "https://x.com/Inumet_/status/2135269750573773146"
+      "title": "Inumet: advertencias meteorológicas naranja y amarilla",
+      "url": "https://x.com/Inumet_/status/2135630141371875412"
     },
     {
-      "title": "Inumet: Pronóstico Área Metropolitana y aviso semanal",
-      "url": "https://www.inumet.gub.uy/"
+      "title": "Open-Meteo: estado actual y pronóstico Montevideo",
+      "url": "https://open-meteo.com/"
     },
     {
-      "title": "Semanario La Prensa: Tormenta severa azotó Paysandú con ráfagas de 140 km/h",
-      "url": "https://semanariolaprensa.com/tormenta-severa-azoto-paysandu-con-rafagas-de-140-km-h-danos-importantes-y-casi-la-mitad-del-departamento-sin-luz/"
+      "title": "El Observador: temporal en Paysandú y cortes de UTE",
+      "url": "https://www.elobservador.com.uy/nacional/temporal-el-norte-del-uruguay-ute-detecto-28-mil-servicios-afectados-la-mayoria-paysandu-n6067974"
     },
     {
-      "title": "Matías Mederos en X: Daños importantes en Paysandú por ráfagas de 140 km/h",
-      "url": "https://x.com/MatiMederosURU/status/2135215633486708872"
+      "title": "Caras y Caretas: daños en viviendas y hospital de Paysandú",
+      "url": "https://www.carasycaretas.com.uy/sociedad/temporal-provoco-danos-viviendas-y-el-hospital-paysandu-n102162"
     },
     {
-      "title": "Estación BCP en X: Lluvias cercanas a 80 mm en Salto",
-      "url": "https://x.com/Estacion_bcp/status/2135249076945826295"
+      "title": "Telenoche: Orsi encabeza el último Consejo de Ministros",
+      "url": "https://www.telenoche.com.uy/nacionales/orsi-encabezara-este-miercoles-el-ultimo-consejo-ministros-del-ano-n5408959"
     },
     {
-      "title": "Diario El Telégrafo: Orsi opinó sobre homicidios y propuesta de militares",
-      "url": "https://www.eltelegrafo.com/2026/12/presidente-orsi-opino-sobre-homicidios-del-fin-de-semana-y-respondio-a-propuesta-de-militares-a-cargo-de-la-seguridad/"
+      "title": "Ámbito Uruguay: el BCU define tasas de política monetaria",
+      "url": "https://www.ambito.com/uruguay/economia/el-banco-central-del-uruguay-define-las-tasas-un-dilema-la-mesa-inflacion-o-actividad-economica-n6358549"
     },
     {
-      "title": "Telemundo en X: Javier García planteó que militares colaboren en seguridad",
-      "url": "https://x.com/TelemundoUY/status/2135274891276628012"
+      "title": "Ámbito Uruguay: cotización del dólar en la franja de 41 pesos",
+      "url": "https://www.ambito.com/uruguay/economia/el-dolar-aumento-y-se-mantiene-la-franja-los-41-n6358756"
     },
     {
-      "title": "FM Gente en X: Comando Metropolitano tras 400 homicidios",
-      "url": "https://x.com/fmgenteradio/status/2135246968498889069"
+      "title": "Telemundo: homicidio en el barrio Marconi",
+      "url": "https://x.com/TelemundoUY/status/2135597517186420772"
     },
     {
-      "title": "Aldo Lema en X: Encuentro Anual 2026 de la Sociedad de Economistas del Uruguay",
-      "url": "https://x.com/AldoLema_uy/status/2135293014775906439"
+      "title": "Telemundo: allanamiento y detenciones en calle Defensa",
+      "url": "https://x.com/TelemundoUY/status/2135617146894110739"
     },
     {
-      "title": "Diario La R en X: Ignacio Munyo sobre confianza del inversor privado",
-      "url": "https://x.com/diariolaruy/status/2135231386206237085"
+      "title": "Intendencia de Montevideo Tránsito: carril obstruido en Bulevar Artigas",
+      "url": "https://x.com/imtransito/status/2135592451054399708"
     },
     {
-      "title": "FM Gente en X: Inauguración de 21 kilómetros de doble vía entre Ruta 8 y Gregorio Aznárez",
-      "url": "https://x.com/fmgenteradio/status/2135253736616333445"
+      "title": "Anatel: retirada de 2,4 mil anuncios de productos irregulares",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-participa-de-acao-para-retirada-de-2-4-mil-anuncios-de-produtos-com-indicios-de-irregularidade"
     },
     {
-      "title": "Teletime News: Lula convida Jader Filho para o Ministério das Comunicações",
-      "url": "https://teletime.com.br/21/12/2026/lula-convida-jader-filho-do-mdb-para-o-ministerio-das-comunicacoes/"
+      "title": "Tecnoblog: plazo de 48 horas para plataformas en Brasil",
+      "url": "https://x.com/Tecnoblog/status/2135580530322088279"
     },
     {
-      "title": "Teletime News: Lei Geral de Inteligência Artificial fica para 2027",
-      "url": "https://teletime.com.br/21/12/2026/lei-geral-de-inteligencia-artificial-fica-para-2027/"
+      "title": "UOL Tilt: Anatel mantiene bloqueo de llamadas masivas",
+      "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/22/anatel-mantem-bloqueio-de-ligacoes-em-massa-apos-329-mil-chamadas-curtas.ghtm"
     },
     {
-      "title": "NPR: Congress bill limiting Nvidia chip sales to China",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+      "title": "Huawei: líder en Gartner Magic Quadrant 2026 5G-Advanced",
+      "url": "https://x.com/Huawei/status/2135592481584771098"
     },
     {
-      "title": "Mike Dano en X: Starlink median fixed download speed 102.09 Mbps in U.S.",
-      "url": "https://x.com/mikeddano/status/2135068366125842641"
+      "title": "Troy Hunt: incidente de seguridad en DigiCert",
+      "url": "https://x.com/troyhunt/status/2135635690788393039"
     },
     {
-      "title": "El Mundo: La inmigración se convierte en la primera preocupación a escala europea",
-      "url": "https://www.elmundo.es/economia/2026/12/21/6b28f29ffc6c835b0f8b458a.html"
+      "title": "The Cyber News: privacidad de Meta Muse AI en WhatsApp",
+      "url": "https://x.com/The_Cyber_News/status/2135649539625562516"
     },
     {
-      "title": "Volodímir Zelenski en X: Primer uso exitoso del misil balístico ucraniano FP-7",
-      "url": "https://x.com/ZelenskyyUa/status/2135297692909687087"
+      "title": "El Confidencial: Bruselas abona 21.300 millones a España",
+      "url": "https://www.elconfidencial.com/economia/2026-12-22/bruselas-espana-desembolso_4491868/"
     },
     {
-      "title": "Al Jazeera: Serbian police arrest former PM Milos Vucevic over corruption",
-      "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption"
+      "title": "Espanol.news: Eurobarómetro sobre inmigración y vivienda en España",
+      "url": "https://espanol.news/noticias/inmigracion-preocupa-al-30-de-espanoles-al-evaluar-la-ue-135908.html"
     },
     {
-      "title": "Reuters en X: Japan's navy set to shrink 15% as Tokyo bets on drones",
-      "url": "https://x.com/Reuters/status/2135298060485796100"
+      "title": "X: debate parlamentario tras elección en el Congreso de España",
+      "url": "https://x.com/profsecundario/status/2135654966324847013"
     },
     {
-      "title": "TradingCenter: Cierre de Wall Street del 21 de diciembre de 2026",
-      "url": "https://www.tradingcenter.it/wall-street-chiusura-21-dicembre-2026-nasdaq-sp500-dow-jones/"
+      "title": "la diaria: Trump y Eisenkot descartan ataque a Irán",
+      "url": "https://x.com/ladiaria/status/2135558529989660852"
     },
     {
-      "title": "Cointelegraph en X: US 10-year real yield hits 2.8%",
-      "url": "https://x.com/Cointelegraph/status/2135284316611494396"
+      "title": "La Voz: reunión de Trump y Eisenkot en Mar-a-Lago",
+      "url": "https://www.lavoz.com.ar/mundo/trump-reunio-eisenkot-aseguro-planes-inmediatos-lanzar-nuevos-ataques-iran_0_ylSTT1RXhH.html"
     },
     {
-      "title": "Daniel Lacalle en X: Commodity disinflation and rate hikes",
-      "url": "https://x.com/dlacalle_IA/status/2135296576352588015"
+      "title": "Reuters: ataque militar estadounidense a embarcación en el Caribe",
+      "url": "https://x.com/Reuters/status/2135659194984415664"
     },
     {
-      "title": "South China Morning Post: Japan to charge US$62 per 5 minutes for Mount Fuji helicopter rescues",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3378957/japan-charge-us62-5-minutes-mount-fuji-helicopter-rescues"
+      "title": "EFE: el IBEX 35 sube 0,84 % hasta los 19.300 puntos",
+      "url": "https://efe.com/economia/2026-12-22/bolsa-espanola-22-diciembre/"
+    },
+    {
+      "title": "Reuters: bolsas europeas amplían racha alcista",
+      "url": "https://www.reuters.com/latam/economia/BXT5GIAOUBPUNM5OKOWPULHXJQ-2026-12-22/"
+    },
+    {
+      "title": "AFP: bolsas asiáticas avanzan mientras Trump evalúa veto a ley de chips",
+      "url": "https://www.afp.com/en/most-asian-markets-advance-trump-weighs-chip-bill-veto"
+    },
+    {
+      "title": "El País Uruguay: murió Clint Eastwood a los 96 años",
+      "url": "https://x.com/elpaisuy/status/2135556757766193205"
+    },
+    {
+      "title": "Infobae: misión Hera descubre cientos de rocas cerca de Didymos",
+      "url": "https://www.infobae.com/america/ciencia-america/2026/12/22/una-mision-espacial-encontro-cientos-de-rocas-cerca-de-dos-asteroides-y-modifico-su-plan-de-vuelo/"
     }
   ]
 }
