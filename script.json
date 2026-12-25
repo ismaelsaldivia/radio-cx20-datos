@@ -1,6 +1,6 @@
 {
   "edition": "06:00",
-  "generated_at": "2026-12-24T06:00:09-03:00",
+  "generated_at": "2026-12-25T05:59:24-03:00",
   "hosts": {
     "M": "Andrés Ferreira",
     "F": "Laura Méndez"
@@ -13,39 +13,47 @@
       "lines": [
         {
           "h": "M",
-          "t": "Las 6 de la mañana en todo el país. Jueves 24 de diciembre de 2026. Radio CX20, el informativo.",
+          "t": "Las 6 de la mañana en todo el país. Viernes 25 de diciembre de 2026. Radio CX20, el informativo.",
           "hl": "Buenos días"
         },
         {
           "h": "F",
-          "t": "Buenos días. Es Nochebuena. Abrimos con el tiempo y el pronóstico para las fiestas."
+          "t": "Buenos días. Es Navidad. Abrimos con el tiempo y las advertencias que siguen vigentes."
         },
         {
           "h": "M",
-          "t": "Montevideo, ahora. Según la última observación del Inumet, de las 5 de la mañana, el cielo está cubierto y la temperatura es de 24 grados. La humedad es del 78 por ciento. El viento sopla del noreste a unos 20 kilómetros por hora, con ráfagas que en la última hora llegaron a más de 50 kilómetros por hora.",
+          "t": "Montevideo, ahora. A las 5 de la mañana, el aeropuerto de Carrasco registraba 22 grados, neblina y cielo parcialmente nuboso. El viento soplaba del norte, leve, a unos 9 kilómetros por hora. La visibilidad era de 3 kilómetros.",
           "hl": "Montevideo hoy"
         },
         {
           "h": "F",
-          "t": "Atención con las alertas. A las 5 y 26 de esta madrugada, el Instituto Uruguayo de Meteorología informó que siguen vigentes dos advertencias. Una, de nivel naranja, por tormentas muy fuertes y severas. Otra, de nivel amarillo, por tormentas fuertes. Ambas rigen desde las 5 y 30.",
+          "t": "Atención con las alertas. A las 5 y 50 de esta madrugada, el Instituto Uruguayo de Meteorología informó que siguen vigentes dos advertencias. Una, de nivel naranja, por tormentas muy fuertes y severas. Otra, de nivel amarillo, por tormentas fuertes. Ambas rigen desde las 5 y 45.",
           "hl": "Alertas Inumet"
         },
         {
           "h": "M",
-          "t": "Pueden venir acompañadas de lluvias copiosas, granizo, rachas muy fuertes e intensa actividad eléctrica. La advertencia abarca gran parte del norte, el centro y el este, y zonas de Canelones, San José y Colonia. La próxima actualización será a las 8 y 30."
+          "t": "La próxima actualización está prevista para las 8 y 45, o antes si hay cambios significativos. El Inumet mantiene además un aviso a la población: la inestabilidad continúa hasta el sábado 26."
         },
         {
           "h": "F",
-          "t": "Los próximos tres días. Para hoy jueves, Nochebuena, el Inumet pronostica lluvias y tormentas en gran parte del territorio. Los fenómenos más intensos y los mayores acumulados se esperan en el norte, el centro y el este. En el sur, la máxima prevista es de 28 grados.",
+          "t": "Los próximos tres días. Para hoy viernes, día de Navidad, el pronóstico del área metropolitana marca una mínima de 21 grados y una máxima de 29. La mañana estará nubosa, con neblinas y bancos de niebla.",
           "hl": "Próximos días"
         },
         {
           "h": "M",
-          "t": "Hacia la noche se prevén precipitaciones en todo el país, excepto en el sur. Mañana viernes, día de Navidad, una nueva desmejora traerá tormentas a todo el país."
+          "t": "En la tarde y la noche, el tiempo desmejora, con precipitaciones y tormentas. El viento rotará del noreste al sector sur, con rachas de hasta 50 kilómetros por hora. Durante la jornada, las lluvias y tormentas afectarán primero el norte del río Negro y, hacia el mediodía, se desplazarán al sur y al este. Pueden ser muy fuertes y puntualmente severas."
         },
         {
           "h": "F",
-          "t": "El sábado 26, durante la madrugada, habrá precipitaciones y tormentas en el norte y el este, pero las condiciones mejorarán rápidamente y la tarde será cálida. Hacia el domingo bajan las temperaturas y mejora el tiempo."
+          "t": "Hacia la madrugada del sábado 26, un sistema frontal ingresará por el suroeste. Las precipitaciones y tormentas, muy fuertes y puntualmente severas, avanzarán de suroeste a noreste y afectarán todo el país. Pueden venir con lluvias copiosas, granizo, rachas muy fuertes e intensa actividad eléctrica."
+        },
+        {
+          "h": "M",
+          "t": "El sábado, en el área metropolitana, la mínima será de 18 grados y la máxima de 28. La mañana estará nubosa y ventosa, con viento del sureste al suroeste y rachas de hasta 60 kilómetros por hora. Desde la mañana mejoran las condiciones por el suroeste. La tarde y la noche quedarán claras o algo nubosas."
+        },
+        {
+          "h": "F",
+          "t": "El domingo 27, la mínima será de 16 grados y la máxima de 25. El cielo estará claro o algo nuboso, con viento del sureste que irá amainando."
         }
       ]
     },
@@ -60,72 +68,80 @@
         },
         {
           "h": "F",
-          "t": "El Banco Central del Uruguay subió ayer la Tasa de Política Monetaria del 6 al 6,25 por ciento. Fue la última decisión de política monetaria del año.",
-          "hl": "Tasa del BCU"
+          "t": "Tarifas. El directorio de OSE aprobó este jueves su propuesta de tarifas para 2027, con un aumento del 6,5 por ciento para los consumos de hasta 15 metros cúbicos. Ese nivel alcanza al 90 por ciento de la población. El incremento promedio es de 43 pesos.",
+          "hl": "Tarifa de OSE"
         },
         {
           "h": "M",
-          "t": "La decisión fue unánime, para evitar que el aumento de precios de los últimos meses se vuelva permanente. El presidente del BCU, Guillermo Tolosa, adelantó que se evaluarán nuevos ajustes en 2027."
+          "t": "El ajuste, aprobado por el directorio que preside Pablo Ferreri, queda por encima de la inflación proyectada para el año próximo, ubicada entre 4,5 y 4,8 por ciento. Para consumos mayores, el aumento será superior al 6,5 por ciento. El directorio también resolvió una bonificación del 50 por ciento del cargo fijo para pequeños comercios."
         },
         {
           "h": "F",
-          "t": "La inflación interanual fue del 5,04 por ciento en noviembre, por encima de la meta puntual del 4,5 por ciento, pero dentro del rango de tolerancia. El economista Aldo Lema señaló que el mercado espera que la inflación siga acelerándose en el primer semestre de 2027, hasta el entorno del 5,5 por ciento, antes de converger a la meta."
+          "t": "Garrafa social. El gobierno extendió por todo 2027 el descuento del 50 por ciento en la recarga de la garrafa de 13 kilos para beneficiarios de prestaciones sociales. El beneficio vencía a fin de este mes.",
+          "hl": "Garrafa social"
         },
         {
           "h": "M",
-          "t": "Seguridad. El secretario de la Presidencia, Alejandro Sánchez, insistió en que la violencia instalada en algunas zonas requiere un acuerdo multipartidario.",
-          "hl": "Acuerdo por seguridad"
+          "t": "La prórroga quedó establecida en un decreto firmado por el presidente Yamandú Orsi el 22 de diciembre. Se financiará con parte del factor de ajuste incluido en el precio de los combustibles."
         },
         {
           "h": "F",
-          "t": "Lamentó que la oposición no se sumara a los encuentros por seguridad convocados por el ministro del Interior, Carlos Negro, y respaldó retomar el diálogo sin griterío. Desde la oposición, el diputado nacionalista Pablo Abdala habló del costo de la soberbia, y el senador colorado Andrés Ojeda pidió que el gobierno se haga cargo de la situación."
+          "t": "Petróleo. Ancap apeló este jueves la resolución judicial que frenó la exploración petrolera en el mar uruguayo. El ente presentó el recurso contra la medida de no innovar sobre los contratos.",
+          "hl": "Exploración petrolera"
         },
         {
           "h": "M",
-          "t": "Tras el último Consejo de Ministros del año, el presidente Yamandú Orsi anunció la suspensión por un año de las exportaciones de desperdicios y desechos de cobre, para frenar los robos de ese metal. El decreto exceptúa los casos en que se acredite el origen lícito de la mercadería.",
-          "hl": "Exportación de cobre"
+          "t": "Además, se levantó la feria judicial para que el caso no quede detenido durante el receso de verano, según confirmaron a El Observador fuentes de las empresas petroleras. La suspensión de los trabajos en el mar sigue vigente."
         },
         {
           "h": "F",
-          "t": "El gobierno sostiene que esos hurtos afectan redes eléctricas, instalaciones de telecomunicaciones e infraestructura ferroviaria."
+          "t": "Agua. Un decreto firmado por el presidente Yamandú Orsi y el ministro de Ambiente, Edgardo Ortuño, faculta a la Dirección Nacional de Aguas a emitir avisos y advertencias por sequías e inundaciones.",
+          "hl": "Alertas por agua"
         },
         {
           "h": "M",
-          "t": "Ciberataque a MiDinero. La plataforma de dinero electrónico sigue con algunos servicios caídos tras el ciberataque que afecta a sus sistemas desde el 20 de diciembre. La empresa pidió a sus usuarios precaución ante posibles estafas.",
-          "hl": "Ciberataque a MiDinero"
+          "t": "El sistema usa tres niveles. En las sequías, amarillo para moderada, naranja para severa y rojo para extrema. Hasta ahora no había un protocolo oficial similar para el agua en ríos, embalses o calles."
         },
         {
           "h": "F",
-          "t": "MiDinero aseguró que nunca pedirá contraseñas, códigos ni datos de tarjetas, y que sus mensajes de texto saldrán desde el número 1555. La compañía había afirmado que los saldos no sufrieron afectación."
+          "t": "Playas. Los guardavidas de Montevideo se declararon en conflicto y resolvieron no hacer horas extra. Por eso, las playas de la capital no tendrán ese servicio el viernes 25, el sábado 26 y el domingo 27.",
+          "hl": "Playas sin guardavidas"
         },
         {
           "h": "M",
-          "t": "El diputado de Cabildo Abierto, Álvaro Perrone, anunció que citará de urgencia al Ministerio de Economía y al Banco Central a la Comisión de Hacienda, para conocer el estado de situación de MiDinero."
+          "t": "La Intendencia de Montevideo recomendó no ingresar al agua durante esas tres jornadas y pidió supervisión permanente de niñas, niños y adolescentes cerca de la costa."
         },
         {
           "h": "F",
-          "t": "Política. La encuesta de simpatía política de Equipos Consultores, difundida anoche, ubica a la Coalición Republicana en el 41 por ciento y al Frente Amplio en el 28 por ciento. El Partido Nacional marca 30 por ciento y el Partido Colorado, 7 por ciento.",
-          "hl": "Encuesta de Equipos"
+          "t": "Policiales. Un hombre fue encontrado muerto este jueves al costado de un camino, en Luis de Medina Torres y Camino Sanfuentes, en Pajas Blancas. El cuerpo estaba semiquemado y presentaba heridas en la cabeza y cortes en los miembros.",
+          "hl": "Pajas Blancas"
         },
         {
           "h": "M",
-          "t": "Relaciones exteriores. Desde el 1 de enero de 2027, Uruguay eliminará la visa para los ciudadanos chinos que viajen por turismo o negocios. La permanencia máxima será de 90 días, renovable por otros 90.",
-          "hl": "Visa para chinos"
+          "t": "La víctima aún no había sido identificada. Según fuentes citadas por Telenoche, se presume que fue asesinado en otro lugar, trasladado hasta ese punto y luego prendido fuego."
         },
         {
           "h": "F",
-          "t": "Ejército. El gobierno designó al general Alejandro Córdoba Schunk como nuevo comandante en jefe del Ejército Nacional, y al general Tabaré Cardozo Vázquez como jefe del Estado Mayor de la Defensa. Ambos asumirán el 1 de febrero.",
-          "hl": "Nuevo comandante"
+          "t": "Justicia. El Tribunal de Apelaciones del Trabajo revocó la condena que obligaba a Marea Frenteamplista a pagar 900 mil pesos a Martina Casás. El sector oficialista no deberá abonar esa indemnización.",
+          "hl": "Fallo por Casás"
         },
         {
           "h": "M",
-          "t": "Campo. El Ministerio de Ganadería declaró la sequía agropecuaria en Cerro Largo, Treinta y Tres, Rocha, Maldonado y Lavalleja, y en algunas seccionales de Durazno, Canelones y Florida. Habrá un nuevo monitoreo el 5 de enero.",
-          "hl": "Sequía agropecuaria"
+          "t": "En primera instancia, la Justicia había condenado al sector a indemnizar a la exdiputada suplente, que denunció a Gustavo Olmos por acoso sexual."
         },
         {
           "h": "F",
-          "t": "Tránsito. La Intendencia de Montevideo informó a las 4 y 8 de esta madrugada que hay dos carriles obstruidos hacia el norte en Bulevar José Batlle y Ordóñez y Juan Jacobo Rousseau, y pidió circular con precaución.",
-          "hl": "Tránsito en Montevideo"
+          "t": "Salud. El Ministerio de Salud Pública alertó por la posible presencia de semillas tóxicas en determinados lotes del condimento Cinco Pimientas, de la marca Dani, y recomendó no consumirlos.",
+          "hl": "Alerta por pimienta"
+        },
+        {
+          "h": "M",
+          "t": "La alerta llegó desde España. Se trata de semillas de Abrus precatorius en mezclas con pimienta rosa. Hay acciones para retirar esos productos."
+        },
+        {
+          "h": "F",
+          "t": "Prestaciones. El Banco de Previsión Social informó que las jubilaciones, pensiones y demás prestaciones continúan abonándose con normalidad, pese al ciberataque que afecta a MiDinero. No es necesario hacer ningún trámite adicional, aseguró el organismo.",
+          "hl": "Pagos del BPS"
         }
       ]
     },
@@ -140,32 +156,30 @@
         },
         {
           "h": "F",
-          "t": "Brasil. Las operadoras Claro, TIM y Vivo reforzaron sus redes para atender el aumento del tráfico de datos en Navidad y Año Nuevo. Las tres mantendrán equipos técnicos de guardia durante las fiestas.",
-          "hl": "Redes en Brasil"
+          "t": "Brasil. Más de la mitad de los 113 principales centros de datos del país, el 53 por ciento, está en áreas de urbanización densa. Así lo muestra un cruce de datos del IBGE y del mercado libre de energía publicado por Folha.",
+          "hl": "Centros de datos"
         },
         {
           "h": "M",
-          "t": "Claro instaló antenas móviles en zonas turísticas de Río de Janeiro, San Pablo, Recife, Florianópolis y Salvador. Vivo hará un monitoreo continuo en todo Brasil, y TIM reforzará la capacidad en puntos estratégicos."
+          "t": "La cercanía a viviendas y áreas protegidas genera reacciones políticas y judiciales, sobre todo en Campinas, el mayor polo del sector."
         },
         {
           "h": "F",
-          "t": "Energía. La Agencia Nacional de Energía Eléctrica de Brasil mantuvo la bandera verde para enero, por lo que la cuenta de luz seguirá sin cobro adicional.",
-          "hl": "Luz en Brasil"
+          "t": "Espectro. La Anatel pidió al Tribunal de Cuentas de la Unión que reexamine la decisión sobre las frecuencias de 900 megahercios y 1,8 gigahercios de TIM. El pedido fue presentado el miércoles 23, según informó Teletime.",
+          "hl": "Espectro de TIM"
         },
         {
           "h": "M",
-          "t": "Industria. A sus 115 años, la empresa gaúcha Tramontina decidió dividir su marca en seis para crecer, según informó la revista Exame.",
-          "hl": "Marca Tramontina"
+          "t": "El tribunal había cuestionado la prórroga de esas bandas, extendidas por 10 años en 2022."
         },
         {
           "h": "F",
-          "t": "Relación bilateral. Estados Unidos y Brasil acordaron restablecer sus relaciones diplomáticas, tras meses sin embajadores, según publicó Diario La R.",
-          "hl": "Brasil y Washington"
+          "t": "Estados Unidos. La gobernadora de Nueva York, Kathy Hochul, firmó una ley que obliga a los grandes centros de datos a hacerse cargo de sus costos de energía, elimina exenciones del impuesto a las ventas y da voz a las comunidades donde se instalan.",
+          "hl": "Nueva York"
         },
         {
           "h": "M",
-          "t": "Ciberseguridad. WhatsApp comenzó a aplicar cifrado poscuántico en los chats individuales, en el celular y en la web, sin que el usuario tenga que activar nada. Meta prevé completar sus protecciones a fines de 2027.",
-          "hl": "WhatsApp poscuántico"
+          "t": "La norma se suma a la moratoria estatal sobre nuevos centros de datos de gran escala, establecida en julio."
         }
       ]
     },
@@ -180,51 +194,58 @@
         },
         {
           "h": "M",
-          "t": "Estados Unidos y China acordaron extender por seis meses su tregua comercial, hasta el 10 de julio de 2027. El entendimiento vencía el 10 de enero. El Ministerio de Comercio chino confirmó el acuerdo.",
-          "hl": "Tregua comercial"
+          "t": "Mercados. Wall Street cerró la última sesión antes de las fiestas con una suba de 432 puntos en el Dow Jones, que consolidó los 50 mil 500 enteros. El índice encadenó su segunda semana consecutiva de ganancias.",
+          "hl": "Wall Street"
         },
         {
           "h": "F",
-          "t": "El presidente Donald Trump dijo que Estados Unidos conservará los chips de inteligencia artificial más avanzados, pero exportará los de menor nivel. No confirmó si firmará las restricciones aprobadas por el Congreso.",
-          "hl": "Chips y China"
+          "t": "Las previsiones de los grandes bancos para 2027 están muy divididas: las más optimistas superan en casi un 30 por ciento a las más pesimistas."
         },
         {
           "h": "M",
-          "t": "Mercados. Wall Street cerró ayer al alza. El Dow Jones ganó 325 puntos y superó los 50 mil. El S y P 500 subió cero coma ocho por ciento y el Nasdaq 100, uno coma dos por ciento.",
-          "hl": "Bolsas al alza"
+          "t": "Cuba. El presidente Donald Trump dijo este jueves que decidirá en las próximas dos semanas si ordena una operación militar contra la isla. Lo afirmó en una entrevista telefónica con NBC News.",
+          "hl": "Trump y Cuba"
         },
         {
           "h": "F",
-          "t": "Esta mañana, las bolsas de Asia operaban en alza. El índice MSCI de Asia Pacífico subía cero coma cinco por ciento, con Taiwán a la cabeza."
+          "t": "Insistió en que no permitirá que Cuba represente la más mínima amenaza para Estados Unidos. Sus declaraciones alejan la posibilidad de un ataque antes de fin de año, según France Presse."
         },
         {
           "h": "M",
-          "t": "Petróleo. El Brent bajaba esta mañana casi uno por ciento, a 89 dólares con 80 centavos, tras caer ayer más de 3 por ciento, luego de que Trump descartara una acción militar inmediata contra Irán.",
-          "hl": "Precio del petróleo"
+          "t": "Ucrania. Rusia y Ucrania se acusaron este jueves de violaciones durante la primera de las tres treguas navideñas, pero ambos constataron que, en términos generales, el acuerdo se está cumpliendo.",
+          "hl": "Tregua navideña"
         },
         {
           "h": "F",
-          "t": "Europa. Isabel Schnabel, del directorio del Banco Central Europeo, admitió en su despedida que el BCE tardó en reconocer las presiones inflacionarias, y lo calificó como un error.",
-          "hl": "Banco Central Europeo"
+          "t": "El presidente ruso, Vladimir Putin, dijo que la tregua, en general, se está respetando. El presidente ucraniano, Volodímir Zelenski, afirmó que no hubo bombardeos ni ataques con misiles o drones a gran escala. El Estado Mayor ucraniano, sin embargo, registró más de 100 infracciones por parte de Moscú."
         },
         {
           "h": "M",
-          "t": "España. El PSOE estudiará acudir al Tribunal Constitucional si se prohíbe el uso de las lenguas cooficiales en el Congreso.",
-          "hl": "Congreso de España"
+          "t": "Asia. Dos buques tanque chocaron este viernes frente a la costa suroeste de Corea del Sur, cerca de Jindo, y derramaron combustible al mar. Ninguno de los 35 tripulantes resultó herido.",
+          "hl": "Derrame en Corea"
         },
         {
           "h": "F",
-          "t": "Ucrania. La primera de las tres treguas navideñas pactadas entre Ucrania y Rusia, con mediación de Estados Unidos, entró en vigor anoche a las 23 y 1, hora de Kiev. Debe durar 48 horas, hasta la misma hora del 25 de diciembre.",
-          "hl": "Tregua en Ucrania"
+          "t": "El tanque dañado contenía unos 648 kilolitros de fueloil. La Guardia Costera intenta determinar cuánto se derramó. El viento fuerte y el oleaje dificultan las tareas de contención."
         },
         {
           "h": "M",
-          "t": "Estados Unidos puso en marcha un mecanismo para vigilar el alto el fuego, según el negociador ucraniano David Arakhamia. Horas antes, ataques rusos causaron al menos una veintena de muertos en Ucrania."
+          "t": "Estados Unidos. Una tormenta invernal de gran alcance interrumpe los viajes de Navidad, con nevadas, tornados, inundaciones y cancelaciones de vuelos. Hubo más de 10 mil demoras y 456 vuelos cancelados.",
+          "hl": "Tormenta invernal"
         },
         {
           "h": "F",
-          "t": "Asia. China inició una segunda operación de control del tráfico marítimo en aguas al este de Taiwán, en respuesta al inicio de negociaciones entre Japón y Filipinas para delimitar sus fronteras marítimas en esa zona, según informó la televisión estatal china.",
-          "hl": "China y Taiwán"
+          "t": "El Servicio Meteorológico Nacional estima que unos 300 millones de personas pueden sentir sus efectos de alguna forma."
+        },
+        {
+          "h": "M",
+          "t": "Naciones Unidas. Catherine Pollard asumió como la primera mujer en ocupar la Secretaría General de la ONU en funciones, de manera interina, y prometió estabilidad durante ese período.",
+          "hl": "Pollard interina"
+        },
+        {
+          "h": "F",
+          "t": "Vaticano. En la misa de Nochebuena, el papa León XIV exhortó a servir a la humanidad, especialmente allí donde está herida y humillada.",
+          "hl": "Misa de Nochebuena"
         }
       ]
     },
@@ -235,16 +256,16 @@
       "lines": [
         {
           "h": "M",
-          "t": "Para cerrar esta edición de Nochebuena, una noticia que llega desde el cielo."
+          "t": "Para cerrar esta edición de Navidad, una noticia curiosa que llega desde China."
         },
         {
           "h": "F",
-          "t": "La última luna llena de 2026 fue también la mayor superluna desde febrero de 2019. Según el Observatorio Nacional de Brasil, la Luna alcanzó su fase llena anoche, a las 22 y 28, hora de Brasilia, y llegó a su punto más cercano a la Tierra en la madrugada de hoy.",
-          "hl": "Superluna de Navidad"
+          "t": "Un panda gigante completamente blanco, el primero conocido por la ciencia, logró llegar a la edad adulta. Suele tener grandes manchas negras y blancas. Este ejemplar no tiene ese camuflaje.",
+          "hl": "Panda blanco"
         },
         {
           "h": "M",
-          "t": "La Luna puede verse hasta un 14 por ciento más grande y un 30 por ciento más brillante que en su mayor distancia. La próxima superluna en Navidad llegará recién en 2034."
+          "t": "Fue visto por primera vez en 2019, en lo que hoy es el parque nacional del Panda Gigante, en la provincia de Sichuan. Los investigadores estiman que tiene unos 9 años. En estado salvaje hay unos 1.800 pandas gigantes en China."
         },
         {
           "h": "F",
@@ -253,147 +274,111 @@
         },
         {
           "h": "M",
-          "t": "Y quien les habla, Andrés Ferreira. Les deseamos una muy feliz Nochebuena. Gracias por la compañía."
+          "t": "Y quien les habla, Andrés Ferreira. Les deseamos una muy feliz Navidad. Gracias por la compañía."
         }
       ]
     }
   ],
   "sources": [
     {
-      "title": "Inumet: observaciones de las 5:00 en Montevideo",
+      "title": "Inumet: advertencia naranja y amarilla vigente desde las 5 y 45",
+      "url": "https://x.com/Inumet_/status/2136384147450957939"
+    },
+    {
+      "title": "Inumet: pronóstico del área metropolitana",
       "url": "https://www.inumet.gub.uy/"
     },
     {
-      "title": "Inumet: advertencias naranja y amarilla por tormentas",
-      "url": "https://x.com/Inumet_/status/2136015701907284403"
+      "title": "Inumet: aviso a la población, inestabilidad hasta el sábado 26",
+      "url": "https://www.inumet.gub.uy/sala-de-prensa/info-a-la-poblacion/actualizacion-del-aviso-la-poblacion-continuan-las-condiciones-1"
     },
     {
-      "title": "Telemundo: Nochebuena y Navidad, pronóstico del Inumet",
-      "url": "https://www.teledoce.com/telemundo/nacionales/nochebuena-y-navidad-bajo-agua-inumet-informo-como-estara-el-clima-el-24-y-el-25-de-diciembre/"
+      "title": "METAR Carrasco, observación de las 5 de la mañana",
+      "url": "https://aviationweather.gov/api/data/metar?ids=SUMU&format=json"
     },
     {
-      "title": "Diario La R: Navidad con tormentas y mejora hacia el fin de semana",
-      "url": "https://grupormultimedio.com/navidad-con-tormentas-altas-sensaciones-termicas-y-mejora-hacia-el-fin-de-semana-id214693/"
+      "title": "El Observador: OSE plantea aumento de 6,5 por ciento",
+      "url": "https://www.elobservador.com.uy/nacional/ose-plantea-aumento-65-la-tarifa-el-nivel-consumo-que-tienen-el-90-los-hogares-uruguay-n6068256"
     },
     {
-      "title": "BCU: incrementa la Tasa de Política Monetaria a 6,25%",
-      "url": "https://x.com/BancoCentral_Uy/status/2135830130761105834"
+      "title": "Telenoche: descuento de la garrafa extendido por 2027",
+      "url": "https://www.telenoche.com.uy/nacionales/el-gobierno-extendio-todo-2027-el-descuento-del-50-la-garrafa-13-kilos-n5409054"
     },
     {
-      "title": "Uypress: BCU eleva la tasa a 6,25%",
-      "url": "https://www.uypress.net/Economia/BCU-eleva-la-tasa-a-6-25-ante-el-repunte-de-la-inflacion-uc158870"
+      "title": "El Observador: Ancap apeló el fallo sobre exploración petrolera",
+      "url": "https://www.elobservador.com.uy/nacional/ancap-apelo-el-fallo-que-suspendio-la-exploracion-petrolera-el-mar-uruguayo-n6068244"
     },
     {
-      "title": "Aldo Lema: expectativas de inflación y TPM",
-      "url": "https://x.com/AldoLema_uy/status/2135832706470514956"
+      "title": "Telenoche: sistema de alertas por sequías e inundaciones",
+      "url": "https://www.telenoche.com.uy/nacionales/gobierno-reglamento-sistema-oficial-alertas-sequias-e-inundaciones-niveles-amarillo-naranja-y-rojo-n5409057"
     },
     {
-      "title": "Caras y Caretas: gobierno llama a acuerdo multipartidario por la violencia",
-      "url": "https://www.carasycaretas.com.uy/politica/gobierno-llama-un-nuevo-acuerdo-multipartidario-enfrentar-la-violencia-n102206"
+      "title": "Telenoche: playas de Montevideo sin guardavidas el 25, 26 y 27",
+      "url": "https://www.telenoche.com.uy/nacionales/la-im-exhorta-no-ingresar-al-agua-las-playas-montevideo-el-25-26-y-27-falta-guardavidas-n5409040"
     },
     {
-      "title": "Telemundo: suspensión por un año de exportaciones de cobre",
-      "url": "https://www.teledoce.com/telemundo/nacionales/el-gobierno-suspendio-por-un-ano-las-exportaciones-de-cobre-con-el-objetivo-de-frenar-los-robos-de-este-metal/"
+      "title": "Telenoche: homicidio en Pajas Blancas",
+      "url": "https://www.telenoche.com.uy/sociedad/investigan-el-homicidio-un-hombre-cuyo-cuerpo-semiquemado-fue-encontrado-al-costado-un-camino-pajas-blancas-n5409042"
     },
     {
-      "title": "Telemundo: MiDinero alerta sobre posibles estafas tras el ciberataque",
-      "url": "https://www.teledoce.com/telemundo/nacionales/midinero-alerto-sobre-posibles-estafas-y-explico-como-se-comunicara-con-sus-usuarios-tras-el-ciberataque/"
+      "title": "Montevideo Portal: revés judicial para Martina Casás",
+      "url": "https://www.montevideo.com.uy/Noticias/Reves-judicial-para-Martina-Casas-Marea-Frenteamplista-no-debera-pagarle--900-000-uc986715"
     },
     {
-      "title": "Diario La R: MiDinero sigue con servicios caídos",
-      "url": "https://grupormultimedio.com/midinero-sigue-con-algunos-servicios-caidos-tras-un-ciberataque-id214696/"
+      "title": "MSP: alerta por semillas tóxicas en Cinco Pimientas",
+      "url": "https://www.gub.uy/ministerio-salud-publica/comunicacion/comunicados/msp-alerta-sobre-consumo-determinados-lotes-del-condimento-cinco-pimientas"
     },
     {
-      "title": "Caras y Caretas: Perrone citará al MEF y al BCU por MiDinero",
-      "url": "https://www.carasycaretas.com.uy/politica/diputado-perrone-citara-urgencia-al-mef-y-al-bcu-el-ciberataque-midinero-n102207"
+      "title": "Caras y Caretas: el pago de prestaciones del BPS no se verá afectado",
+      "url": "https://www.carasycaretas.com.uy/politica/midinero-el-pago-prestaciones-del-bps-no-se-vera-afectado-n102194"
     },
     {
-      "title": "Uypress: simpatía política según Equipos",
-      "url": "https://www.uypress.net/Politica/Simpatia-politica-segun-Equipos-Coalicion-Republicana-41-y-FA-28--uc158868"
+      "title": "El País: BPS y el ciberataque a MiDinero",
+      "url": "https://x.com/elpaisuy/status/2136226918366122256"
     },
     {
-      "title": "Diario La R: Uruguay eliminará la visa para ciudadanos chinos",
-      "url": "https://grupormultimedio.com/uruguay-eliminara-el-requisito-de-visa-para-ciudadanos-chinos-que-viajen-por-turismo-o-negocios-id214686/"
+      "title": "Folha: centros de datos en Brasil y resistencia local",
+      "url": "https://c-level.folha.uol.com.br/ia/2026/12/concentrados-em-areas-urbanas-principais-data-centers-do-pais-enfrentam-resistencia-local.shtml"
     },
     {
-      "title": "Diario La R: Alejandro Córdoba, nuevo comandante del Ejército",
-      "url": "https://grupormultimedio.com/alejandro-cordoba-sera-el-nuevo-comandante-en-jefe-del-ejercito-nacional-id214719/"
+      "title": "Teletime: Anatel pide reexamen sobre frecuencias de TIM",
+      "url": "https://teletime.com.br/23/12/2026/anatel-pede-reexame-de-dicisao-do-tcu-sobre-frequencias-de-900-mhz-e-18-ghz-da-tim/"
     },
     {
-      "title": "Telemundo: MGAP declaró sequía agropecuaria",
-      "url": "https://www.teledoce.com/telemundo/nacionales/ministerio-de-ganaderia-agricultura-y-pesca-declaro-sequia-agropecuaria-en-cinco-departamentos-y-en-seccionales-policiales-de-otros-tres/"
+      "title": "Gobierno de Nueva York: ley sobre centros de datos",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
     },
     {
-      "title": "Intendencia de Montevideo Tránsito: carriles obstruidos en Bulevar Batlle y Ordóñez",
-      "url": "https://x.com/imtransito/status/2135996130898980868"
+      "title": "Negocios: Dow Jones supera los 50.500 puntos",
+      "url": "https://www.negocios.com/mercados/dow-jones-supera-50500-puntos-wall-street-divide/20261225012754500345.html"
     },
     {
-      "title": "Tecnoblog: Claro, TIM e Vivo reforçam redes para as festas",
-      "url": "https://tecnoblog.net/noticias/claro-tim-e-vivo-reforcam-redes-para-as-festas-de-fim-de-ano"
+      "title": "El Periódico: Trump decidirá en dos semanas sobre Cuba",
+      "url": "https://www.elperiodico.com/es/internacional/20261225/trump-decidira-proximas-semanas-ordena-137821845"
     },
     {
-      "title": "Valor Econômico: Aneel mantém bandeira verde em janeiro",
-      "url": "https://x.com/valoreconomico/status/2135953813043364204"
+      "title": "France 24: Rusia y Ucrania mantienen la tregua navideña",
+      "url": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica"
     },
     {
-      "title": "Exame: Tramontina divide a marca em seis",
-      "url": "https://x.com/exame/status/2135980031616725473"
+      "title": "Yonhap: choque de tanqueros y derrame frente a Corea del Sur",
+      "url": "https://en.yna.co.kr/view/AEN20261225001200315"
     },
     {
-      "title": "Diario La R: EE.UU. y Brasil pactan restablecer relaciones diplomáticas",
-      "url": "https://x.com/diariolaruy/status/2135942291093073946"
+      "title": "Infobae: tormenta invernal y vuelos cancelados en Estados Unidos",
+      "url": "https://www.infobae.com/estados-unidos/2026/12/24/mas-de-10000-demoras-y-456-vuelos-cancelados-por-la-tormenta-invernal-que-golpea-estados-unidos-en-navidad/"
     },
     {
-      "title": "iPhoneWorld: WhatsApp estrena cifrado poscuántico en chats individuales",
-      "url": "https://www.iphoneworld.com.es/whatsapp-estrena-cifrado-poscuantico-en-los-chats-individuales-nada-que-activar-y-meta-preve-completarlo-a-finales-de-2027/"
+      "title": "El Observador: Catherine Pollard, secretaria general interina de la ONU",
+      "url": "https://x.com/ObservadorUY/status/2136244023283056848"
     },
     {
-      "title": "BBC News Chinese: EE.UU. y China extienden la tregua comercial",
-      "url": "https://x.com/bbcchinese/status/2136023203692900390"
+      "title": "La Nación: misa de Nochebuena del papa León XIV",
+      "url": "https://www.lanacion.com.ar/el-mundo/leon-xiv-en-nochebuena-servir-a-la-humanidad-donde-esta-herida-y-humillada-nid24122026/"
     },
     {
-      "title": "EFE: Trump sobre chips avanzados y exportaciones",
-      "url": "https://es-us.noticias.yahoo.com/trump-eeuu-conservar%C3%A1-chips-avanzados-011500574.html"
-    },
-    {
-      "title": "CNBC TV18: bolsas de Asia y cierre de Wall Street",
-      "url": "https://www.cnbctv18.com/market/asian-markets-share-price-taiex-kospi-nikkei-wall-street-tech-rally-us-china-trade-truce-extension-20059909.htm"
-    },
-    {
-      "title": "EFE: el Brent baja y cotiza por debajo de 90 dólares",
-      "url": "https://efe.com/economia/2026-12-24/brent-cotizacion-24-diciembre/"
-    },
-    {
-      "title": "El Economista: Schnabel admite que el BCE tardó en reconocer la inflación",
-      "url": "https://x.com/elEconomistaes/status/2136023162794213581"
-    },
-    {
-      "title": "RTVE: constitución de las Cortes en el Congreso",
-      "url": "https://x.com/RTVCes/status/2136022855120715982"
-    },
-    {
-      "title": "20minutos: el PSOE estudiará acudir al Constitucional por las lenguas",
-      "url": "https://x.com/20m/status/2136021738278314029"
-    },
-    {
-      "title": "RTVE: entra en vigor la tregua navideña en Ucrania",
-      "url": "https://www.rtve.es/noticias/20261223/guerra-ucrania-rusia-tregua-navidena/17372393.shtml"
-    },
-    {
-      "title": "Kyiv Independent: EE.UU. lanza mecanismo de monitoreo de la tregua",
-      "url": "https://x.com/KyivIndependent/status/2136021387286659355"
-    },
-    {
-      "title": "Infobae/EFE: China inicia operativo marítimo al este de Taiwán",
-      "url": "https://www.infobae.com/america/agencias/2026/12/24/china-inicia-un-nuevo-operativo-de-control-maritimo-en-aguas-al-este-de-taiwan/"
-    },
-    {
-      "title": "Observatório Nacional: maior Superlua desde fevereiro de 2019",
-      "url": "https://www.gov.br/observatorio/pt-br/assuntos/noticias/lua"
-    },
-    {
-      "title": "CNN Brasil: pico da Superlua de Natal",
-      "url": "https://www.cnnbrasil.com.br/ciencia/pico-da-superlua-de-natal-sera-entre-quarta-23-e-quinta-24-saiba-quando-e-como-observar/"
+      "title": "The Guardian: panda blanco llega a la edad adulta",
+      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
     }
   ]
 }
