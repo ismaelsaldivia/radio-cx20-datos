@@ -1,6 +1,6 @@
 {
   "edition": "06:00",
-  "generated_at": "2026-12-25T05:59:24-03:00",
+  "generated_at": "2026-12-26T05:59:45-03:00",
   "hosts": {
     "M": "Andrés Ferreira",
     "F": "Laura Méndez"
@@ -13,47 +13,55 @@
       "lines": [
         {
           "h": "M",
-          "t": "Las 6 de la mañana en todo el país. Viernes 25 de diciembre de 2026. Radio CX20, el informativo.",
-          "hl": "Buenos días"
+          "hl": "Buenos días",
+          "t": "Las 6 de la mañana en todo el país. Sábado 26 de diciembre de 2026. Radio CX20, el informativo."
         },
         {
           "h": "F",
-          "t": "Buenos días. Es Navidad. Abrimos con el tiempo y las advertencias que siguen vigentes."
+          "t": "Buenos días. Abrimos con el tiempo y con las advertencias que siguen vigentes en el país."
         },
         {
           "h": "M",
-          "t": "Montevideo, ahora. A las 5 de la mañana, el aeropuerto de Carrasco registraba 22 grados, neblina y cielo parcialmente nuboso. El viento soplaba del norte, leve, a unos 9 kilómetros por hora. La visibilidad era de 3 kilómetros.",
-          "hl": "Montevideo hoy"
+          "hl": "Montevideo hoy",
+          "t": "Montevideo, ahora. A las 5 de la mañana, el aeropuerto de Carrasco registraba 22 grados y cielo parcialmente nuboso, con nubes bajas dispersas."
         },
         {
           "h": "F",
-          "t": "Atención con las alertas. A las 5 y 50 de esta madrugada, el Instituto Uruguayo de Meteorología informó que siguen vigentes dos advertencias. Una, de nivel naranja, por tormentas muy fuertes y severas. Otra, de nivel amarillo, por tormentas fuertes. Ambas rigen desde las 5 y 45.",
-          "hl": "Alertas Inumet"
+          "t": "El viento soplaba del sureste, a unos 19 kilómetros por hora. La visibilidad era buena, de 10 kilómetros o más."
         },
         {
           "h": "M",
-          "t": "La próxima actualización está prevista para las 8 y 45, o antes si hay cambios significativos. El Inumet mantiene además un aviso a la población: la inestabilidad continúa hasta el sábado 26."
+          "hl": "Alertas Inumet",
+          "t": "Atención con las alertas. A las 3 y 50 de esta madrugada, el Instituto Uruguayo de Meteorología informó que siguen vigentes dos advertencias."
         },
         {
           "h": "F",
-          "t": "Los próximos tres días. Para hoy viernes, día de Navidad, el pronóstico del área metropolitana marca una mínima de 21 grados y una máxima de 29. La mañana estará nubosa, con neblinas y bancos de niebla.",
-          "hl": "Próximos días"
+          "t": "Una, de nivel naranja, por tormentas muy fuertes y severas. Otra, de nivel amarillo, por tormentas fuertes. Ambas rigen desde las 3 y 48."
         },
         {
           "h": "M",
-          "t": "En la tarde y la noche, el tiempo desmejora, con precipitaciones y tormentas. El viento rotará del noreste al sector sur, con rachas de hasta 50 kilómetros por hora. Durante la jornada, las lluvias y tormentas afectarán primero el norte del río Negro y, hacia el mediodía, se desplazarán al sur y al este. Pueden ser muy fuertes y puntualmente severas."
+          "t": "La próxima actualización está prevista para las 6 y 40, o antes si hay cambios significativos."
         },
         {
           "h": "F",
-          "t": "Hacia la madrugada del sábado 26, un sistema frontal ingresará por el suroeste. Las precipitaciones y tormentas, muy fuertes y puntualmente severas, avanzarán de suroeste a noreste y afectarán todo el país. Pueden venir con lluvias copiosas, granizo, rachas muy fuertes e intensa actividad eléctrica."
+          "hl": "Próximos días",
+          "t": "Los próximos tres días, según el pronóstico del área metropolitana actualizado a la medianoche."
         },
         {
           "h": "M",
-          "t": "El sábado, en el área metropolitana, la mínima será de 18 grados y la máxima de 28. La mañana estará nubosa y ventosa, con viento del sureste al suroeste y rachas de hasta 60 kilómetros por hora. Desde la mañana mejoran las condiciones por el suroeste. La tarde y la noche quedarán claras o algo nubosas."
+          "t": "Para hoy sábado, la mínima será de 18 grados y la máxima de 28. La mañana estará nubosa a algo nubosa, y ventosa."
         },
         {
           "h": "F",
-          "t": "El domingo 27, la mínima será de 16 grados y la máxima de 25. El cielo estará claro o algo nuboso, con viento del sureste que irá amainando."
+          "t": "El viento irá del sureste al suroeste, con rachas de hasta 60 kilómetros por hora. En la tarde y la noche el cielo quedará claro o algo nuboso, con rachas de hasta 50."
+        },
+        {
+          "h": "M",
+          "t": "El domingo 27, la mínima será de 16 grados y la máxima de 25. El cielo estará claro o algo nuboso. El viento, del sureste, irá amainando."
+        },
+        {
+          "h": "F",
+          "t": "El lunes 28, la mínima bajará a 13 grados y la máxima subirá a 30. El cielo seguirá claro o algo nuboso, con viento del noreste y del este. Por la tarde, las rachas podrán llegar a 50 kilómetros por hora."
         }
       ]
     },
@@ -68,80 +76,82 @@
         },
         {
           "h": "F",
-          "t": "Tarifas. El directorio de OSE aprobó este jueves su propuesta de tarifas para 2027, con un aumento del 6,5 por ciento para los consumos de hasta 15 metros cúbicos. Ese nivel alcanza al 90 por ciento de la población. El incremento promedio es de 43 pesos.",
-          "hl": "Tarifa de OSE"
+          "hl": "Balance de Orsi",
+          "t": "Gobierno. El presidente Yamandú Orsi realizó un balance del 2026 y reconoció que la seguridad pública es una de las mayores preocupaciones de la población."
         },
         {
           "h": "M",
-          "t": "El ajuste, aprobado por el directorio que preside Pablo Ferreri, queda por encima de la inflación proyectada para el año próximo, ubicada entre 4,5 y 4,8 por ciento. Para consumos mayores, el aumento será superior al 6,5 por ciento. El directorio también resolvió una bonificación del 50 por ciento del cargo fijo para pequeños comercios."
+          "t": "Dijo que desde que asumió se incorporaron 1.500 policías y que otros 1.500 se están formando. Agregó que se sumó tecnología para desarticular bandas criminales."
         },
         {
           "h": "F",
-          "t": "Garrafa social. El gobierno extendió por todo 2027 el descuento del 50 por ciento en la recarga de la garrafa de 13 kilos para beneficiarios de prestaciones sociales. El beneficio vencía a fin de este mes.",
-          "hl": "Garrafa social"
+          "t": "Sabemos que todavía falta y que la tranquilidad tiene que sentirse en la vida de todos los días, afirmó."
         },
         {
           "h": "M",
-          "t": "La prórroga quedó establecida en un decreto firmado por el presidente Yamandú Orsi el 22 de diciembre. Se financiará con parte del factor de ajuste incluido en el precio de los combustibles."
+          "t": "Orsi sostuvo que hoy hay 95 mil personas menos en la pobreza que hace un año. Entre los menores de seis años, dijo, la pobreza pasó del 32,4 por ciento al 24,9 por ciento."
         },
         {
           "h": "F",
-          "t": "Petróleo. Ancap apeló este jueves la resolución judicial que frenó la exploración petrolera en el mar uruguayo. El ente presentó el recurso contra la medida de no innovar sobre los contratos.",
-          "hl": "Exploración petrolera"
+          "t": "También afirmó que bajó la inseguridad alimentaria grave y que mejoró el poder de compra de los salarios. En octubre, dijo, el desempleo bajó a seis coma cinco por ciento."
         },
         {
           "h": "M",
-          "t": "Además, se levantó la feria judicial para que el caso no quede detenido durante el receso de verano, según confirmaron a El Observador fuentes de las empresas petroleras. La suspensión de los trabajos en el mar sigue vigente."
+          "hl": "Creciente en Artigas",
+          "t": "Inundaciones. En Artigas, unas 50 personas de 14 familias fueron evacuadas por la crecida y el desborde del río Cuareim, según informó Telenoche."
         },
         {
           "h": "F",
-          "t": "Agua. Un decreto firmado por el presidente Yamandú Orsi y el ministro de Ambiente, Edgardo Ortuño, faculta a la Dirección Nacional de Aguas a emitir avisos y advertencias por sequías e inundaciones.",
-          "hl": "Alertas por agua"
+          "t": "La evacuación se concretó sobre las 8 de la mañana del viernes. Una de las damnificadas contó que será la quinta vez que debe abandonar su vivienda por una creciente."
         },
         {
           "h": "M",
-          "t": "El sistema usa tres niveles. En las sequías, amarillo para moderada, naranja para severa y rojo para extrema. Hasta ahora no había un protocolo oficial similar para el agua en ríos, embalses o calles."
+          "hl": "Lluvias en Salto",
+          "t": "Salto. El intendente Carlos Albisu expresó su preocupación por la situación climática del departamento. Las lluvias superaron los 220 milímetros en la ciudad y los 300 en algunos puntos del interior."
         },
         {
           "h": "F",
-          "t": "Playas. Los guardavidas de Montevideo se declararon en conflicto y resolvieron no hacer horas extra. Por eso, las playas de la capital no tendrán ese servicio el viernes 25, el sábado 26 y el domingo 27.",
-          "hl": "Playas sin guardavidas"
+          "t": "Hubo daños en la caminería y pasos cortados. El río Uruguay sigue creciendo. Este sábado podría alcanzarse la cota que determine las primeras evacuaciones."
         },
         {
           "h": "M",
-          "t": "La Intendencia de Montevideo recomendó no ingresar al agua durante esas tres jornadas y pidió supervisión permanente de niñas, niños y adolescentes cerca de la costa."
+          "t": "Albisu habló con el director del Sinae, Leandro Palomeque, y con el presidente Orsi. La intendencia pidió evitar desplazamientos innecesarios y no cruzar pasos cortados."
         },
         {
           "h": "F",
-          "t": "Policiales. Un hombre fue encontrado muerto este jueves al costado de un camino, en Luis de Medina Torres y Camino Sanfuentes, en Pajas Blancas. El cuerpo estaba semiquemado y presentaba heridas en la cabeza y cortes en los miembros.",
-          "hl": "Pajas Blancas"
+          "hl": "Homicidio en Punta",
+          "t": "Seguridad. La Policía de Maldonado difundió la fotografía de Kevin Agustín Quintana Machado, de 19 años, y pidió colaboración para ubicarlo."
         },
         {
           "h": "M",
-          "t": "La víctima aún no había sido identificada. Según fuentes citadas por Telenoche, se presume que fue asesinado en otro lugar, trasladado hasta ese punto y luego prendido fuego."
+          "t": "Es señalado como el presunto autor material del homicidio de Facundo Goncalvez, de 24 años, en la madrugada de Navidad, en la rambla del puerto de Punta del Este. Otras dos personas resultaron heridas de bala."
         },
         {
           "h": "F",
-          "t": "Justicia. El Tribunal de Apelaciones del Trabajo revocó la condena que obligaba a Marea Frenteamplista a pagar 900 mil pesos a Martina Casás. El sector oficialista no deberá abonar esa indemnización.",
-          "hl": "Fallo por Casás"
+          "t": "La Cámara Empresarial de Maldonado reclamó más presencia policial. Legisladores del Partido Nacional pidieron al presidente que tome decisiones tras la balacera."
         },
         {
           "h": "M",
-          "t": "En primera instancia, la Justicia había condenado al sector a indemnizar a la exdiputada suplente, que denunció a Gustavo Olmos por acoso sexual."
+          "hl": "Residencia en Washington",
+          "t": "Cancillería. Una resolución firmada el 22 de diciembre por el presidente Orsi, el canciller Mario Lubetkin y el ministro interino de Economía, Martín Vallcorba, autoriza a vender la residencia oficial de Uruguay en Washington."
         },
         {
           "h": "F",
-          "t": "Salud. El Ministerio de Salud Pública alertó por la posible presencia de semillas tóxicas en determinados lotes del condimento Cinco Pimientas, de la marca Dani, y recomendó no consumirlos.",
-          "hl": "Alerta por pimienta"
+          "t": "El Ejecutivo sostiene que el inmueble ya no responde a las necesidades de la misión y exige gastos altos de mantenimiento. En noviembre se había autorizado vender las residencias en Madrid y en Lima."
         },
         {
           "h": "M",
-          "t": "La alerta llegó desde España. Se trata de semillas de Abrus precatorius en mezclas con pimienta rosa. Hay acciones para retirar esos productos."
+          "hl": "Estación Central",
+          "t": "Patrimonio. El gobierno fijó el 28 de febrero como plazo máximo para definir un plan de recuperación de la Estación Central de AFE, según informó Telemundo el viernes."
         },
         {
           "h": "F",
-          "t": "Prestaciones. El Banco de Previsión Social informó que las jubilaciones, pensiones y demás prestaciones continúan abonándose con normalidad, pese al ciberataque que afecta a MiDinero. No es necesario hacer ningún trámite adicional, aseguró el organismo.",
-          "hl": "Pagos del BPS"
+          "t": "Una comisión analizará herramientas técnicas, financieras y jurídicas para esa recuperación."
+        },
+        {
+          "h": "M",
+          "hl": "Estafa en Punta",
+          "t": "Estafa. En Punta del Este, delincuentes se hicieron pasar por integrantes de Delitos Informáticos y estafaron a una mujer de 73 años. El perjuicio fue de 600 mil dólares, entre lingotes de oro y otros bienes."
         }
       ]
     },
@@ -151,35 +161,44 @@
       "label": "Industria y telecos",
       "lines": [
         {
-          "h": "M",
+          "h": "F",
           "t": "Industria y telecomunicaciones."
         },
         {
-          "h": "F",
-          "t": "Brasil. Más de la mitad de los 113 principales centros de datos del país, el 53 por ciento, está en áreas de urbanización densa. Así lo muestra un cruce de datos del IBGE y del mercado libre de energía publicado por Folha.",
-          "hl": "Centros de datos"
-        },
-        {
           "h": "M",
-          "t": "La cercanía a viviendas y áreas protegidas genera reacciones políticas y judiciales, sobre todo en Campinas, el mayor polo del sector."
+          "hl": "Chips y China",
+          "t": "Semiconductores. El presidente de Estados Unidos, Donald Trump, dijo el jueves que firmará la ley de controles a la exportación de chips aprobada por el Congreso, aunque la criticó."
         },
         {
           "h": "F",
-          "t": "Espectro. La Anatel pidió al Tribunal de Cuentas de la Unión que reexamine la decisión sobre las frecuencias de 900 megahercios y 1,8 gigahercios de TIM. El pedido fue presentado el miércoles 23, según informó Teletime.",
-          "hl": "Espectro de TIM"
+          "t": "Creo que es un proyecto que puede causar muchos problemas, pero lo voy a firmar, afirmó en una entrevista con NBC News. No voy a vetarlo, agregó."
         },
         {
           "h": "M",
-          "t": "El tribunal había cuestionado la prórroga de esas bandas, extendidas por 10 años en 2022."
+          "t": "La norma restringe semiconductores de alta gama y extiende esos límites a equipos de fabricación de países aliados. Pekín evalúa represalias."
         },
         {
           "h": "F",
-          "t": "Estados Unidos. La gobernadora de Nueva York, Kathy Hochul, firmó una ley que obliga a los grandes centros de datos a hacerse cargo de sus costos de energía, elimina exenciones del impuesto a las ventas y da voz a las comunidades donde se instalan.",
-          "hl": "Nueva York"
+          "hl": "Cortes de luz",
+          "t": "Brasil. La ola de calor elevó el promedio diario de consumidores sin luz en diciembre. En la noche de Navidad, más de 320 mil unidades consumidoras estaban a oscuras, según el Jornal Nacional."
         },
         {
           "h": "M",
-          "t": "La norma se suma a la moratoria estatal sobre nuevos centros de datos de gran escala, establecida en julio."
+          "hl": "Satélites de Amazon",
+          "t": "Conectividad. Amazon Leo completó poco más de la mitad de sus 20 lanzamientos previstos para 2026 y tiene unos 431 satélites en órbita, según el Financial Times, citado por Techmeme."
+        },
+        {
+          "h": "F",
+          "t": "La comparación sigue siendo amplia: Starlink, de SpaceX, supera los 11 mil satélites activos."
+        },
+        {
+          "h": "M",
+          "hl": "Fibra de Anatel",
+          "t": "Regulación. La Anatel quiere cerrar 2027 con redes de fibra óptica de transporte en todos los municipios de Brasil y con una velocidad media contratada de 1 gigabit por segundo en la banda ancha fija."
+        },
+        {
+          "h": "F",
+          "t": "Así lo fija su plan táctico, publicado el 22 de diciembre. En el tercer trimestre, la fibra de transporte llegaba al 85,7 por ciento de los municipios, y la velocidad media contratada era de 553 megabits por segundo."
         }
       ]
     },
@@ -189,63 +208,75 @@
       "label": "Economía y mundo",
       "lines": [
         {
-          "h": "F",
+          "h": "M",
           "t": "Economía y geopolítica."
         },
         {
-          "h": "M",
-          "t": "Mercados. Wall Street cerró la última sesión antes de las fiestas con una suba de 432 puntos en el Dow Jones, que consolidó los 50 mil 500 enteros. El índice encadenó su segunda semana consecutiva de ganancias.",
-          "hl": "Wall Street"
-        },
-        {
           "h": "F",
-          "t": "Las previsiones de los grandes bancos para 2027 están muy divididas: las más optimistas superan en casi un 30 por ciento a las más pesimistas."
+          "hl": "Ataque a Kiev",
+          "t": "Ucrania. Kiev fue atacada con misiles poco después de terminar un cese al fuego de 48 horas acordado por Navidad, dijo este sábado el alcalde Vitali Klitschko."
         },
         {
           "h": "M",
-          "t": "Cuba. El presidente Donald Trump dijo este jueves que decidirá en las próximas dos semanas si ordena una operación militar contra la isla. Lo afirmó en una entrevista telefónica con NBC News.",
-          "hl": "Trump y Cuba"
+          "t": "El alcalde pidió a los vecinos permanecer en los refugios. El Kyiv Independent informó un muerto y 13 heridos tras ataques a la infraestructura energética."
         },
         {
           "h": "F",
-          "t": "Insistió en que no permitirá que Cuba represente la más mínima amenaza para Estados Unidos. Sus declaraciones alejan la posibilidad de un ataque antes de fin de año, según France Presse."
+          "t": "Fue el primero de tres altos el fuego pactados para estas fiestas, con mediación de Estados Unidos. Moscú rechazó extenderlo."
         },
         {
           "h": "M",
-          "t": "Ucrania. Rusia y Ucrania se acusaron este jueves de violaciones durante la primera de las tres treguas navideñas, pero ambos constataron que, en términos generales, el acuerdo se está cumpliendo.",
-          "hl": "Tregua navideña"
+          "hl": "Tensión con Cuba",
+          "t": "Cuba. Un buque de guerra de Estados Unidos, el Hershel Woody Williams, fue visto a 12 kilómetros de Playa Covarrubias, al este de la isla, el 24 de diciembre."
         },
         {
           "h": "F",
-          "t": "El presidente ruso, Vladimir Putin, dijo que la tregua, en general, se está respetando. El presidente ucraniano, Volodímir Zelenski, afirmó que no hubo bombardeos ni ataques con misiles o drones a gran escala. El Estado Mayor ucraniano, sin embargo, registró más de 100 infracciones por parte de Moscú."
+          "t": "Las imágenes, grabadas por pasajeros de un crucero, fueron verificadas por Reuters. Ocurre en medio de la tensión entre Washington y La Habana."
         },
         {
           "h": "M",
-          "t": "Asia. Dos buques tanque chocaron este viernes frente a la costa suroeste de Corea del Sur, cerca de Jindo, y derramaron combustible al mar. Ninguno de los 35 tripulantes resultó herido.",
-          "hl": "Derrame en Corea"
+          "hl": "Finlandia y Rusia",
+          "t": "Europa. Finlandia denunció el viernes una nueva presunta violación de su espacio aéreo por un avión militar ruso, horas después de confirmar que el objeto derribado el miércoles era, con alta probabilidad, un misil de crucero ruso."
         },
         {
           "h": "F",
-          "t": "El tanque dañado contenía unos 648 kilolitros de fueloil. La Guardia Costera intenta determinar cuánto se derramó. El viento fuerte y el oleaje dificultan las tareas de contención."
+          "t": "La aeronave fue seguida cerca de Porvoo. El presidente Alexander Stubb dijo que no hay motivos para creer que el misil fuera un acto deliberado contra Finlandia."
         },
         {
           "h": "M",
-          "t": "Estados Unidos. Una tormenta invernal de gran alcance interrumpe los viajes de Navidad, con nevadas, tornados, inundaciones y cancelaciones de vuelos. Hubo más de 10 mil demoras y 456 vuelos cancelados.",
-          "hl": "Tormenta invernal"
+          "hl": "Temporal estadounidense",
+          "t": "Estados Unidos. Una fuerte tormenta invernal dejó carreteras inundadas o cubiertas de nieve, árboles caídos y cortes de luz durante las fiestas."
         },
         {
           "h": "F",
-          "t": "El Servicio Meteorológico Nacional estima que unos 300 millones de personas pueden sentir sus efectos de alguna forma."
+          "t": "El viernes hubo alrededor de 425 vuelos cancelados y cerca de 3 mil demoras hasta la tarde, según FlightAware. En el noreste, unos 110 mil clientes seguían sin electricidad en la noche del viernes, según datos recogidos por CBS."
         },
         {
           "h": "M",
-          "t": "Naciones Unidas. Catherine Pollard asumió como la primera mujer en ocupar la Secretaría General de la ONU en funciones, de manera interina, y prometió estabilidad durante ese período.",
-          "hl": "Pollard interina"
+          "t": "Nueva York registró la Nochebuena más lluviosa de su historia."
         },
         {
           "h": "F",
-          "t": "Vaticano. En la misa de Nochebuena, el papa León XIV exhortó a servir a la humanidad, especialmente allí donde está herida y humillada.",
-          "hl": "Misa de Nochebuena"
+          "hl": "Wall Street",
+          "t": "Mercados. Wall Street cerró el jueves 24, en una sesión recortada por Nochebuena, con subas en los tres grandes índices. La bolsa reabre el lunes 28."
+        },
+        {
+          "h": "M",
+          "t": "El Dow Jones ganó 433 puntos y cerró en 50 mil 539. El S y P 500 subió cero coma 71 por ciento, y el Nasdaq, cero coma 63 por ciento. El impulso vino de la extensión de la tregua comercial entre Estados Unidos y China, y de las grandes tecnológicas."
+        },
+        {
+          "h": "F",
+          "hl": "Extranjeros en España",
+          "t": "España. El Instituto Nacional de Estadística proyecta que el país sumará unos 600 mil extranjeros en 2027, por quinto año consecutivo. Para este año, el saldo previsto es de 615 mil 400 personas."
+        },
+        {
+          "h": "M",
+          "t": "El organismo estima que España ganará 2,2 millones de habitantes hasta 2030."
+        },
+        {
+          "h": "F",
+          "hl": "Buque en Yemen",
+          "t": "Medio Oriente. Una incursión aérea alcanzó el viernes a un buque que intentaba descargar combustible en el puerto yemení de Ras Isa, sobre el mar Rojo, según fuentes militares citadas por Reuters."
         }
       ]
     },
@@ -256,129 +287,137 @@
       "lines": [
         {
           "h": "M",
-          "t": "Para cerrar esta edición de Navidad, una noticia curiosa que llega desde China."
+          "t": "Para cerrar, una noticia distinta, desde el Reino Unido."
         },
         {
           "h": "F",
-          "t": "Un panda gigante completamente blanco, el primero conocido por la ciencia, logró llegar a la edad adulta. Suele tener grandes manchas negras y blancas. Este ejemplar no tiene ese camuflaje.",
-          "hl": "Panda blanco"
+          "hl": "Mensaje de Charles",
+          "t": "En su mensaje de Navidad, el rey Carlos III pidió que el avance de las nuevas tecnologías no opaque a la humanidad."
         },
         {
           "h": "M",
-          "t": "Fue visto por primera vez en 2019, en lo que hoy es el parque nacional del Panda Gigante, en la provincia de Sichuan. Los investigadores estiman que tiene unos 9 años. En estado salvaje hay unos 1.800 pandas gigantes en China."
+          "t": "Dijo que esas tecnologías tienen un poder casi ilimitado, capaz de hacer muchísimo bien, pero también mucho mal. Y agregó que nunca debe permitirse que el esplendor de la tecnología opaque la luz de la humanidad."
         },
         {
           "h": "F",
-          "t": "Hasta aquí la edición de las 6 de la mañana de Radio CX20, el informativo. Soy Laura Méndez.",
-          "hl": "Cierre informativo"
+          "t": "Destacó la compasión y la generosidad, cualidades que, dijo, no pueden escribirse en un código informático."
         },
         {
           "h": "M",
-          "t": "Y quien les habla, Andrés Ferreira. Les deseamos una muy feliz Navidad. Gracias por la compañía."
+          "hl": "Cierre informativo",
+          "t": "Hasta aquí la edición de las 6 de la mañana de Radio CX20, el informativo. Soy Laura Méndez."
+        },
+        {
+          "h": "F",
+          "t": "Y quien les habla, Andrés Ferreira. Gracias por la compañía. Que tengan un buen sábado."
         }
       ]
     }
   ],
   "sources": [
     {
-      "title": "Inumet: advertencia naranja y amarilla vigente desde las 5 y 45",
-      "url": "https://x.com/Inumet_/status/2136384147450957939"
+      "title": "METAR Carrasco, observación de las 5 de la mañana",
+      "url": "https://aviationweather.gov/api/data/metar?ids=SUMU&format=json"
     },
     {
       "title": "Inumet: pronóstico del área metropolitana",
       "url": "https://www.inumet.gub.uy/"
     },
     {
-      "title": "Inumet: aviso a la población, inestabilidad hasta el sábado 26",
-      "url": "https://www.inumet.gub.uy/sala-de-prensa/info-a-la-poblacion/actualizacion-del-aviso-la-poblacion-continuan-las-condiciones-1"
+      "title": "Inumet: advertencia naranja y amarilla vigente desde las 3 y 48",
+      "url": "https://x.com/Inumet_/status/2136716354447102015"
     },
     {
-      "title": "METAR Carrasco, observación de las 5 de la mañana",
-      "url": "https://aviationweather.gov/api/data/metar?ids=SUMU&format=json"
+      "title": "El Observador: balance de 2026 de Orsi",
+      "url": "https://www.elobservador.com.uy/nacional/se-que-la-seguridad-es-una-las-mayores-preocupaciones-nuestra-gente-orsi-realizo-balance-del-2026-n6068292"
     },
     {
-      "title": "El Observador: OSE plantea aumento de 6,5 por ciento",
-      "url": "https://www.elobservador.com.uy/nacional/ose-plantea-aumento-65-la-tarifa-el-nivel-consumo-que-tienen-el-90-los-hogares-uruguay-n6068256"
+      "title": "Telenoche: 50 personas de 14 familias evacuadas en Artigas",
+      "url": "https://www.telenoche.com.uy/sociedad/artigas-50-personas-14-familias-fueron-evacuadas-la-crecida-del-rio-cuareim-n5409080"
     },
     {
-      "title": "Telenoche: descuento de la garrafa extendido por 2027",
-      "url": "https://www.telenoche.com.uy/nacionales/el-gobierno-extendio-todo-2027-el-descuento-del-50-la-garrafa-13-kilos-n5409054"
+      "title": "Montevideo Portal: evacuados por la creciente del Cuareim",
+      "url": "https://www.montevideo.com.uy/Noticias/Comenzaron-los-efectos-de-El-Nino-los-primeros-evacuados-por-la-creciente-del-Cuareim-uc986767"
     },
     {
-      "title": "El Observador: Ancap apeló el fallo sobre exploración petrolera",
-      "url": "https://www.elobservador.com.uy/nacional/ancap-apelo-el-fallo-que-suspendio-la-exploracion-petrolera-el-mar-uruguayo-n6068244"
+      "title": "la diaria: lluvias en Salto superiores a 300 milímetros",
+      "url": "https://ladiaria.com.uy/salto/articulo/2026/12/salto-registro-lluvias-superiores-a-los-300-milimetros-en-algunas-zonas-y-el-gobierno-departamental-refuerza-las-acciones/"
     },
     {
-      "title": "Telenoche: sistema de alertas por sequías e inundaciones",
-      "url": "https://www.telenoche.com.uy/nacionales/gobierno-reglamento-sistema-oficial-alertas-sequias-e-inundaciones-niveles-amarillo-naranja-y-rojo-n5409057"
+      "title": "Infobae: la Policía difundió la foto del sospechoso en Punta del Este",
+      "url": "https://www.infobae.com/america/america-latina/2026/12/25/tiroteo-en-punta-del-este-la-policia-difundio-la-foto-del-principal-sospechoso-y-pide-ayuda-para-localizarlo/"
     },
     {
-      "title": "Telenoche: playas de Montevideo sin guardavidas el 25, 26 y 27",
-      "url": "https://www.telenoche.com.uy/nacionales/la-im-exhorta-no-ingresar-al-agua-las-playas-montevideo-el-25-26-y-27-falta-guardavidas-n5409040"
+      "title": "Subrayado: reclamo de más presencia policial en Maldonado",
+      "url": "https://x.com/Subrayado/status/2136597214118162860"
     },
     {
-      "title": "Telenoche: homicidio en Pajas Blancas",
-      "url": "https://www.telenoche.com.uy/sociedad/investigan-el-homicidio-un-hombre-cuyo-cuerpo-semiquemado-fue-encontrado-al-costado-un-camino-pajas-blancas-n5409042"
+      "title": "Telenoche: nacionalistas reclaman decisiones tras la balacera",
+      "url": "https://x.com/TelenocheUy/status/2136596274782540060"
     },
     {
-      "title": "Montevideo Portal: revés judicial para Martina Casás",
-      "url": "https://www.montevideo.com.uy/Noticias/Reves-judicial-para-Martina-Casas-Marea-Frenteamplista-no-debera-pagarle--900-000-uc986715"
+      "title": "Subrayado: venta de la residencia oficial en Washington",
+      "url": "https://www.subrayado.com.uy/gobierno-autorizo-la-venta-la-residencia-oficial-uruguay-washington-estados-unidos-n1026862"
     },
     {
-      "title": "MSP: alerta por semillas tóxicas en Cinco Pimientas",
-      "url": "https://www.gub.uy/ministerio-salud-publica/comunicacion/comunicados/msp-alerta-sobre-consumo-determinados-lotes-del-condimento-cinco-pimientas"
+      "title": "Telemundo: plazo para el plan de la Estación Central de AFE",
+      "url": "https://x.com/TelemundoUY/status/2136601641357119960"
     },
     {
-      "title": "Caras y Caretas: el pago de prestaciones del BPS no se verá afectado",
-      "url": "https://www.carasycaretas.com.uy/politica/midinero-el-pago-prestaciones-del-bps-no-se-vera-afectado-n102194"
+      "title": "Telemundo: estafa de 600 mil dólares en Punta del Este",
+      "url": "https://x.com/TelemundoUY/status/2136640388853297272"
     },
     {
-      "title": "El País: BPS y el ciberataque a MiDinero",
-      "url": "https://x.com/elpaisuy/status/2136226918366122256"
+      "title": "Infobae: Trump dijo que firmará la ley de chips",
+      "url": "https://www.infobae.com/america/mundo/2026/12/24/donald-trump-critico-la-la-ley-que-restringe-las-exportaciones-de-semiconductores-a-china-pero-no-la-vetara-puede-causar-muchos-problemas/"
     },
     {
-      "title": "Folha: centros de datos en Brasil y resistencia local",
-      "url": "https://c-level.folha.uol.com.br/ia/2026/12/concentrados-em-areas-urbanas-principais-data-centers-do-pais-enfrentam-resistencia-local.shtml"
+      "title": "Jornal Nacional: más de 320 mil unidades sin luz en la noche de Navidad",
+      "url": "https://x.com/jornalnacional/status/2136643444613210455"
     },
     {
-      "title": "Teletime: Anatel pide reexamen sobre frecuencias de TIM",
-      "url": "https://teletime.com.br/23/12/2026/anatel-pede-reexame-de-dicisao-do-tcu-sobre-frequencias-de-900-mhz-e-18-ghz-da-tim/"
+      "title": "Techmeme: Amazon Leo y sus satélites",
+      "url": "https://x.com/Techmeme/status/2136702638322581792"
     },
     {
-      "title": "Gobierno de Nueva York: ley sobre centros de datos",
-      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+      "title": "Minha Operadora: Anatel planeja fibra en todos los municipios",
+      "url": "https://www.minhaoperadora.com.br/2026/12/anatel-planeja-fibra-em-todos-os-municipios-e-media-de-1-gbps-ate-2027.html"
     },
     {
-      "title": "Negocios: Dow Jones supera los 50.500 puntos",
-      "url": "https://www.negocios.com/mercados/dow-jones-supera-50500-puntos-wall-street-divide/20261225012754500345.html"
+      "title": "El País: Kiev atacada con misiles tras la tregua navideña",
+      "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html"
     },
     {
-      "title": "El Periódico: Trump decidirá en dos semanas sobre Cuba",
-      "url": "https://www.elperiodico.com/es/internacional/20261225/trump-decidira-proximas-semanas-ordena-137821845"
+      "title": "Kyiv Independent: un muerto y 13 heridos en Kiev",
+      "url": "https://x.com/KyivIndependent/status/2136744946312917012"
     },
     {
-      "title": "France 24: Rusia y Ucrania mantienen la tregua navideña",
-      "url": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica"
+      "title": "El País: buque de guerra de Estados Unidos frente a Cuba",
+      "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
     },
     {
-      "title": "Yonhap: choque de tanqueros y derrame frente a Corea del Sur",
-      "url": "https://en.yna.co.kr/view/AEN20261225001200315"
+      "title": "Infobae: Finlandia denuncia incursión de un avión militar ruso",
+      "url": "https://www.infobae.com/america/mundo/2026/12/26/finlandia-denuncio-una-nueva-incursion-de-un-avion-militar-ruso-horas-despues-de-confirmar-el-derribo-de-un-misil/"
     },
     {
-      "title": "Infobae: tormenta invernal y vuelos cancelados en Estados Unidos",
-      "url": "https://www.infobae.com/estados-unidos/2026/12/24/mas-de-10000-demoras-y-456-vuelos-cancelados-por-la-tormenta-invernal-que-golpea-estados-unidos-en-navidad/"
+      "title": "Infobae: temporal, vuelos cancelados y cortes de luz en Estados Unidos",
+      "url": "https://www.infobae.com/america/agencias/2026/12/26/un-fuerte-temporal-deja-mas-de-400-vuelos-cancelados-110000-clientes-sin-luz-y-graves-inundaciones-en-eeuu/"
     },
     {
-      "title": "El Observador: Catherine Pollard, secretaria general interina de la ONU",
-      "url": "https://x.com/ObservadorUY/status/2136244023283056848"
+      "title": "El Tiempo Latino: cierre de Wall Street en Nochebuena",
+      "url": "https://eltiempolatino.com/2026/12/24/mercados/dow-jones-sube-433-puntos-hasta-50-539-en-nochebuena-s-p-500-0-71-y-nasdaq-0-63-avanzan-con-la-tregua-con-china"
     },
     {
-      "title": "La Nación: misa de Nochebuena del papa León XIV",
-      "url": "https://www.lanacion.com.ar/el-mundo/leon-xiv-en-nochebuena-servir-a-la-humanidad-donde-esta-herida-y-humillada-nid24122026/"
+      "title": "El Economista: España sumará 600.000 extranjeros en 2027",
+      "url": "https://www.eleconomista.es/economia/noticias/14039767/12/26/espana-sumara-600000-extranjeros-en-2027-por-quinto-ano-consecutivo.html"
     },
     {
-      "title": "The Guardian: panda blanco llega a la edad adulta",
-      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
+      "title": "Reuters, vía Aldo Lema: buque alcanzado en Ras Isa",
+      "url": "https://x.com/AldoLema_uy/status/2136723041019384168"
+    },
+    {
+      "title": "G1: el rey Carlos III y la inteligencia artificial en Navidad",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml"
     }
   ]
 }
