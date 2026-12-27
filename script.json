@@ -1,525 +1,170 @@
 {
-  "edition": "06:00",
-  "generated_at": "2026-12-27T06:01:23-03:00",
-  "hosts": {
-    "M": "Andrés Ferreira",
-    "F": "Laura Méndez"
+ "edition": "Demostración",
+ "generated_at": "2026-12-27T09:23:10-03:00",
+ "hosts": {
+  "M": "Andrés Ferreira",
+  "F": "Laura Méndez"
+ },
+ "blocks": [
+  {
+   "id": "tiempo",
+   "title": "El tiempo",
+   "label": "El tiempo",
+   "lines": [
+    {
+     "h": "M",
+     "hl": "Informativo Radio CX20",
+     "t": "Informativo Radio CX20. Muy buenos días. Es domingo 27 de diciembre de 2026."
+    },
+    {
+     "h": "F",
+     "hl": "Montevideo hoy",
+     "t": "El tiempo en Montevideo. A las 5 de la mañana, Carrasco registraba 16 grados y pocas nubes."
+    },
+    {
+     "h": "M",
+     "hl": "Pronóstico del día",
+     "t": "Para hoy, Inumet prevé una máxima de 24 grados, con cielo claro y algo nuboso."
+    }
+   ]
   },
-  "blocks": [
+  {
+   "id": "uruguay",
+   "title": "Uruguay",
+   "label": "Uruguay",
+   "lines": [
     {
-      "id": "tiempo",
-      "title": "El tiempo",
-      "label": "El tiempo",
-      "lines": [
-        {
-          "h": "M",
-          "hl": "Buenos días",
-          "t": "Las 6 de la mañana en todo el país. Domingo 27 de diciembre de 2026. Radio CX20, el informativo."
-        },
-        {
-          "h": "F",
-          "t": "Buenos días. Abrimos con el tiempo en Montevideo y el pronóstico para los próximos días."
-        },
-        {
-          "h": "M",
-          "hl": "Montevideo hoy",
-          "t": "Montevideo, ahora. A las 5 de la mañana, el aeropuerto de Carrasco registraba 16 grados y pocas nubes."
-        },
-        {
-          "h": "F",
-          "t": "El viento soplaba del noroeste, a unos 7 kilómetros por hora. La visibilidad era buena, de 10 kilómetros o más."
-        },
-        {
-          "h": "M",
-          "hl": "Próximos días",
-          "t": "Los próximos tres días, según el pronóstico del área metropolitana de Inumet, actualizado a la medianoche."
-        },
-        {
-          "h": "F",
-          "t": "Para hoy domingo, la mínima será de 16 grados y la máxima de 24. La mañana estará clara y algo nubosa."
-        },
-        {
-          "h": "M",
-          "t": "El viento, del sureste, soplará entre 10 y 30 kilómetros por hora, con rachas de hasta 40, y irá amainando."
-        },
-        {
-          "h": "F",
-          "t": "En la tarde y la noche el cielo seguirá claro y algo nuboso, con viento del sector sur al este, de entre 10 y 30 kilómetros por hora."
-        },
-        {
-          "h": "M",
-          "t": "El lunes 28, la mínima bajará a 13 grados y la máxima subirá a 27. La mañana estará clara y algo nubosa, con viento del este al noreste."
-        },
-        {
-          "h": "F",
-          "t": "Por la tarde y la noche el cielo pasará a algo nuboso y nuboso. El viento, del noreste y del este, podrá tener rachas de hasta 50 kilómetros por hora."
-        },
-        {
-          "h": "M",
-          "t": "El martes 29, la mínima será de 18 grados y la máxima de 30. La mañana estará algo nubosa, con viento del norte al noroeste, de entre 10 y 40 kilómetros por hora."
-        },
-        {
-          "h": "F",
-          "t": "En la tarde y la noche el cielo quedará nuboso, con viento del sector norte, también de entre 10 y 40 kilómetros por hora."
-        }
-      ]
+     "h": "F",
+     "hl": "Creciente en Artigas",
+     "t": "Uruguay. En Artigas, entre 700 y mil personas están desplazadas por la crecida del río Cuareim, según informó Subrayado anoche."
     },
     {
-      "id": "uruguay",
-      "title": "Uruguay",
-      "label": "Uruguay",
-      "lines": [
-        {
-          "h": "M",
-          "t": "Uruguay."
-        },
-        {
-          "h": "F",
-          "hl": "Creciente en Artigas",
-          "t": "Inundaciones. En Artigas, se estima que entre 700 y 1.000 personas están desplazadas por la crecida del río Cuareim, según informó Subrayado anoche."
-        },
-        {
-          "h": "M",
-          "t": "Artigas es el punto del país que atraviesa la peor situación. Bomberos rescató a dos familias que habían quedado aisladas en sus casas."
-        },
-        {
-          "h": "F",
-          "t": "Telemundo informó el sábado que varios puntos del país están afectados por las crecidas, con más de 300 personas desplazadas en el conjunto del territorio."
-        },
-        {
-          "h": "M",
-          "t": "El meteorólogo Mario Bidegain difundió el reporte de más de 700 personas que debieron abandonar sus hogares ante el avance del agua."
-        },
-        {
-          "h": "F",
-          "hl": "Comando Metropolitano",
-          "t": "Seguridad. La Policía puso en marcha un nuevo Comando Metropolitano. Los controles se hacen las 24 horas y según la situación delictiva de cada zona, informó Telemundo esta madrugada."
-        },
-        {
-          "h": "M",
-          "hl": "Caso Juan Balsa",
-          "t": "Justicia. El desarrollador Juan Balsa y otros gerentes de sus empresas son indagados por lavado de activos, apropiación indebida, estafa e insolvencia societaria fraudulenta."
-        },
-        {
-          "h": "F",
-          "t": "Así lo informó Telemundo en la madrugada de este domingo."
-        },
-        {
-          "h": "M",
-          "hl": "Cupos para cooperativas",
-          "t": "Vivienda. El Ministerio de Vivienda adjudicó 750 cupos para cooperativas y anunció una rebaja en la tasa de interés para 2027, según publicó la diaria."
-        },
-        {
-          "h": "F",
-          "hl": "Punta del Este",
-          "t": "Maldonado. El jefe de Policía de Maldonado envió un mensaje a los turistas después del tiroteo que terminó en asesinato en la rambla del puerto de Punta del Este."
-        },
-        {
-          "h": "M",
-          "t": "Les queremos decir a los turistas que Punta del Este es seguro, afirmó."
-        },
-        {
-          "h": "F",
-          "t": "En ese caso, fue imputado por encubrimiento el conductor del auto que había sido detenido, según informó El Observador."
-        },
-        {
-          "h": "M",
-          "hl": "Asesinato platense",
-          "t": "Un uruguayo de 64 años fue asesinado en La Plata, en Argentina, por su hijo, tras una discusión en Nochebuena. El agresor lo atacó con una cuchilla, según Telemundo."
-        },
-        {
-          "h": "F",
-          "hl": "Evaluación escolar",
-          "t": "Educación. Una propuesta de nuevo reglamento de evaluación plantea elaborar los juicios de los estudiantes en diciembre e incorpora la promoción asistida, informó la diaria."
-        },
-        {
-          "h": "M",
-          "hl": "El Niño",
-          "t": "Clima. El Niño más intenso desde 1950 se acerca a su pico, pero Uruguay tuvo una primavera con déficit de lluvias, según la diaria."
-        },
-        {
-          "h": "F",
-          "t": "Aun así, las crecidas de los últimos días golpean sobre todo al norte del país."
-        }
-      ]
+     "h": "M",
+     "t": "Artigas es el punto del país que atraviesa la peor situación. Bomberos rescató a dos familias que habían quedado aisladas en sus casas."
     },
     {
-      "id": "industria",
-      "title": "Industria y telecomunicaciones",
-      "label": "Industria y telecos",
-      "lines": [
-        {
-          "h": "M",
-          "t": "Industria y telecomunicaciones."
-        },
-        {
-          "h": "F",
-          "hl": "5G en Brasil",
-          "t": "Telecomunicaciones. El 5G ya representa el veinticinco coma siete por ciento de los accesos móviles en Brasil. Creció treinta y uno coma cuatro por ciento en un año y alcanzó 72,4 millones de conexiones."
-        },
-        {
-          "h": "M",
-          "t": "El dato fue difundido por ASOTIC en la noche del sábado."
-        },
-        {
-          "h": "F",
-          "hl": "Plataforma P-88",
-          "t": "Petróleo. La plataforma P-88 será instalada en el campo de Albacora, en la cuenca de Campos, en Brasil. Tendrá capacidad para procesar 120 mil barriles de petróleo por día, según Exame."
-        },
-        {
-          "h": "M",
-          "hl": "Industria brasileña",
-          "t": "Industria. La competencia china presiona a la industria nacional de Brasil y será un desafío para el cuarto mandato de Lula, según Folha de São Paulo."
-        },
-        {
-          "h": "F",
-          "t": "China es blanco del 44 por ciento de los pedidos de investigación antidumping."
-        },
-        {
-          "h": "M",
-          "hl": "Memorias SK Hynix",
-          "t": "Semiconductores. SK Hynix informó que comenzó, antes de lo previsto, la producción en masa de una versión de ocho capas y 32 gigabytes de HBM4E, su memoria de nueva generación."
-        },
-        {
-          "h": "F",
-          "t": "La compañía intensifica así la competencia con Samsung, según Bloomberg, citado por Techmeme."
-        },
-        {
-          "h": "M",
-          "hl": "Robots humanoides",
-          "t": "Robótica. El presidente de Kawasaki Heavy Industries dijo que los robots humanoides son casi insignificantes en las tareas de producción en masa."
-        },
-        {
-          "h": "F",
-          "t": "Sostuvo que los robots de uso general no pueden superar al equipamiento especializado, según el Financial Times, citado por Techmeme."
-        },
-        {
-          "h": "M",
-          "hl": "Ataque con IA",
-          "t": "Ciberseguridad. Un ataque apoyado en herramientas de inteligencia artificial alcanzó a más de 50 empresas de pagos de China, según Caixin, citado por Reuters."
-        },
-        {
-          "h": "F",
-          "t": "Los atacantes apuntaron a cuentas de liquidación vinculadas a más de 50 instituciones de pago de terceros. Una de ellas perdió varios millones de yuanes, según Bloomberg."
-        },
-        {
-          "h": "M",
-          "hl": "Chip de Correios",
-          "t": "Brasil. El Banco do Brasil pasó a vender el chip virtual de Correios. Exame publicó los precios de esa oferta esta madrugada."
-        }
-      ]
-    },
-    {
-      "id": "economia",
-      "title": "Economía y geopolítica",
-      "label": "Economía y geopolítica",
-      "lines": [
-        {
-          "h": "F",
-          "t": "Economía y geopolítica."
-        },
-        {
-          "h": "M",
-          "hl": "Ataque en Líbano",
-          "t": "Líbano. El jefe del estado mayor de Hezbollah, Bilal Abu Issa, murió en un ataque aéreo israelí al sur de Beirut, según informó el propio grupo, citado por Sky News."
-        },
-        {
-          "h": "F",
-          "t": "Es el primer ataque selectivo de ese tipo del nuevo gobierno israelí, formado por Gadi Eisenkot a comienzos de este mes, en profundidad dentro del Líbano."
-        },
-        {
-          "h": "M",
-          "t": "El presidente libanés, Joseph Aoun, condenó los ataques israelíes al sur de Beirut y en el valle de la Becá. Los calificó de escalada peligrosa y de violación del acuerdo marco auspiciado por Estados Unidos."
-        },
-        {
-          "h": "F",
-          "hl": "Aeropuerto de Beirut",
-          "t": "También en Líbano, simpatizantes de Hezbollah cortaron los accesos al aeropuerto de Beirut, con neumáticos en llamas y rutas bloqueadas. Más de 30 vuelos fueron cancelados, según CNN Portugal."
-        },
-        {
-          "h": "M",
-          "hl": "Préstamo a Ucrania",
-          "t": "Ucrania. El Reino Unido estudia un segundo préstamo a Ucrania respaldado por las ganancias de los activos estatales rusos congelados, dijo el primer ministro Andy Burnham."
-        },
-        {
-          "h": "F",
-          "t": "Londres trabaja con la Unión Europea en más financiamiento dentro de la iniciativa del G7 de 50 mil millones de dólares, que ya incluye un préstamo británico de 3 mil millones, según el Kyiv Post."
-        },
-        {
-          "h": "M",
-          "hl": "Planta en Briansk",
-          "t": "La empresa ucraniana Fire Point señaló un ataque contra la planta Elektrodetal, en la región rusa de Briansk. Esa planta suministra componentes para los sistemas de misiles Iskander."
-        },
-        {
-          "h": "F",
-          "t": "También se informaron ataques con drones en las regiones rusas de Krasnodar, Rostov y Perm, según el Kyiv Post."
-        },
-        {
-          "h": "M",
-          "hl": "Tensión con Cuba",
-          "t": "Cuba. República Dominicana y Estados Unidos aprehendieron un buque que llevaba combustible hacia Cuba, según Folha de São Paulo."
-        },
-        {
-          "h": "F",
-          "t": "La embarcación tenía bandera de las islas Comoras y destino a la isla, en medio del cerco de Washington."
-        },
-        {
-          "h": "M",
-          "t": "Además, el Ejército de Estados Unidos reposicionó aviones militares en Florida, cerca de Cuba, informó Subrayado."
-        },
-        {
-          "h": "F",
-          "hl": "Alerta en Irak",
-          "t": "Irak. Las fuerzas de seguridad fueron puestas en alerta máxima después de una amenaza de milicia. Kataib Hezbollah, apoyada por Irán, orientó a los vecinos de la embajada de Estados Unidos en Bagdad a dejar la zona, según SBT News."
-        },
-        {
-          "h": "M",
-          "hl": "Banco Central Europeo",
-          "t": "Europa. El nuevo presidente del Banco Central Europeo enfrenta un bautismo de fuego por la deuda pública y la inflación, según el Financial Times."
-        },
-        {
-          "h": "F",
-          "hl": "Fin de año",
-          "t": "España. La demanda exterior se dispara en el furor de fin de año, con Italia y Alemania a la cabeza, según El Economista."
-        },
-        {
-          "h": "M",
-          "hl": "Banca italiana",
-          "t": "Italia. El plan bancario del gobierno terminó por volverse en su contra. Roma no quería este resultado, según el Financial Times."
-        },
-        {
-          "h": "F",
-          "hl": "Cobre y minería",
-          "t": "Mercados. El cobre enfrenta un faltante de inversión minera de 332 mil millones de dólares, aun cuando los precios bajan, señaló el economista Daniel Lacalle."
-        },
-        {
-          "h": "M",
-          "hl": "El Niño regional",
-          "t": "América Latina. El Niño deja decenas de víctimas en la región en plena época navideña, según El Periódico."
-        },
-        {
-          "h": "F",
-          "hl": "Ébola en Congo",
-          "t": "África. Los casos de ébola en Congo superan los 14 mil, según datos del gobierno recogidos por Reuters."
-        },
-        {
-          "h": "M",
-          "hl": "Incendio en Japón",
-          "t": "Japón. Un incendio alcanzó seis inmuebles en Iwanai, en la costa noroeste de Hokkaido, y dejó al menos dos muertos. Tres personas están desaparecidas, según O Estado de São Paulo."
-        },
-        {
-          "h": "F",
-          "hl": "Incendio en Brasil",
-          "t": "Brasil. Un incendio en un residencial de ancianos dejó al menos 14 muertos y ocho heridos en Porto Belo, en el sur del país, según Telemundo."
-        }
-      ]
-    },
-    {
-      "id": "color",
-      "title": "Noticia de color",
-      "label": "Noticia de color",
-      "lines": [
-        {
-          "h": "M",
-          "t": "Para cerrar, una noticia distinta, desde Rivera."
-        },
-        {
-          "h": "F",
-          "hl": "Tortas fritas",
-          "t": "Nhai Sentena, de 27 años, se recibió de tecnólogo en Análisis y Desarrollo de Sistemas en la Universidad Tecnológica del Uruguay."
-        },
-        {
-          "h": "M",
-          "t": "Al terminar la ceremonia, el 17 de noviembre, caminó hacia el puesto de tortas fritas de su madre, Micaela Pereira, a unos 200 metros."
-        },
-        {
-          "h": "F",
-          "t": "Quiero llevar mi título a donde todo comenzó, le dijo, según recordó ella en diálogo con El País."
-        },
-        {
-          "h": "M",
-          "t": "Micaela había empezado a vender tortas fritas con un kilo de harina y una garrafa de tres kilos, cuando uno de sus hijos tenía apenas cinco meses. Con los años, ese emprendimiento sostuvo a la familia."
-        },
-        {
-          "h": "F",
-          "t": "Nhai cursó una carrera binacional en la frontera entre Rivera y Santana do Livramento, dictada por la UTEC, la UTU y el Instituto Federal Sul-rio-grandense, de Brasil."
-        },
-        {
-          "h": "M",
-          "t": "Sin las tortas fritas, dijo, no habría alcanzado su objetivo. De su madre, destacó dos valores: la perseverancia y la solidaridad."
-        },
-        {
-          "h": "F",
-          "hl": "Cierre informativo",
-          "t": "Hasta aquí la edición de las 6 de la mañana de Radio CX20, el informativo. Soy Laura Méndez."
-        },
-        {
-          "h": "M",
-          "t": "Y quien les habla, Andrés Ferreira. Gracias por la compañía. Que tengan un buen domingo."
-        }
-      ]
+     "h": "F",
+     "hl": "Norte del país",
+     "t": "Las crecidas de los últimos días golpean sobre todo al norte del país."
     }
-  ],
-  "sources": [
+   ]
+  },
+  {
+   "id": "color",
+   "title": "Noticia de color",
+   "label": "Noticia de color",
+   "lines": [
     {
-      "title": "METAR Carrasco, observación de las 5 de la mañana",
-      "url": "https://aviationweather.gov/api/data/metar?ids=SUMU&format=json"
+     "h": "M",
+     "hl": "Título y tortas fritas",
+     "t": "Y cerramos con una noticia distinta, desde Rivera. Un joven se recibió de tecnólogo en la UTEC."
     },
     {
-      "title": "Inumet: pronóstico del área metropolitana",
-      "url": "https://www.inumet.gub.uy/"
+     "h": "F",
+     "t": "Al terminar la ceremonia, llevó su título al puesto de tortas fritas de su madre, donde todo comenzó."
     },
     {
-      "title": "Subrayado: entre 700 y 1.000 desplazados en Artigas",
-      "url": "https://x.com/Subrayado/status/2136975124788314456"
-    },
-    {
-      "title": "Telemundo: Bomberos rescató a dos familias aisladas en Artigas",
-      "url": "https://x.com/TelemundoUY/status/2136975360084349124"
-    },
-    {
-      "title": "Telemundo: inundaciones y más de 300 desplazados",
-      "url": "https://x.com/TelemundoUY/status/2136954670350573723"
-    },
-    {
-      "title": "Mario Bidegain: más de 700 personas abandonaron sus hogares",
-      "url": "https://x.com/mario_bidegain/status/2137017574156091643"
-    },
-    {
-      "title": "Telemundo: nuevo Comando Metropolitano de la Policía",
-      "url": "https://x.com/TelemundoUY/status/2137088595064447397"
-    },
-    {
-      "title": "Telemundo: Juan Balsa y gerentes indagados",
-      "url": "https://x.com/TelemundoUY/status/2137073493959487847"
-    },
-    {
-      "title": "la diaria: 750 cupos para cooperativas",
-      "url": "https://x.com/ladiaria/status/2137031855652159590"
-    },
-    {
-      "title": "Telemundo: mensaje del jefe de Policía de Maldonado",
-      "url": "https://x.com/TelemundoUY/status/2137028197413753118"
-    },
-    {
-      "title": "El Observador: imputaron por encubrimiento al conductor",
-      "url": "https://x.com/ObservadorUY/status/2136974237499805726"
-    },
-    {
-      "title": "Telemundo: uruguayo asesinado en La Plata",
-      "url": "https://x.com/TelemundoUY/status/2137103697381335133"
-    },
-    {
-      "title": "la diaria: nuevo reglamento de evaluación",
-      "url": "https://x.com/ladiaria/status/2137046459048493121"
-    },
-    {
-      "title": "la diaria: El Niño y la primavera con déficit de lluvias",
-      "url": "https://x.com/ladiaria/status/2137036141245190559"
-    },
-    {
-      "title": "ASOTIC: el 5G en Brasil",
-      "url": "https://x.com/ASOTIC/status/2136988942175981888"
-    },
-    {
-      "title": "Exame: plataforma P-88 en Albacora",
-      "url": "https://x.com/exame/status/2137052007227634052"
-    },
-    {
-      "title": "Folha: competencia china y la industria brasileña",
-      "url": "https://x.com/folha/status/2137012834697404579"
-    },
-    {
-      "title": "Techmeme: SK Hynix y HBM4E",
-      "url": "https://x.com/Techmeme/status/2137063606072332608"
-    },
-    {
-      "title": "Techmeme: Kawasaki y los robots humanoides",
-      "url": "https://x.com/Techmeme/status/2137070121650921874"
-    },
-    {
-      "title": "Reuters: ataque con IA a empresas de pagos chinas",
-      "url": "https://x.com/ReutersTech/status/2137083580803137758"
-    },
-    {
-      "title": "Techmeme: ataque a cuentas de pago en China",
-      "url": "https://x.com/Techmeme/status/2137073983485063417"
-    },
-    {
-      "title": "Exame: Banco do Brasil vende chip virtual de Correios",
-      "url": "https://x.com/exame/status/2137022816797041143"
-    },
-    {
-      "title": "Sky News: muerte del jefe de estado mayor de Hezbollah",
-      "url": "https://x.com/SkyNews/status/2137106355584389609"
-    },
-    {
-      "title": "Al Arabiya: el presidente libanés condena ataques israelíes",
-      "url": "https://x.com/AlArabiya_Eng/status/2137104986567762254"
-    },
-    {
-      "title": "CNN Portugal: accesos cortados al aeropuerto de Beirut",
-      "url": "https://x.com/cnnportugal/status/2137110996221088198"
-    },
-    {
-      "title": "Kyiv Post: Reino Unido estudia segundo préstamo a Ucrania",
-      "url": "https://x.com/KyivPost/status/2137099471989129724"
-    },
-    {
-      "title": "Kyiv Post: ataque a la planta Elektrodetal",
-      "url": "https://x.com/KyivPost/status/2137110582700507515"
-    },
-    {
-      "title": "Folha: buque con combustible hacia Cuba aprehendido",
-      "url": "https://x.com/folha/status/2137012225412059432"
-    },
-    {
-      "title": "Subrayado: aviones de Estados Unidos en Florida",
-      "url": "https://x.com/Subrayado/status/2136977075529539688"
-    },
-    {
-      "title": "SBT News: Irak en alerta máxima",
-      "url": "https://x.com/sbtnews/status/2137065946632323331"
-    },
-    {
-      "title": "Financial Times: nuevo presidente del BCE",
-      "url": "https://x.com/fteconomics/status/2137073807143604704"
-    },
-    {
-      "title": "El Economista: demanda exterior de fin de año en España",
-      "url": "https://x.com/elEconomistaes/status/2137105052749676658"
-    },
-    {
-      "title": "Financial Times: plan bancario de Italia",
-      "url": "https://x.com/ftfinancenews/status/2137061175766430003"
-    },
-    {
-      "title": "Daniel Lacalle: faltante de inversión en cobre",
-      "url": "https://x.com/dlacalle_IA/status/2137102504865272299"
-    },
-    {
-      "title": "El Periódico: El Niño deja víctimas en América Latina",
-      "url": "https://x.com/elperiodico/status/2137110254399762787"
-    },
-    {
-      "title": "Reuters: casos de ébola en Congo",
-      "url": "https://x.com/Reuters/status/2137107496389005775"
-    },
-    {
-      "title": "Estadão: incendio en Hokkaido",
-      "url": "https://x.com/Estadao/status/2137107019249180856"
-    },
-    {
-      "title": "Telemundo: incendio en residencial de Porto Belo",
-      "url": "https://x.com/TelemundoUY/status/2136990452792623435"
-    },
-    {
-      "title": "Cadena del Mar: el título de Nhai Sentena en el puesto de su madre",
-      "url": "https://x.com/cadenadelmar2/status/2137011261468540987"
-    },
-    {
-      "title": "Telenoche: se recibió en UTEC y llevó su título al puesto de tortas fritas",
-      "url": "https://x.com/TelenocheUy/status/2136958832345498004"
+     "h": "M",
+     "hl": "Hasta mañana",
+     "t": "Hasta aquí este informativo de Radio CX20. Gracias por la compañía. Que tengan un buen domingo."
     }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "METAR Carrasco, observación de las 5 de la mañana",
+   "url": "https://aviationweather.gov/api/data/metar?ids=SUMU&format=json"
+  },
+  {
+   "title": "Inumet: pronóstico del área metropolitana",
+   "url": "https://www.inumet.gub.uy/"
+  },
+  {
+   "title": "Subrayado: entre 700 y 1.000 desplazados en Artigas",
+   "url": "https://x.com/Subrayado/status/2136975124788314456"
+  },
+  {
+   "title": "Telemundo: Bomberos rescató a dos familias aisladas en Artigas",
+   "url": "https://x.com/TelemundoUY/status/2136975360084349124"
+  },
+  {
+   "title": "la diaria: El Niño y la primavera con déficit de lluvias",
+   "url": "https://x.com/ladiaria/status/2137036141245190559"
+  },
+  {
+   "title": "El Periódico: El Niño deja víctimas en América Latina",
+   "url": "https://x.com/elperiodico/status/2137110254399762787"
+  },
+  {
+   "title": "Telenoche: se recibió en UTEC y llevó su título al puesto de tortas fritas",
+   "url": "https://x.com/TelenocheUy/status/2136958832345498004"
+  }
+ ],
+ "audio": {
+  "url": "https://raw.githubusercontent.com/ismaelsaldivia/radio-cx20-datos/main/audio/cx20-df2f78328b.mp3",
+  "duration": 60.866,
+  "format": "mp3",
+  "voices": {
+   "M": "es-UY-MateoNeural",
+   "F": "es-UY-ValentinaNeural"
+  },
+  "rate": "+9%",
+  "cues": [
+   {
+    "b": 0,
+    "l": 0,
+    "start": 3.85,
+    "end": 10.893
+   },
+   {
+    "b": 0,
+    "l": 1,
+    "start": 11.213,
+    "end": 17.435
+   },
+   {
+    "b": 0,
+    "l": 2,
+    "start": 17.755,
+    "end": 22.077
+   },
+   {
+    "b": 1,
+    "l": 0,
+    "start": 23.127,
+    "end": 30.99
+   },
+   {
+    "b": 1,
+    "l": 1,
+    "start": 31.31,
+    "end": 38.347
+   },
+   {
+    "b": 1,
+    "l": 2,
+    "start": 38.667,
+    "end": 41.861
+   },
+   {
+    "b": 2,
+    "l": 0,
+    "start": 42.911,
+    "end": 48.195
+   },
+   {
+    "b": 2,
+    "l": 1,
+    "start": 48.515,
+    "end": 53.55
+   },
+   {
+    "b": 2,
+    "l": 2,
+    "start": 53.87,
+    "end": 60.066
+   }
   ]
+ }
 }
