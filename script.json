@@ -1,6 +1,6 @@
 {
  "edition": "Demostración",
- "generated_at": "2026-12-27T09:23:10-03:00",
+ "generated_at": "2026-12-27T09:37:15-03:00",
  "hosts": {
   "M": "Andrés Ferreira",
   "F": "Laura Méndez"
@@ -14,17 +14,24 @@
     {
      "h": "M",
      "hl": "Informativo Radio CX20",
-     "t": "Informativo Radio CX20. Muy buenos días. Es domingo 27 de diciembre de 2026."
+     "role": "apertura",
+     "t": "¡Informativo Radio CX20! Las 6 de la mañana en todo el país. Domingo 27 de diciembre."
     },
     {
      "h": "F",
-     "hl": "Montevideo hoy",
-     "t": "El tiempo en Montevideo. A las 5 de la mañana, Carrasco registraba 16 grados y pocas nubes."
+     "hl": "Titulares del día",
+     "role": "apertura",
+     "t": "Muy buenos días. El titular: cientos de desplazados en Artigas por la crecida del río Cuareim."
     },
     {
      "h": "M",
+     "hl": "Montevideo hoy",
+     "t": "El tiempo en Montevideo. A las 5, Carrasco marcaba 16 grados. Pocas nubes."
+    },
+    {
+     "h": "F",
      "hl": "Pronóstico del día",
-     "t": "Para hoy, Inumet prevé una máxima de 24 grados, con cielo claro y algo nuboso."
+     "t": "Hoy, máxima de 24 grados. Cielo claro y algo nuboso, según Inumet. Viento del sureste."
     }
    ]
   },
@@ -34,18 +41,18 @@
    "label": "Uruguay",
    "lines": [
     {
-     "h": "F",
+     "h": "M",
      "hl": "Creciente en Artigas",
-     "t": "Uruguay. En Artigas, entre 700 y mil personas están desplazadas por la crecida del río Cuareim, según informó Subrayado anoche."
+     "t": "¡Uruguay! Artigas vive la peor situación del país. Entre 700 y mil desplazados por la creciente del Cuareim."
+    },
+    {
+     "h": "F",
+     "t": "Así lo informó Subrayado anoche. Bomberos rescató a dos familias. Habían quedado aisladas en sus casas."
     },
     {
      "h": "M",
-     "t": "Artigas es el punto del país que atraviesa la peor situación. Bomberos rescató a dos familias que habían quedado aisladas en sus casas."
-    },
-    {
-     "h": "F",
      "hl": "Norte del país",
-     "t": "Las crecidas de los últimos días golpean sobre todo al norte del país."
+     "t": "Las crecidas de los últimos días golpean sobre todo al norte. Lo publicó la diaria."
     }
    ]
   },
@@ -55,18 +62,22 @@
    "label": "Noticia de color",
    "lines": [
     {
-     "h": "M",
+     "h": "F",
      "hl": "Título y tortas fritas",
-     "t": "Y cerramos con una noticia distinta, desde Rivera. Un joven se recibió de tecnólogo en la UTEC."
+     "t": "Y cerramos con otra historia. Rivera. Un joven se recibió de tecnólogo en la UTEC."
+    },
+    {
+     "h": "M",
+     "t": "Terminó la ceremonia y caminó 200 metros hasta el puesto de tortas fritas de su madre. Allí llevó su título."
     },
     {
      "h": "F",
-     "t": "Al terminar la ceremonia, llevó su título al puesto de tortas fritas de su madre, donde todo comenzó."
+     "t": "Su madre sostuvo a la familia con ese puesto. Él destacó su perseverancia y su solidaridad."
     },
     {
      "h": "M",
-     "hl": "Hasta mañana",
-     "t": "Hasta aquí este informativo de Radio CX20. Gracias por la compañía. Que tengan un buen domingo."
+     "hl": "Informativo Radio CX20",
+     "t": "¡Informativo Radio CX20! Gracias por la compañía. ¡Muy buen domingo!"
     }
    ]
   }
@@ -102,68 +113,80 @@
   }
  ],
  "audio": {
-  "url": "https://raw.githubusercontent.com/ismaelsaldivia/radio-cx20-datos/main/audio/cx20-df2f78328b.mp3",
-  "duration": 60.866,
+  "url": "https://raw.githubusercontent.com/ismaelsaldivia/radio-cx20-datos/main/audio/cx20-461235cae0.mp3",
+  "duration": 59.64,
   "format": "mp3",
   "voices": {
    "M": "es-UY-MateoNeural",
    "F": "es-UY-ValentinaNeural"
   },
-  "rate": "+9%",
+  "rate": "+18%",
   "cues": [
    {
     "b": 0,
     "l": 0,
-    "start": 3.85,
-    "end": 10.893
+    "start": 4.56,
+    "end": 9.45
    },
    {
     "b": 0,
     "l": 1,
-    "start": 11.213,
-    "end": 17.435
+    "start": 9.62,
+    "end": 14.26
    },
    {
     "b": 0,
     "l": 2,
-    "start": 17.755,
-    "end": 22.077
+    "start": 14.43,
+    "end": 18.75
+   },
+   {
+    "b": 0,
+    "l": 3,
+    "start": 18.92,
+    "end": 24.38
    },
    {
     "b": 1,
     "l": 0,
-    "start": 23.127,
-    "end": 30.99
+    "start": 25.53,
+    "end": 30.64
    },
    {
     "b": 1,
     "l": 1,
-    "start": 31.31,
-    "end": 38.347
+    "start": 30.81,
+    "end": 36.08
    },
    {
     "b": 1,
     "l": 2,
-    "start": 38.667,
-    "end": 41.861
+    "start": 36.25,
+    "end": 39.74
    },
    {
     "b": 2,
     "l": 0,
-    "start": 42.911,
-    "end": 48.195
+    "start": 40.89,
+    "end": 44.98
    },
    {
     "b": 2,
     "l": 1,
-    "start": 48.515,
-    "end": 53.55
+    "start": 45.15,
+    "end": 49.77
    },
    {
     "b": 2,
     "l": 2,
-    "start": 53.87,
-    "end": 60.066
+    "start": 49.94,
+    "end": 53.99
+   },
+   {
+    "b": 2,
+    "l": 3,
+    "start": 54.16,
+    "end": 57.74
    }
   ]
  }
