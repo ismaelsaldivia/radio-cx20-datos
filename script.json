@@ -1,6 +1,6 @@
 {
  "edition": "06:00",
- "generated_at": "2026-12-28T05:58:15-03:00",
+ "generated_at": "2026-12-29T05:56:35-03:00",
  "hosts": {
   "M": "Andrés Ferreira",
   "F": "Laura Méndez"
@@ -14,7 +14,7 @@
     {
      "h": "M",
      "hl": "Buenos días",
-     "t": "Las 6 de la mañana en todo el país. Lunes 28 de diciembre de 2026. Radio CX20, el informativo."
+     "t": "Las 6 de la mañana en todo el país. Martes 29 de diciembre de 2026. Radio CX20, el informativo."
     },
     {
      "h": "F",
@@ -23,11 +23,11 @@
     {
      "h": "M",
      "hl": "Montevideo hoy",
-     "t": "Montevideo, ahora. A las 5 de la mañana, el aeropuerto de Carrasco registraba 14 grados y cielo despejado."
+     "t": "Montevideo, ahora. A las 5 de la mañana, el aeropuerto de Carrasco registraba 18 grados y cielo despejado."
     },
     {
      "h": "F",
-     "t": "El viento soplaba del noreste, a unos 9 kilómetros por hora. La visibilidad era buena."
+     "t": "El viento soplaba del norte, a unos 15 kilómetros por hora. La humedad estaba cerca del 94 por ciento. La visibilidad era buena."
     },
     {
      "h": "M",
@@ -36,31 +36,39 @@
     },
     {
      "h": "F",
-     "t": "Para hoy lunes, la mínima será de 13 grados y la máxima de 27. La mañana estará clara y algo nubosa, con períodos de nuboso."
+     "t": "Para hoy martes, la mínima será de 18 grados y la máxima de 31. La mañana estará clara y algo nubosa."
     },
     {
      "h": "M",
-     "t": "El viento, del noreste y del norte, soplará entre 10 y 30 kilómetros por hora."
+     "t": "El viento, del norte al noroeste, soplará entre 10 y 40 kilómetros por hora, y luego quedará variable, de entre 10 y 20."
     },
     {
      "h": "F",
-     "t": "En la tarde y la noche el cielo quedará algo nuboso y nuboso, con períodos de claro. El viento, del noreste y del este, podrá tener rachas de hasta 50 kilómetros por hora."
+     "t": "En la tarde y la noche el cielo quedará nuboso, con períodos de algo nuboso. El viento será variable, de entre 10 y 30 kilómetros por hora."
     },
     {
      "h": "M",
-     "t": "El martes 29, la mínima será de 18 grados y la máxima de 31. La mañana estará clara y algo nubosa, con viento del norte al noroeste, de entre 10 y 40 kilómetros por hora."
+     "t": "El miércoles 30, la mínima será de 16 grados y la máxima de 25. La mañana estará nubosa a cubierta, con precipitaciones aisladas y baja probabilidad de tormentas."
     },
     {
      "h": "F",
-     "t": "En la tarde y la noche el cielo quedará nuboso, con períodos de algo nuboso. El viento será del sector norte, también de entre 10 y 40 kilómetros por hora."
+     "t": "El viento, del noroeste, soplará entre 15 y 30 kilómetros por hora y rotará al sur, de entre 20 y 40, con rachas de hasta 50."
     },
     {
      "h": "M",
-     "t": "El miércoles 30, la mínima será de 16 grados y la máxima de 25. La mañana estará nubosa a cubierta, con viento del noroeste, de entre 15 y 30 kilómetros por hora, rotando al sur."
+     "t": "Por la tarde y la noche el cielo pasará de cubierto a nuboso, con precipitaciones y tormentas aisladas. Después mejorará. Estará ventoso."
     },
     {
      "h": "F",
-     "t": "Por la tarde y la noche el cielo pasará de cubierto a nuboso. El viento, del sur y del sureste, soplará entre 20 y 40 kilómetros por hora, con rachas de hasta 50."
+     "t": "El viento, del sur y del sureste, soplará entre 20 y 40 kilómetros por hora, con rachas de hasta 60. Luego irá amainando."
+    },
+    {
+     "h": "M",
+     "t": "El jueves 31, la mínima será de 14 grados y la máxima de 23. El cielo estará claro y algo nuboso durante todo el día."
+    },
+    {
+     "h": "F",
+     "t": "Por la mañana el viento será del sector sur, de entre 10 y 30 kilómetros por hora, con rachas de hasta 40. En la tarde y la noche rotará del suroeste al noreste y al norte."
     }
    ]
   },
@@ -75,90 +83,90 @@
     },
     {
      "h": "F",
-     "hl": "Licencias de verano",
-     "t": "Gobierno. El presidente Yamandú Orsi descansará en Angra dos Reis. Siete ministros de su gabinete tendrán licencia durante el verano."
+     "hl": "Uruguay y Cuba",
+     "t": "Política exterior. Uruguay rechazó el ataque de Estados Unidos a Cuba y llamó a desescalar las tensiones, según publicó el diario La R esta madrugada."
     },
     {
      "h": "M",
-     "t": "El canciller, Mario Lubetkin, cumple actividades en Punta del Este. Así lo informó Gente esta madrugada."
+     "t": "El PIT-CNT también repudió el ataque y convocó a movilizarse frente a la embajada de Estados Unidos."
     },
     {
      "h": "F",
-     "hl": "Lubetkin y Cuba",
-     "t": "Anoche, Lubetkin se dijo muy preocupado por las movilizaciones militares de Estados Unidos en el entorno de Cuba."
+     "t": "El canciller de Cuba anunció la ruptura de relaciones diplomáticas con Estados Unidos. Además, negó el desarrollo de armas para atacar suelo estadounidense, informó Telemundo."
     },
     {
      "h": "M",
-     "t": "También aseguró que, si el escenario se precipita, el presidente va a estar en primera línea. Por ahora, Orsi no suspende sus viajes de licencia, según el periodista Leonardo Sarro."
+     "t": "El presidente Yamandú Orsi había rechazado el ataque en La Habana y planteado un diálogo entre las autoridades, por el bien del pueblo de Cuba."
     },
     {
      "h": "F",
-     "hl": "Frente Amplio",
-     "t": "El Frente Amplio expresó anoche su condena a las amenazas de intervención militar de Estados Unidos contra Cuba."
+     "hl": "Energizantes a menores",
+     "t": "Parlamento. En el Senado buscan aprobar el proyecto de ley que prohíbe la venta de energizantes a menores, informó Telemundo esta mañana."
     },
     {
      "h": "M",
-     "t": "La fuerza política convocó además a una movilización frente a la embajada estadounidense, informó Telemundo."
+     "hl": "Operación Face",
+     "t": "Seguridad. La Operación Face dejó nueve detenidos tras allanamientos en Treinta y Tres. Se incautaron drogas, dinero y objetos robados."
     },
     {
      "h": "F",
-     "hl": "Creciente en Artigas",
-     "t": "Inundaciones. El río Cuareim comenzó a bajar en Artigas, después de alcanzar casi los 13 metros. Hay 900 desplazados, informó Telenoche anoche."
-    },
-    {
-     "h": "M",
-     "t": "El comedor municipal 51 de Artigas prepara alimentos para 600 personas desplazadas por esa crecida."
-    },
-    {
-     "h": "F",
-     "t": "El río Uruguay se estabilizó, pero prevén que pueda volver a crecer por lluvias en el sur de Brasil, según Subrayado."
-    },
-    {
-     "h": "M",
-     "t": "El meteorólogo Mario Bidegain señaló que se esperan acumulados de 80 a 200 milímetros entre el domingo y el viernes, sobre el norte de Uruguay, el oeste de Rio Grande do Sul y zonas de Argentina."
-    },
-    {
-     "h": "F",
-     "hl": "Paysandú sin luz",
-     "t": "Paysandú. Vecinos de varias localidades llevan casi una semana sin luz, tras el reciente temporal. Hay gente que ha perdido todo, relataron a Telemundo."
-    },
-    {
-     "h": "M",
-     "hl": "Visa para China",
-     "t": "Relaciones exteriores. Uruguay exonerará de visa a ciudadanos chinos a partir de enero de 2027, según publicó el diario La R."
-    },
-    {
-     "h": "F",
-     "hl": "Playas en erosión",
-     "t": "Costa. El 26 por ciento de las playas oceánicas de Maldonado y Rocha se están erosionando. Algunas pierden más de un metro de arena al año, según una investigación difundida por Telemundo."
+     "hl": "Policías baleados",
+     "t": "Dos policías fueron baleados en el Cerro, durante un operativo por violencia doméstica. Hay un detenido, según Subrayado. Telenoche habló de dos detenidos."
     },
     {
      "h": "M",
      "hl": "Punta del Este",
-     "t": "Justicia. Imputaron por encubrimiento al conductor del auto en el que huyó el joven que mató a otro durante la madrugada de Navidad en Punta del Este."
+     "t": "Justicia. Se presentó en Fiscalía Dilan Yair Tabeira Báez, el joven de 19 años requerido por el crimen ocurrido en la rambla de Punta del Este."
     },
     {
      "h": "F",
-     "t": "Además, buscan a un segundo joven de 19 años por ese tiroteo, informó Telemundo."
+     "hl": "Actividad económica",
+     "t": "Economía. El Indicador Mensual de Actividad Económica de octubre creció 3 coma 2 por ciento frente a octubre de 2025, según el Banco Central."
     },
     {
      "h": "M",
-     "hl": "Centros comunitarios",
-     "t": "Desarrollo social. El Mides cierra el año con 14 centros de desarrollo comunitario en 11 departamentos, según el diario La R."
+     "t": "Frente a setiembre, aumentó 0 coma 9 por ciento, ajustado por estacionalidad. El economista Nicolás Cichevski señaló que el dato anticipa un buen desempeño en el cuarto trimestre."
     },
     {
      "h": "F",
-     "hl": "Murió Saúl Paciuk",
-     "t": "Cultura. Murió Saúl Paciuk, psicólogo, psicoanalista, escritor y editor."
+     "t": "Según su análisis, el crecimiento promedio anual entre enero y octubre habría sido de 0 coma 9 por ciento, y se ubicaría entre 1 y 1 coma 2 por ciento en 2026."
     },
     {
      "h": "M",
-     "t": "Desde 1984 dirigió la revista Relaciones, referente del pensamiento contemporáneo uruguayo. En 2023 recibió la Medalla Delmira Agustini, recordó el caricaturista Jaime Clara."
+     "hl": "Dólar al alza",
+     "t": "El dólar cerró el lunes al alza. La cotización del dólar fondo fue de 41 pesos con 35 centésimos, un 0 coma 13 por ciento más que el jueves, según Bevsa."
     },
     {
      "h": "F",
-     "hl": "Adiós a Laluz",
-     "t": "También murió este domingo Alexander Laluz. Caras y Caretas lo despidió como un maestro y un compañero entrañable."
+     "t": "En el mes subió 1 coma 39 por ciento. En el año, 5 coma 92 por ciento."
+    },
+    {
+     "h": "M",
+     "hl": "Parque de UTE",
+     "t": "UTE colocó obligaciones negociables por 30 millones de dólares a través de Bevsa. La demanda total fue de 61 millones de dólares."
+    },
+    {
+     "h": "F",
+     "t": "La colocación permitirá financiar un parque fotovoltaico de 30 megavatios en Fray Bentos, Río Negro."
+    },
+    {
+     "h": "M",
+     "hl": "Personas desplazadas",
+     "t": "Inundaciones. Las crecidas dejan un saldo de 2.245 personas desplazadas. Solo Artigas concentra más de la mitad de los afectados, según El Observador."
+    },
+    {
+     "h": "F",
+     "t": "En Durazno, la crecida del Yí dejó 206 personas desplazadas. Preparan el operativo retorno. Inumet pronostica lluvias moderadas para el 30 de diciembre, informó Durazno Digital."
+    },
+    {
+     "h": "M",
+     "hl": "Estrategia de desarrollo",
+     "t": "Desarrollo. La Estrategia Nacional de Desarrollo cumple un año, con ocho misiones acordadas, según el diario La R."
+    },
+    {
+     "h": "F",
+     "hl": "Rescate en Gorriti",
+     "t": "Costa. Prefectura auxilió a una embarcación con 12 personas a bordo frente a Isla Gorriti. El yate Infinity quedó sin máquinas por una falla en las baterías. Todos resultaron ilesos."
     }
    ]
   },
@@ -173,67 +181,55 @@
     },
     {
      "h": "F",
-     "hl": "Campo de Marte",
-     "t": "Aviación. El aeropuerto Campo de Marte, en San Pablo, retoma los vuelos comerciales después de casi nueve décadas, según Exame."
+     "hl": "Memoria RAM china",
+     "t": "Semiconductores. Estados Unidos sacó al mayor fabricante chino de memoria RAM de su lista de empresas vetadas. Genbeta no espera un alivio en los precios."
     },
     {
      "h": "M",
-     "t": "El vuelo inaugural de Azul salió de Angra dos Reis y no pudo aterrizar en la capital paulista por el mal tiempo. Terminó en Jundiaí, y los pasajeros completaron el trayecto por tierra, informó Folha."
+     "hl": "Red 5G",
+     "t": "Telecomunicaciones. La red 5G ya atiende el 25 por ciento de los accesos móviles en Brasil, según Tecnoblog."
     },
     {
      "h": "F",
-     "hl": "Chips y China",
-     "t": "Semiconductores. El presidente Donald Trump dijo que dejará convertirse en ley, sin su firma, un proyecto destinado a limitar el acceso de China a chips avanzados de inteligencia artificial."
+     "hl": "Internet brasileña",
+     "t": "Brasil. Una ley de Mato Grosso que modificaba la cuenta de internet fue dejada sin efecto en el Supremo Tribunal Federal."
     },
     {
      "h": "M",
-     "t": "Reuters informó que Trump revirtió así su posición anterior, cuando había dicho que firmaría la norma. Advirtió que la medida perjudicará las relaciones con Pekín."
+     "t": "El estado puede proteger al consumidor, pero la regla técnica de telecomunicaciones corresponde a la Unión, según Minha Operadora."
     },
     {
      "h": "F",
-     "t": "El analista Dan Kawa señaló que el dólar merece atención ante una eventual escalada de esas tensiones en torno a los semiconductores."
+     "hl": "Vivo y Starlink",
+     "t": "En la ruta sin cobertura, Vivo promete WhatsApp vía Starlink directo en el celular, sin antena. El servicio no refuerza un 4G débil y no permite llamar a emergencias."
     },
     {
      "h": "M",
-     "hl": "Capacidad de chips",
-     "t": "Industria. Los chips de inteligencia artificial de Nvidia consumen entre el 6 y el 9 por ciento de toda la capacidad mundial de litografía ultravioleta extrema de ASML."
+     "hl": "Crédito en Brasil",
+     "t": "Crédito. El analista Dan Kawa señaló que los indicadores de noviembre en Brasil muestran un debilitamiento de las concesiones y un aumento de la morosidad."
     },
     {
      "h": "F",
-     "t": "En 2023 esa participación era de apenas el 1 por ciento, según un análisis de Epoch AI difundido esta madrugada."
-    },
-    {
-     "h": "M",
-     "hl": "Ataque a Mistral",
-     "t": "Ciberseguridad. Un intruso entró en Mistral AI en noviembre. La empresa avisó recién en Nochebuena sobre el ataque a su servicio Vibe, según Genbeta."
-    },
-    {
-     "h": "F",
-     "hl": "Datos y Anthropic",
-     "t": "China. La plataforma WavPub acusó a los creadores de Claude, de Anthropic, de extraer de forma masiva sus pódcast en chino. Les cerró el acceso a sus robots de datos, informó Andro4all."
-    },
-    {
-     "h": "M",
-     "hl": "Operadoras en Brasil",
-     "t": "Telecomunicaciones. En Brasil, Vivo lidera en 13 estados, Claro en 10 y TIM en 4, según un relevamiento de participación difundido por Minha Operadora."
-    },
-    {
-     "h": "F",
-     "t": "En San Pablo, Vivo tiene el 36 por ciento de las líneas y Claro el 34,9 por ciento. El dato es de ayer al mediodía."
-    },
-    {
-     "h": "M",
-     "hl": "Talento tecnológico",
-     "t": "Trabajo. Colombia proyecta una brecha de casi 90 mil trabajadores de tecnologías de la información para 2030, según ASOTIC."
-    },
-    {
-     "h": "F",
-     "t": "El informe señala que persisten barreras de acceso y desajustes entre la formación y la demanda laboral."
+     "t": "Los intereses a las personas físicas llegaron al 63 coma 9 por ciento anual. El endeudamiento y el compromiso de la renta de las familias alcanzaron niveles récord, según su análisis de esta mañana."
     },
     {
      "h": "M",
      "hl": "Riesgo cibernético",
-     "t": "Dan Kawa advirtió que la ciberseguridad merece atención creciente. Sostuvo que la inteligencia artificial también puede usarse como un arma capaz de desestabilizar el sistema financiero."
+     "t": "Ciberseguridad. Dan Kawa observó que las acciones de ese sector alcanzaron nuevas máximas históricas en la víspera de Navidad, con una suba acumulada de 67 por ciento en el año."
+    },
+    {
+     "h": "F",
+     "t": "El desempeño, dijo, refleja la percepción creciente de riesgos cibernéticos y el carácter cada vez más estructural de esas inversiones."
+    },
+    {
+     "h": "M",
+     "hl": "Tráfico en España",
+     "t": "España. El ciberataque a la Dirección General de Tráfico deja en el aire las ayudas para comprar coches eléctricos. Los concesionarios no esperan matriculaciones hasta después del 7 de enero, según Business Insider España."
+    },
+    {
+     "h": "F",
+     "hl": "Estándares de conexión",
+     "t": "La industria trabaja en los estándares de 6G y Wi-Fi 8. Buscan conexiones más estables, menor latencia y mayor integración de inteligencia artificial, según ASOTIC."
     }
    ]
   },
@@ -243,94 +239,82 @@
    "label": "Economía y geopolítica",
    "lines": [
     {
-     "h": "F",
+     "h": "M",
      "t": "Economía y geopolítica."
     },
     {
+     "h": "F",
+     "hl": "Mercados esta mañana",
+     "t": "Mercados. Dan Kawa describió que el lunes hubo una leve aversión al riesgo, sin noticias relevantes."
+    },
+    {
      "h": "M",
-     "hl": "Ataque a Cuba",
-     "t": "Cuba. El presidente de Estados Unidos, Donald Trump, anunció un ataque de precisión contra la isla. Dijo que las fuerzas estadounidenses destruyeron una instalación militar y un astillero naval en el puerto de La Habana."
+     "t": "Esta mañana, dijo, los mercados amanecen con alguna recuperación marginal, pero con la baja liquidez típica de fin de año. Destacó una apertura mayor, de 4 a 5 puntos básicos, en los bonos del Tesoro de Estados Unidos."
     },
     {
      "h": "F",
-     "t": "El secretario de Estado, Marco Rubio, afirmó que el presidente ordenó un ataque selectivo y exitoso contra el programa de drones desarrollado por el régimen cubano."
+     "hl": "Bonos del Tesoro",
+     "t": "Bloomberg Línea informó que el ataque de Estados Unidos contra Cuba añade presión a los bonos del Tesoro. Los inversores evalúan riesgos fiscales e inflacionarios."
     },
     {
      "h": "M",
-     "t": "Testigos hablaron de al menos dos potentes explosiones en La Habana, según El Tiempo y la Sexta. Se desconoce si hay víctimas."
+     "hl": "Bolsas europeas",
+     "t": "Europa. Las bolsas europeas aparcan las tensiones geopolíticas y comerciales y apuntan al alza, según Cinco Días esta mañana."
     },
     {
      "h": "F",
-     "t": "Trump afirmó que el ataque fue completamente exitoso y que las armas ofensivas fueron eliminadas. Amenazó con un ataque mucho más poderoso si Cuba responde."
+     "t": "El Economista, en cambio, señaló que el rally de Navidad se congela en Europa y en Wall Street, ante la tensión en Cuba y el bajo volumen."
     },
     {
      "h": "M",
-     "t": "El Economista informó que, por el momento, no se planean más ataques. El vice canciller cubano, Carlos Fernández de Cossío, publicó después del ataque: Patria o muerte, venceremos."
+     "hl": "Valor y crecimiento",
+     "t": "En Estados Unidos, las acciones de valor registran su mejor desempeño relativo frente a las de crecimiento desde el año 2000, según Dan Kawa."
     },
     {
      "h": "F",
-     "hl": "Mercados atentos",
-     "t": "Mercados. Dan Kawa describió un movimiento de leve aversión al riesgo en los mercados globales, liderado por la caída de los futuros de los índices accionarios estadounidenses."
+     "t": "El Russell 1000 Value sube 21 coma 8 por ciento en 2026. El Russell 1000 Growth cae 4 coma 5 por ciento. La rotación refleja dudas sobre la sostenibilidad del ciclo de inversiones en inteligencia artificial."
     },
     {
      "h": "M",
-     "t": "El analista señaló que Cuba tiene poca relevancia económica global, pero un peso estratégico por su cercanía a Estados Unidos y por las rutas marítimas."
+     "hl": "Focus en Brasil",
+     "t": "Brasil. El Boletín Focus sigue señalando un escenario desafiador, con deterioro de las expectativas de inflación y perspectiva de fuerte desaceleración, según Dan Kawa."
     },
     {
      "h": "F",
-     "t": "Agregó que los impactos económicos directos tienden a ser limitados. La mayor preocupación, dijo, está en los efectos de segunda orden, como los riesgos cibernéticos y posibles presiones sobre la energía y la logística."
+     "t": "El analista menciona la baja credibilidad del marco fiscal, la perspectiva de déficits primarios hasta 2028 y una deuda pública en ascenso."
     },
     {
      "h": "M",
-     "hl": "Semana corta",
-     "t": "La última semana de 2026 tendrá poco volumen de negocios. En Brasil, la bolsa abre solo tres días y cierra el jueves y el viernes por el fin de año."
+     "hl": "Petróleo y oro",
+     "t": "Materias primas. El Brent para marzo cerró en baja de 0 coma 26 por ciento, a 87 dólares con 99 centavos por barril. El oro para febrero retrocedió 1 coma 2 por ciento, a 3.603 dólares por onza, según datos de mercado difundidos esta mañana."
     },
     {
      "h": "F",
-     "t": "Hoy se esperan en Brasil el boletín Focus y el dato de crédito bancario de noviembre."
+     "hl": "Investidura en España",
+     "t": "España. El Rey terminó la primera ronda de consultas para la investidura de Alberto Núñez Feijóo, según Business Insider España."
     },
     {
      "h": "M",
-     "hl": "Bitcoin en baja",
-     "t": "Criptomonedas. El bitcoin volvió a perder terreno después de acercarse a los 50 mil dólares. Las tensiones comerciales entre Estados Unidos y China añaden presión, según Bloomberg Línea."
+     "hl": "Condena de China",
+     "t": "Cuba. China condenó el uso de la fuerza de Estados Unidos contra la isla y pidió el cese inmediato de las operaciones militares."
     },
     {
      "h": "F",
-     "hl": "Deuda alemana",
-     "t": "Europa. Alemania, antiguo campeón de la disciplina fiscal, superó a Japón y a Italia en nuevo endeudamiento. En 2026 emitió 235 mil millones de dólares, el 4,3 por ciento del producto, según un gráfico difundido esta mañana."
+     "t": "El canciller de Japón, Motegi, dijo que es importante que Estados Unidos y Cuba eviten una escalada adicional y busquen una reducción temprana de la tensión."
     },
     {
      "h": "M",
-     "hl": "Deducción en España",
-     "t": "España. El Boletín Oficial del Estado confirma una nueva deducción de Hacienda en la renta de 2027, de casi 1.200 euros, para miles de inquilinos, según Business Insider España."
+     "t": "El Reino Unido no participará en una acción militar contra Cuba, según declaraciones de su secretario de Relaciones Exteriores recogidas por Financial Juice."
     },
     {
      "h": "F",
-     "t": "Hacienda también confirma para 2027 una deducción de 1.200 euros para madres con hijos menores, incluso si cobran el paro."
+     "hl": "Lula y Cuba",
+     "t": "El presidente de Brasil, Lula da Silva, calificó de inaceptables las acciones militares de Estados Unidos contra Cuba, informó Subrayado."
     },
     {
      "h": "M",
-     "hl": "Detenidos en España",
-     "t": "Seguridad. España registra 119 detenidos por terrorismo yihadista en 2026, la cifra más alta desde el 11 de marzo, señaló el analista Carlo Seisdedos."
-    },
-    {
-     "h": "F",
-     "hl": "Ataque en Ucrania",
-     "t": "Ucrania. Tres personas murieron en un ataque ruso en Zaporiyia, informó France Info esta mañana."
-    },
-    {
-     "h": "M",
-     "hl": "Solaria en bolsa",
-     "t": "España. Solaria se hunde en la bolsa española, según publicó el diario La R en la madrugada."
-    },
-    {
-     "h": "F",
-     "hl": "Crédito y tecnología",
-     "t": "Dan Kawa observó que el mercado de crédito sigue señalando preocupación por la sostenibilidad del ciclo de inversiones en inteligencia artificial."
-    },
-    {
-     "h": "M",
-     "t": "El cuestionamiento, dijo, es si la reciente baja de los múltiplos de las tecnológicas incorpora el riesgo de una burbuja de ganancias."
+     "hl": "Ley de deforestación",
+     "t": "Unión Europea. El Economista repasó las claves de la ley europea de deforestación, que prevé controles sobre el café y el chocolate y multas a las empresas."
     }
    ]
   },
@@ -345,21 +329,26 @@
     },
     {
      "h": "M",
-     "hl": "Azúcar y memoria",
-     "t": "Ciencia. Científicos franceses apuntan a que el azúcar es fundamental para consolidar los recuerdos."
+     "hl": "Drones salvavidas",
+     "t": "Maldonado. Drones de salvamento llegarán a las playas en enero de 2027. La empresa española Salvare complementará el trabajo de la brigada de guardavidas."
     },
     {
      "h": "F",
-     "t": "El estudio, difundido esta madrugada por Genbeta, muestra que el hambre y la memoria están conectados."
+     "t": "Los equipos pesan unos 10 kilos, despegan en cinco segundos y pueden entregar chalecos que se inflan al tocar el agua. El servicio se probará en la playa La Olla, informó Portada."
     },
     {
      "h": "M",
-     "hl": "Cierre informativo",
-     "t": "Hasta aquí la edición de las 6 de la mañana de Radio CX20, el informativo. Soy Andrés Ferreira."
+     "hl": "Eucalipto y clones",
+     "t": "Ciencia. Una estudiante de Tacuarembó busca detectar a tiempo los clones de eucalipto que le cuestan millones al sector forestal, según la diaria."
     },
     {
      "h": "F",
-     "t": "Y quien les habla, Laura Méndez. Gracias por la compañía. Que tengan un buen lunes."
+     "hl": "Cierre informativo",
+     "t": "Hasta aquí la edición de las 6 de la mañana de Radio CX20, el informativo. Soy Laura Méndez."
+    },
+    {
+     "h": "M",
+     "t": "Y quien les habla, Andrés Ferreira. Gracias por la compañía. Que tengan un buen martes."
     }
    ]
   }
@@ -374,185 +363,181 @@
    "url": "https://www.inumet.gub.uy/tiempo/pronostico"
   },
   {
-   "title": "Gente: Orsi descansará en Angra dos Reis",
-   "url": "https://x.com/fmgenteradio/status/2137431770899349748"
+   "title": "Diario La R: Uruguay rechazó el ataque de Estados Unidos a Cuba",
+   "url": "https://x.com/diariolaruy/status/2137774366637072490"
   },
   {
-   "title": "Leonardo Sarro: Lubetkin y la licencia de Orsi",
-   "url": "https://x.com/leosarro/status/2137368126371090866"
+   "title": "Diario La R: el PIT-CNT repudió el ataque y convocó a movilizarse",
+   "url": "https://x.com/diariolaruy/status/2137764336546291980"
   },
   {
-   "title": "Leonardo Sarro: Lubetkin preocupado por Cuba",
-   "url": "https://x.com/leosarro/status/2137354589578146140"
+   "title": "Telemundo: el canciller de Cuba anunció la ruptura de relaciones",
+   "url": "https://x.com/TelemundoUY/status/2137729313973899435"
   },
   {
-   "title": "Telemundo: Frente Amplio condena amenazas a Cuba",
-   "url": "https://x.com/TelemundoUY/status/2137356608103719005"
+   "title": "Diario La R: Cuba rompe relaciones con Estados Unidos",
+   "url": "https://x.com/diariolaruy/status/2137761793296470121"
   },
   {
-   "title": "Telenoche: el Cuareim comenzó a bajar y hay 900 desplazados",
-   "url": "https://x.com/TelenocheUy/status/2137322552079118491"
+   "title": "Telemundo: Orsi rechaza el ataque en La Habana",
+   "url": "https://x.com/TelemundoUY/status/2137714214512783572"
   },
   {
-   "title": "Telenoche: comedor municipal de Artigas",
-   "url": "https://x.com/TelenocheUy/status/2137326542212473220"
+   "title": "Telemundo: proyecto sobre energizantes y menores",
+   "url": "https://x.com/TelemundoUY/status/2137807579883454663"
   },
   {
-   "title": "Subrayado: el río Uruguay se estabilizó",
-   "url": "https://x.com/Subrayado/status/2137337537584894070"
+   "title": "Telemundo: Operación Face en Treinta y Tres",
+   "url": "https://x.com/TelemundoUY/status/2137816136528068959"
   },
   {
-   "title": "Mario Bidegain: lluvias previstas hasta el 1 de enero",
-   "url": "https://x.com/mario_bidegain/status/2137382309477417385"
+   "title": "Subrayado: dos policías baleados en el Cerro",
+   "url": "https://x.com/Subrayado/status/2137710436707656099"
   },
   {
-   "title": "Telemundo: Paysandú casi una semana sin luz",
-   "url": "https://x.com/TelemundoUY/status/2137360383006392507"
+   "title": "Telenoche: policías baleados en el Cerro",
+   "url": "https://x.com/TelenocheUy/status/2137708441183342936"
   },
   {
-   "title": "Diario La R: Uruguay exonerará de visa a ciudadanos chinos",
-   "url": "https://x.com/diariolaruy/status/2137391849417453700"
+   "title": "Subrayado: se presentó el joven requerido en Punta del Este",
+   "url": "https://x.com/Subrayado/status/2137717506336805362"
   },
   {
-   "title": "Telemundo: erosión de playas en Maldonado y Rocha",
-   "url": "https://x.com/TelemundoUY/status/2137383285554638875"
+   "title": "Nicolás Cichevski: IMAE de octubre",
+   "url": "https://x.com/ncichevski/status/2137655309447647303"
   },
   {
-   "title": "Telemundo: imputaron por encubrimiento en Punta del Este",
-   "url": "https://x.com/TelemundoUY/status/2137428340793614727"
+   "title": "Aldo Lema: IMAE de octubre",
+   "url": "https://x.com/AldoLema_uy/status/2137644529947963637"
   },
   {
-   "title": "Telemundo: buscan a un segundo joven",
-   "url": "https://x.com/TelemundoUY/status/2137367943449133540"
+   "title": "Bevsa: dólar del lunes",
+   "url": "https://x.com/BevsaUruguay/status/2137629165377520045"
   },
   {
-   "title": "Diario La R: Mides y 14 centros comunitarios",
-   "url": "https://x.com/diariolaruy/status/2137396879038071284"
+   "title": "Bevsa: UTE colocó obligaciones por 30 millones de dólares",
+   "url": "https://x.com/BevsaUruguay/status/2137618638408696241"
   },
   {
-   "title": "Jaime Clara: murió Saúl Paciuk",
-   "url": "https://x.com/jaimeclara/status/2137447704418537952"
+   "title": "El Observador, vía Mario Bidegain: 2.245 desplazados",
+   "url": "https://x.com/mario_bidegain/status/2137703616274407481"
   },
   {
-   "title": "Caras y Caretas: murió Alexander Laluz",
-   "url": "https://x.com/CarasyCaretasuy/status/2137390271553745083"
+   "title": "Durazno Digital: crecida del Yí",
+   "url": "https://x.com/duraznodigital/status/2137736171358912718"
   },
   {
-   "title": "Exame: Campo de Marte retoma vuelos comerciales",
-   "url": "https://x.com/exame/status/2137434092605952062"
+   "title": "Diario La R: Estrategia Nacional de Desarrollo",
+   "url": "https://x.com/diariolaruy/status/2137771872221630536"
   },
   {
-   "title": "Folha: vuelo inaugural de Azul terminó en Jundiaí",
-   "url": "https://x.com/folha/status/2137373969359446118"
+   "title": "Portada: embarcación frente a Isla Gorriti",
+   "url": "https://x.com/Portada_ok/status/2137760138278662152"
   },
   {
-   "title": "Reuters Tech: Trump y el proyecto sobre chips para China",
-   "url": "https://x.com/ReutersTech/status/2137463563266527626"
+   "title": "Gente: embarcación a la deriva frente a Isla Gorriti",
+   "url": "https://x.com/fmgenteradio/status/2137742796400291946"
   },
   {
-   "title": "Dan Kawa: ataque a Cuba y mercados",
-   "url": "https://x.com/DanKawa2/status/2137470456537977026"
+   "title": "Genbeta: Estados Unidos y el fabricante chino de RAM",
+   "url": "https://x.com/genbeta/status/2137824328368492952"
   },
   {
-   "title": "Nvidia y la capacidad de ASML, según Epoch AI",
-   "url": "https://x.com/superalesha/status/2137471658306990516"
+   "title": "Tecnoblog: 5G y accesos móviles en Brasil",
+   "url": "https://x.com/Tecnoblog/status/2137515027057811791"
   },
   {
-   "title": "Genbeta: ataque a Mistral AI",
-   "url": "https://x.com/genbeta/status/2137463462456438982"
+   "title": "Minha Operadora: ley de Mato Grosso en el STF",
+   "url": "https://x.com/minhaoperadora/status/2137690527638413781"
   },
   {
-   "title": "Andro4all: WavPub y Anthropic",
-   "url": "https://x.com/andro4all/status/2137466866394087612"
+   "title": "Minha Operadora: Vivo y WhatsApp vía Starlink",
+   "url": "https://x.com/minhaoperadora/status/2137576772082270247"
   },
   {
-   "title": "Minha Operadora: liderazgo de Vivo, Claro y TIM",
-   "url": "https://x.com/minhaoperadora/status/2137206463600734440"
+   "title": "Dan Kawa: crédito en Brasil",
+   "url": "https://x.com/DanKawa2/status/2137831889796788683"
   },
   {
-   "title": "ASOTIC: brecha de trabajadores TIC en Colombia",
-   "url": "https://x.com/ASOTIC/status/2137339755268342236"
+   "title": "Dan Kawa: ciberseguridad y mercados",
+   "url": "https://x.com/DanKawa2/status/2137831884155478020"
   },
   {
-   "title": "Dan Kawa: ciberseguridad",
-   "url": "https://x.com/DanKawa2/status/2137470464247128161"
+   "title": "Business Insider España: ciberataque a la DGT",
+   "url": "https://x.com/BIEspana/status/2137830237211689338"
   },
   {
-   "title": "Leonardo Sarro: Trump anuncia ataque de precisión en La Habana",
-   "url": "https://x.com/leosarro/status/2137458711312417207"
+   "title": "ASOTIC: estándares de 6G y Wi-Fi 8",
+   "url": "https://x.com/ASOTIC/status/2137703943824081231"
   },
   {
-   "title": "Marco Rubio, citado sobre el ataque al programa de drones",
-   "url": "https://x.com/BautiGilC/status/2137452727831515530"
+   "title": "Dan Kawa: escenario económico, 29 de diciembre",
+   "url": "https://x.com/DanKawa2/status/2137831882213466508"
   },
   {
-   "title": "El Tiempo: explosiones en La Habana",
-   "url": "https://x.com/ELTIEMPO/status/2137472385062162522"
+   "title": "Bloomberg Línea: Cuba y los bonos del Tesoro",
+   "url": "https://x.com/BloombergLinea_/status/2137834425769459916"
   },
   {
-   "title": "la Sexta: testigos del ataque",
-   "url": "https://x.com/sextaNoticias/status/2137472389738815541"
+   "title": "Cinco Días: bolsas europeas al alza",
+   "url": "https://x.com/CincoDiascom/status/2137822144218226860"
   },
   {
-   "title": "Emiliano Preve: se desconoce si hay víctimas",
-   "url": "https://x.com/EPreve/status/2137472241608585567"
+   "title": "El Economista: el rally de Navidad se congela",
+   "url": "https://x.com/elEconomistaes/status/2137805208168149485"
   },
   {
-   "title": "El Economista: ataque en el puerto de La Habana",
-   "url": "https://x.com/elEconomistaes/status/2137462814268875070"
+   "title": "Dan Kawa: acciones de valor y de crecimiento",
+   "url": "https://x.com/DanKawa2/status/2137831891973595165"
   },
   {
-   "title": "El País: respuesta del gobierno cubano",
-   "url": "https://x.com/el_pais/status/2137472203759530329"
+   "title": "Dan Kawa: Boletín Focus",
+   "url": "https://x.com/DanKawa2/status/2137831886898569644"
   },
   {
-   "title": "CGTN en español: mensaje de Fernández de Cossío",
-   "url": "https://x.com/cgtnenespanol/status/2137471838712439249"
+   "title": "MZ Investimentos: petróleo Brent",
+   "url": "https://x.com/MZInvestimentos/status/2137825411002195980"
   },
   {
-   "title": "Agenda de la semana en Brasil",
-   "url": "https://x.com/vitalikmilgrau/status/2137364901706297550"
+   "title": "MZ Investimentos: oro",
+   "url": "https://x.com/MZInvestimentos/status/2137825056105582889"
   },
   {
-   "title": "Bloomberg Línea: bitcoin",
-   "url": "https://x.com/BloombergLinea_/status/2137471987580555322"
+   "title": "Business Insider España: consultas para la investidura de Feijóo",
+   "url": "https://x.com/BIEspana/status/2137816919944138775"
   },
   {
-   "title": "Endeudamiento de Alemania",
-   "url": "https://x.com/Schuldensuehner/status/2137472251167699045"
+   "title": "Cancillería china sobre Cuba, vía CGTN",
+   "url": "https://x.com/CGTNOfficial/status/2137820007627423804"
   },
   {
-   "title": "Business Insider España: deducción para inquilinos",
-   "url": "https://x.com/BIEspana/status/2137460341118312656"
+   "title": "Canciller japonés Motegi sobre Cuba",
+   "url": "https://x.com/cgtnenespanol/status/2137825112951042107"
   },
   {
-   "title": "Business Insider España: deducción para madres",
-   "url": "https://x.com/BIEspana/status/2137467407761363274"
+   "title": "Financial Juice: Reino Unido y Cuba",
+   "url": "https://x.com/financialjuice/status/2137828175371493843"
   },
   {
-   "title": "Carlo Seisdedos: detenidos por terrorismo yihadista",
-   "url": "https://x.com/CarloSeisdedos/status/2137469168060387423"
+   "title": "Subrayado: Lula y las acciones contra Cuba",
+   "url": "https://x.com/Subrayado/status/2137719700679201156"
   },
   {
-   "title": "France Info: tres muertos en Zaporiyia",
-   "url": "https://x.com/franceinfo/status/2137472167625286052"
+   "title": "El Economista: ley europea de deforestación",
+   "url": "https://x.com/elEconomistaes/status/2137792349757731177"
   },
   {
-   "title": "Diario La R: Solaria en la bolsa española",
-   "url": "https://x.com/diariolaruy/status/2137404432149045563"
+   "title": "Portada: drones de salvamento en Maldonado",
+   "url": "https://x.com/Portada_ok/status/2137747963396895145"
   },
   {
-   "title": "Dan Kawa: crédito e inteligencia artificial",
-   "url": "https://x.com/DanKawa2/status/2137470471859777910"
-  },
-  {
-   "title": "Genbeta: azúcar y memoria",
-   "url": "https://x.com/genbeta/status/2137471008135111156"
+   "title": "la diaria: clones de eucalipto",
+   "url": "https://x.com/ladiaria/status/2137706614257836472"
   }
  ],
  "audio": {
-  "url": "https://raw.githubusercontent.com/ismaelsaldivia/radio-cx20-datos/main/audio/cx20-1314151186.mp3",
-  "duration": 472.09,
+  "url": "https://raw.githubusercontent.com/ismaelsaldivia/radio-cx20-datos/main/audio/cx20-e3c3c8f921.mp3",
+  "duration": 467.24,
   "format": "mp3",
   "voices": {
    "M": "es-UY-MateoNeural",
@@ -564,433 +549,415 @@
     "b": 0,
     "l": 0,
     "start": 4.56,
-    "end": 10.73
+    "end": 10.86
    },
    {
     "b": 0,
     "l": 1,
-    "start": 10.9,
-    "end": 15.08
+    "start": 11.03,
+    "end": 15.21
    },
    {
     "b": 0,
     "l": 2,
-    "start": 15.25,
-    "end": 20.66
+    "start": 15.38,
+    "end": 20.87
    },
    {
     "b": 0,
     "l": 3,
-    "start": 20.83,
-    "end": 25.3
+    "start": 21.04,
+    "end": 27.85
    },
    {
     "b": 0,
     "l": 4,
-    "start": 25.47,
-    "end": 28.77
+    "start": 28.02,
+    "end": 31.32
    },
    {
     "b": 0,
     "l": 5,
-    "start": 28.94,
-    "end": 35.67
+    "start": 31.49,
+    "end": 37.35
    },
    {
     "b": 0,
     "l": 6,
-    "start": 35.84,
-    "end": 39.6
+    "start": 37.52,
+    "end": 43.54
    },
    {
     "b": 0,
     "l": 7,
-    "start": 39.77,
-    "end": 48.06
+    "start": 43.71,
+    "end": 50.5
    },
    {
     "b": 0,
     "l": 8,
-    "start": 48.23,
-    "end": 57.21
+    "start": 50.67,
+    "end": 58.73
    },
    {
     "b": 0,
     "l": 9,
-    "start": 57.38,
-    "end": 64.85
+    "start": 58.9,
+    "end": 66.03
    },
    {
     "b": 0,
     "l": 10,
-    "start": 65.02,
-    "end": 74.18
+    "start": 66.2,
+    "end": 72.23
    },
    {
     "b": 0,
     "l": 11,
-    "start": 74.35,
-    "end": 82.66
+    "start": 72.4,
+    "end": 79.19
+   },
+   {
+    "b": 0,
+    "l": 12,
+    "start": 79.36,
+    "end": 85.51
+   },
+   {
+    "b": 0,
+    "l": 13,
+    "start": 85.68,
+    "end": 93.83
    },
    {
     "b": 1,
     "l": 0,
-    "start": 83.81,
-    "end": 84.18
+    "start": 94.98,
+    "end": 95.35
    },
    {
     "b": 1,
     "l": 1,
-    "start": 84.35,
-    "end": 90.68
+    "start": 95.52,
+    "end": 102.69
    },
    {
     "b": 1,
     "l": 2,
-    "start": 90.85,
-    "end": 95.62
+    "start": 102.86,
+    "end": 107.17
    },
    {
     "b": 1,
     "l": 3,
-    "start": 95.79,
-    "end": 100.84
+    "start": 107.34,
+    "end": 115.62
    },
    {
     "b": 1,
     "l": 4,
-    "start": 101.01,
-    "end": 108.99
+    "start": 115.79,
+    "end": 121.38
    },
    {
     "b": 1,
     "l": 5,
-    "start": 109.16,
-    "end": 113.81
+    "start": 121.55,
+    "end": 127.69
    },
    {
     "b": 1,
     "l": 6,
-    "start": 113.98,
-    "end": 118.46
+    "start": 127.86,
+    "end": 134.06
    },
    {
     "b": 1,
     "l": 7,
-    "start": 118.63,
-    "end": 126.45
+    "start": 134.23,
+    "end": 141.94
    },
    {
     "b": 1,
     "l": 8,
-    "start": 126.62,
-    "end": 131.23
+    "start": 142.11,
+    "end": 148.4
    },
    {
     "b": 1,
     "l": 9,
-    "start": 131.4,
-    "end": 136.76
+    "start": 148.57,
+    "end": 155.69
    },
    {
     "b": 1,
     "l": 10,
-    "start": 136.93,
-    "end": 145.08
+    "start": 155.86,
+    "end": 163.9
    },
    {
     "b": 1,
     "l": 11,
-    "start": 145.25,
-    "end": 152.67
+    "start": 164.07,
+    "end": 172.16
    },
    {
     "b": 1,
     "l": 12,
-    "start": 152.84,
-    "end": 159.13
+    "start": 172.33,
+    "end": 180.23
    },
    {
     "b": 1,
     "l": 13,
-    "start": 159.3,
-    "end": 168.24
+    "start": 180.4,
+    "end": 184.84
    },
    {
     "b": 1,
     "l": 14,
-    "start": 168.41,
-    "end": 174.43
+    "start": 185.01,
+    "end": 190.8
    },
    {
     "b": 1,
     "l": 15,
-    "start": 174.6,
-    "end": 179.18
+    "start": 190.97,
+    "end": 195.63
    },
    {
     "b": 1,
     "l": 16,
-    "start": 179.35,
-    "end": 185.33
+    "start": 195.8,
+    "end": 203.87
    },
    {
     "b": 1,
     "l": 17,
-    "start": 185.5,
-    "end": 189.92
+    "start": 204.04,
+    "end": 213.76
    },
    {
     "b": 1,
     "l": 18,
-    "start": 190.09,
-    "end": 199.31
+    "start": 213.93,
+    "end": 219.1
    },
    {
     "b": 1,
     "l": 19,
-    "start": 199.48,
-    "end": 204.83
+    "start": 219.27,
+    "end": 228.06
    },
    {
     "b": 2,
     "l": 0,
-    "start": 205.98,
-    "end": 207.41
+    "start": 229.21,
+    "end": 230.64
    },
    {
     "b": 2,
     "l": 1,
-    "start": 207.58,
-    "end": 214.09
+    "start": 230.81,
+    "end": 237.95
    },
    {
     "b": 2,
     "l": 2,
-    "start": 214.26,
-    "end": 222.62
+    "start": 238.12,
+    "end": 243.52
    },
    {
     "b": 2,
     "l": 3,
-    "start": 222.79,
-    "end": 231.46
+    "start": 243.69,
+    "end": 249.2
    },
    {
     "b": 2,
     "l": 4,
-    "start": 231.63,
-    "end": 238.35
+    "start": 249.37,
+    "end": 254.55
    },
    {
     "b": 2,
     "l": 5,
-    "start": 238.52,
-    "end": 244.18
+    "start": 254.72,
+    "end": 263.02
    },
    {
     "b": 2,
     "l": 6,
-    "start": 244.35,
-    "end": 251.84
+    "start": 263.19,
+    "end": 269.31
    },
    {
     "b": 2,
     "l": 7,
-    "start": 252.01,
-    "end": 257.88
+    "start": 269.48,
+    "end": 278.25
    },
    {
     "b": 2,
     "l": 8,
-    "start": 258.05,
-    "end": 264.39
+    "start": 278.42,
+    "end": 285.92
    },
    {
     "b": 2,
     "l": 9,
-    "start": 264.56,
-    "end": 273.74
+    "start": 286.09,
+    "end": 292.47
    },
    {
     "b": 2,
     "l": 10,
-    "start": 273.91,
-    "end": 281.15
+    "start": 292.64,
+    "end": 302.2
    },
    {
     "b": 2,
     "l": 11,
-    "start": 281.32,
-    "end": 287.85
-   },
-   {
-    "b": 2,
-    "l": 12,
-    "start": 288.02,
-    "end": 293.92
-   },
-   {
-    "b": 2,
-    "l": 13,
-    "start": 294.09,
-    "end": 298.48
-   },
-   {
-    "b": 2,
-    "l": 14,
-    "start": 298.65,
-    "end": 306.29
+    "start": 302.37,
+    "end": 310.33
    },
    {
     "b": 3,
     "l": 0,
-    "start": 307.44,
-    "end": 308.71
+    "start": 311.48,
+    "end": 312.52
    },
    {
     "b": 3,
     "l": 1,
-    "start": 308.88,
-    "end": 317.83
+    "start": 312.69,
+    "end": 317.77
    },
    {
     "b": 3,
     "l": 2,
-    "start": 318.0,
-    "end": 325.24
+    "start": 317.94,
+    "end": 328.11
    },
    {
     "b": 3,
     "l": 3,
-    "start": 325.41,
-    "end": 330.77
+    "start": 328.28,
+    "end": 335.26
    },
    {
     "b": 3,
     "l": 4,
-    "start": 330.94,
-    "end": 338.04
+    "start": 335.43,
+    "end": 341.12
    },
    {
     "b": 3,
     "l": 5,
-    "start": 338.21,
-    "end": 346.72
+    "start": 341.29,
+    "end": 347.87
    },
    {
     "b": 3,
     "l": 6,
-    "start": 346.89,
-    "end": 354.64
+    "start": 348.04,
+    "end": 354.06
    },
    {
     "b": 3,
     "l": 7,
-    "start": 354.81,
-    "end": 361.08
+    "start": 354.23,
+    "end": 364.7
    },
    {
     "b": 3,
     "l": 8,
-    "start": 361.25,
-    "end": 371.22
+    "start": 364.87,
+    "end": 372.33
    },
    {
     "b": 3,
     "l": 9,
-    "start": 371.39,
-    "end": 378.48
+    "start": 372.5,
+    "end": 379.28
    },
    {
     "b": 3,
     "l": 10,
-    "start": 378.65,
-    "end": 382.18
+    "start": 379.45,
+    "end": 392.38
    },
    {
     "b": 3,
     "l": 11,
-    "start": 382.35,
-    "end": 390.44
+    "start": 392.55,
+    "end": 398.6
    },
    {
     "b": 3,
     "l": 12,
-    "start": 390.61,
-    "end": 403.6
+    "start": 398.77,
+    "end": 403.93
    },
    {
     "b": 3,
     "l": 13,
-    "start": 403.77,
-    "end": 412.42
+    "start": 404.1,
+    "end": 411.14
    },
    {
     "b": 3,
     "l": 14,
-    "start": 412.59,
-    "end": 419.02
+    "start": 411.31,
+    "end": 417.66
    },
    {
     "b": 3,
     "l": 15,
-    "start": 419.19,
-    "end": 427.12
+    "start": 417.83,
+    "end": 424.47
    },
    {
     "b": 3,
     "l": 16,
-    "start": 427.29,
-    "end": 432.02
-   },
-   {
-    "b": 3,
-    "l": 17,
-    "start": 432.19,
-    "end": 436.36
-   },
-   {
-    "b": 3,
-    "l": 18,
-    "start": 436.53,
-    "end": 442.48
-   },
-   {
-    "b": 3,
-    "l": 19,
-    "start": 442.65,
-    "end": 448.37
+    "start": 424.64,
+    "end": 431.29
    },
    {
     "b": 4,
     "l": 0,
-    "start": 449.52,
-    "end": 451.23
+    "start": 432.44,
+    "end": 434.15
    },
    {
     "b": 4,
     "l": 1,
-    "start": 451.4,
-    "end": 455.88
+    "start": 434.32,
+    "end": 441.56
    },
    {
     "b": 4,
     "l": 2,
-    "start": 456.05,
-    "end": 460.92
+    "start": 441.73,
+    "end": 449.91
    },
    {
     "b": 4,
     "l": 3,
-    "start": 461.09,
-    "end": 465.72
+    "start": 450.08,
+    "end": 456.08
    },
    {
     "b": 4,
     "l": 4,
-    "start": 465.89,
-    "end": 470.19
+    "start": 456.25,
+    "end": 461.32
+   },
+   {
+    "b": 4,
+    "l": 5,
+    "start": 461.49,
+    "end": 465.34
    }
   ]
  }
