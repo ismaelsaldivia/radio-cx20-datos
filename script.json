@@ -1,6 +1,6 @@
 {
  "edition": "06:00",
- "generated_at": "2026-12-30T05:57:28-03:00",
+ "generated_at": "2026-12-31T05:57:56-03:00",
  "hosts": {
   "M": "Andrés Ferreira",
   "F": "Laura Méndez"
@@ -14,74 +14,53 @@
     {
      "h": "M",
      "hl": "Buenos días",
-     "t": "Las 6 de la mañana en todo el país. Miércoles 30 de diciembre de 2026. Radio CX20, el informativo."
+     "t": "Las 6 de la mañana en todo el país. Jueves 31 de diciembre de 2026. Radio CX20, el informativo."
     },
     {
      "h": "F",
-     "t": "Buenos días. Abrimos con el tiempo en Montevideo, las advertencias de Inumet y el pronóstico para los próximos días."
+     "t": "Buenos días. Abrimos con el tiempo en Montevideo y el pronóstico para los próximos días."
     },
     {
      "h": "M",
      "hl": "Montevideo hoy",
-     "t": "Montevideo, ahora. A las 5 de la mañana, el aeropuerto de Carrasco registraba 23 grados y cielo nuboso."
+     "t": "Montevideo, ahora. A las 5 de la mañana, el aeropuerto de Carrasco registraba 13 grados y cielo con pocas nubes."
     },
     {
      "h": "F",
-     "t": "El viento soplaba del norte, a unos 6 kilómetros por hora. La humedad estaba cerca del 89 por ciento."
-    },
-    {
-     "h": "M",
-     "hl": "Alertas Inumet",
-     "t": "Inumet mantiene una advertencia naranja por tormentas muy fuertes y severas. Está vigente desde las 5 y hasta las 8 de la mañana."
-    },
-    {
-     "h": "F",
-     "t": "Abarca todo Artigas, Paysandú, Río Negro y Salto. También sectores de Colonia, Durazno, Flores, Rivera, Soriano y Tacuarembó."
-    },
-    {
-     "h": "M",
-     "t": "Rige además una advertencia amarilla por tormentas fuertes, en el mismo horario. Alcanza sectores de Canelones, Florida, San José, Maldonado y otros departamentos."
-    },
-    {
-     "h": "F",
-     "t": "Las tormentas pueden traer lluvias copiosas en poco tiempo, granizo, rachas de viento muy fuertes e intensa actividad eléctrica. La próxima actualización está prevista para las 8."
+     "t": "El viento soplaba del nor-noroeste, a unos 6 kilómetros por hora. La humedad estaba cerca del 72 por ciento. La visibilidad era buena."
     },
     {
      "h": "M",
      "hl": "Próximos días",
-     "t": "El pronóstico del área metropolitana de Inumet, para hoy y los próximos dos días."
+     "t": "El pronóstico del área metropolitana de Inumet, actualizado a la medianoche, para hoy y los próximos dos días."
     },
     {
      "h": "F",
-     "t": "Hoy miércoles, la mínima será de 16 grados y la máxima de 25. La mañana estará nubosa a cubierta, con precipitaciones y tormentas aisladas."
+     "t": "Hoy jueves, último día del año, la mínima será de 14 grados y la máxima de 23. Por la mañana el cielo estará claro y algo nuboso."
     },
     {
      "h": "M",
-     "t": "El viento, del noroeste, soplará entre 15 y 30 kilómetros por hora. Luego rotará al sur, de entre 20 y 40, con rachas de hasta 50. Puede haber rachas fuertes asociadas a tormentas."
+     "t": "El viento será del sector sur, de entre 10 y 30 kilómetros por hora, con rachas de hasta 40. En la tarde y la noche seguirá claro y algo nuboso."
     },
     {
      "h": "F",
-     "t": "En la tarde y la noche el cielo pasará de cubierto a nuboso, con precipitaciones aisladas y baja probabilidad de tormentas. Después mejorará. Estará ventoso."
+     "t": "El viento rotará del suroeste al noreste, de entre 10 y 30 kilómetros por hora. Habrá períodos de viento variable, de entre 0 y 10."
     },
     {
      "h": "M",
-     "t": "El viento, del sur y del sureste, soplará entre 20 y 40 kilómetros por hora, con rachas de hasta 70. Luego irá amainando."
+     "t": "El viernes 1 de enero, la mínima será de 13 grados y la máxima de 26. El cielo estará claro y algo nuboso durante todo el día."
     },
     {
      "h": "F",
-     "t": "El jueves 31, la mínima será de 14 grados y la máxima de 23. El cielo estará claro y algo nuboso durante todo el día."
+     "t": "Por la mañana el viento irá del noreste al suroeste, de entre 10 y 40 kilómetros por hora. Luego soplará del suroeste al sureste, con rachas de hasta 40."
     },
     {
      "h": "M",
-     "t": "Por la mañana el viento será del sector sur, de entre 10 y 30 kilómetros por hora, con rachas de hasta 40. En la tarde y la noche rotará del suroeste al noreste y al norte."
+     "t": "El sábado 2 de enero, la mínima será de 15 grados y la máxima de 26. El cielo estará claro y algo nuboso, con viento del este."
     },
     {
      "h": "F",
-     "t": "El viernes 1 de enero, la mínima será de 13 grados y la máxima de 26. El cielo estará claro y algo nuboso."
-    },
-    {
-     "h": "M",
-     "t": "Por la mañana el viento irá del noreste al suroeste, de entre 10 y 40 kilómetros por hora. En la tarde y la noche soplará del suroeste al sureste, de entre 10 y 30, con rachas de hasta 40."
+     "t": "No hay lluvias previstas en el área metropolitana para estos tres días."
     }
    ]
   },
@@ -91,107 +70,108 @@
    "label": "Uruguay",
    "lines": [
     {
-     "h": "F",
+     "h": "M",
      "t": "Uruguay."
     },
     {
-     "h": "M",
-     "hl": "Antel y Tenfield",
-     "t": "Telecomunicaciones y control. El Tribunal de Cuentas observó, por cuatro votos contra tres, el acuerdo de Antel con Tenfield, según la diaria."
-    },
-    {
      "h": "F",
-     "t": "La mayoría entendió que no había crédito presupuestal y que se vulneraba la irretroactividad. Los ministros vinculados al Frente Amplio votaron en discordia."
+     "hl": "Aumento jubilatorio",
+     "t": "Seguridad social. Las jubilaciones y pensiones tendrán en enero un aumento provisorio de 5,51 por ciento."
     },
     {
      "h": "M",
-     "t": "La empresa estatal ratificará el acuerdo, según la misma información. A fines de noviembre, el pacto ya había dividido al directorio de Antel."
+     "t": "El ajuste se calcula con la variación del Índice Medio de Salarios Nominales entre enero y noviembre, según datos del Instituto Nacional de Estadística divulgados el miércoles."
     },
     {
      "h": "F",
-     "hl": "Empresarios y 2027",
-     "t": "Economía. El empresariado proyecta el 2027 con cauto optimismo, según la encuesta anual de Búsqueda."
+     "t": "En el mismo período, la inflación acumulada fue de 5,14 por ciento. El aumento provisorio se cobrará en los primeros días de febrero, informó El Cronista."
     },
     {
      "h": "M",
-     "t": "El sondeo recogió la visión de 114 dueños, directores y gerentes del agro, la industria, la construcción, el comercio, las finanzas y los servicios."
+     "hl": "Boleto montevideano",
+     "t": "Transporte. Desde la hora cero del viernes 1 de enero sube el boleto del transporte urbano de Montevideo."
     },
     {
      "h": "F",
-     "hl": "Cierre del Vilardebó",
-     "t": "Salud mental. El cierre del Hospital Vilardebó abrió un debate sobre los recursos y la continuidad de la atención, informó el diario La R."
+     "t": "La Intendencia informó que el boleto de una hora electrónico ajusta 4,8 por ciento, por debajo de la inflación esperada para 2026. El boleto estudiantil de categoría A ajusta 4,9 por ciento."
     },
     {
      "h": "M",
-     "t": "La ministra de Salud Pública, Cristina Lustemberg, y el presidente de ASSE, Álvaro Danza, comparecieron ante la Comisión de Salud Pública de Diputados."
+     "t": "Con tarjeta STM, el boleto de una hora pasará a costar 54 pesos con 50 centésimos. El de dos horas, 83 pesos. El céntrico, 40. El zonal, 28."
     },
     {
      "h": "F",
-     "t": "Legisladores de distintos partidos plantearon diferencias sobre los plazos y los recursos necesarios para concretar el cierre del centro."
+     "hl": "Combustibles sin cambios",
+     "t": "Energía. El Gobierno resolvió mantener los precios de los combustibles en enero."
     },
     {
      "h": "M",
-     "hl": "Caso MiDinero",
-     "t": "Parlamento. Cabildo Abierto e Identidad Soberana cuestionan la falta de convocatoria parlamentaria por el caso MiDinero."
+     "t": "El Ministerio de Industria informó que la decisión evita aumentos de aproximadamente 4 pesos por litro en el gasoil 50-S y de 1 peso con 50 centésimos en las gasolinas."
     },
     {
      "h": "F",
-     "t": "Los diputados Álvaro Perrone, Nicolle Salle y Gustavo Salle reclaman una reunión urgente de la Comisión de Hacienda de la Cámara de Representantes, según La R."
+     "t": "Desde el 1 de enero seguirán vigentes estos precios máximos: nafta súper, 87 pesos con 1 centésimo el litro; gasoil 50-S, 62 pesos con 79 centésimos; supergás, 93 pesos con 56 centésimos el kilogramo."
     },
     {
      "h": "M",
-     "hl": "Cúpula del Ejército",
-     "t": "Defensa. El Ejército renovará su cúpula de mandos a partir del 1 de febrero, con seis ascensos a general."
+     "hl": "Balance de Arim",
+     "t": "Gobierno. El director de la Oficina de Planeamiento y Presupuesto, Rodrigo Arim, hizo un balance del 2026 y adelantó prioridades para el año próximo."
     },
     {
      "h": "F",
-     "t": "El general Alejandro Córdoba asumirá como comandante en jefe. El general Tabaré Cardozo pasará a dirigir el Estado Mayor de la Defensa, informó La R."
+     "t": "Arim destacó la estabilidad institucional y el crecimiento económico de Uruguay respecto de otros países de la región. También resaltó la reducción de la pobreza."
     },
     {
      "h": "M",
-     "hl": "Rapiña en Salto",
-     "t": "Policiales. Dos hombres fueron imputados por una rapiña a un comercio de Salto, un almacén que también funciona como casa de cambio."
+     "t": "Dijo que uno de los desafíos de 2027 será consolidar esa tendencia, especialmente en la infancia. Valoró la ley de competitividad y las inversiones orientadas a generar empleo."
     },
     {
      "h": "F",
-     "t": "La Policía recuperó armas, prendas policiales y más de 1.300.000 pesos. Uno de los delincuentes fue abatido en el operativo, informó Telemundo."
+     "t": "En seguridad social, adelantó que el año próximo se buscará avanzar en la reforma del pilar de ahorro individual y mejorar la cobertura de los trabajadores independientes."
     },
     {
      "h": "M",
-     "hl": "Triple crimen",
-     "t": "Santa Lucía. Imputaron a uno de los implicados en el triple asesinato. Continúa la búsqueda del otro presunto homicida, según Telemundo."
+     "hl": "Temporal en Salto",
+     "t": "Salto. La presidenta en funciones, Carolina Cosse, y el secretario de Presidencia, Alejandro Sánchez, recorrieron el miércoles las zonas afectadas por el temporal."
     },
     {
      "h": "F",
-     "hl": "Contenedores desbordados",
-     "t": "Montevideo. La Intendencia explicó los contenedores desbordados por las fechas complejas de fin de año."
+     "t": "Las inundaciones dejaron dos muertos en el departamento. Una de las víctimas fue una mujer de 27 años. La otra, un hombre de 40 años, integrante de la Guardia Republicana, que falleció en un siniestro de tránsito."
     },
     {
      "h": "M",
-     "t": "El objetivo es que esos problemas desaparezcan para 2028, informó Telemundo esta mañana."
+     "hl": "Tragedia en Colonia",
+     "t": "Colonia. Murió el miércoles el patrón de un remolcador que asistía a un buque de Buquebus en el puerto."
     },
     {
      "h": "F",
-     "hl": "Semillas tóxicas",
-     "t": "Salud. El Ministerio de Salud Pública amplió la alerta sanitaria por la posible presencia de semillas tóxicas en condimentos."
+     "t": "La Armada Nacional informó que el remolcador Alción realizaba tareas de apoyo durante el atraque del buque Silvia Ana L. El incidente ocurrió cerca de las 13 y 50."
     },
     {
      "h": "M",
-     "t": "Recomienda no consumir los lotes identificados y advierte sobre posibles síntomas de intoxicación. Se sumaron cuatro nuevos molinillos de pimienta, según UyPress."
+     "t": "Según la información preliminar, los fuertes vientos provocaron un abatimiento del buque de pasajeros y un movimiento imprevisto del remolcador. Ingresó agua y la embarcación dio vuelta de campana."
     },
     {
      "h": "F",
-     "hl": "Personas desplazadas",
-     "t": "Inundaciones. El Sinae informó que permanecen 1.929 personas desplazadas de sus viviendas, tras los eventos adversos del 25 al 27 de diciembre."
+     "t": "A bordo iban dos personas. El patrón, Guillermo Sanjurjo, perdió la vida. Un tripulante de cubierta fue rescatado ileso."
     },
     {
      "h": "M",
-     "hl": "Rescate costero",
-     "t": "Costa. Un brasileño cayó desde unos cinco metros mientras sacaba fotos en Las Grutas de Punta Ballena."
+     "hl": "Ingresos de turistas",
+     "t": "Turismo. Entre el 20 y el 29 de diciembre, Uruguay registró 239.687 ingresos, según la Dirección Nacional de Migración."
     },
     {
      "h": "F",
-     "t": "Debió ser rescatado por la Armada y Bomberos, informó Telemundo esta mañana."
+     "t": "El período cerró con 415.793 movimientos migratorios. Hubo 176.106 egresos. El pico diario fue el sábado 26, con 36.552 ingresos."
+    },
+    {
+     "h": "M",
+     "hl": "Pereira sobre Cuba",
+     "t": "Política exterior. El presidente del Frente Amplio, Fernando Pereira, dijo que son los cubanos quienes deben resolver su futuro."
+    },
+    {
+     "h": "F",
+     "t": "Lo afirmó durante la movilización del martes frente a la Embajada de Estados Unidos, convocada por el Frente Amplio y el PIT-CNT en rechazo al ataque contra la isla."
     }
    ]
   },
@@ -206,63 +186,33 @@
     },
     {
      "h": "F",
-     "hl": "Norma 4 brasileña",
-     "t": "Brasil. La Anatel postergó, en forma cautelar, los efectos del fin de la Norma 4. La decisión atendió un pedido del NIC.br, informó Teletime."
+     "hl": "Ciberataques en Italia",
+     "t": "Ciberseguridad. Italia está en alerta por una oleada de ciberataques, según informó el especialista Carlo Seisdedos."
     },
     {
      "h": "M",
-     "hl": "Ciberataques en Uruguay",
-     "t": "Ciberseguridad. Uruguay registró 48,2 millones de intentos de ciberataques, según un informe difundido por la diaria."
+     "t": "El recuento difundido habla de 1.422 incidentes en tres meses, un aumento de 938 por ciento, y de 101 ataques en seis días."
     },
     {
      "h": "F",
-     "t": "La empresa advirtió que la inteligencia artificial democratizó el cibercrimen."
+     "t": "La banca, la energía y las telecomunicaciones están entre los sectores apuntados. Bloomberg informó que el gobierno italiano advirtió un salto de diez veces en los ataques, de cara a las elecciones."
     },
     {
      "h": "M",
-     "hl": "Caso DGT",
-     "t": "España. Fue detenido en Barcelona un joven de 21 años por el presunto hackeo a la Dirección General de Tráfico."
+     "hl": "Ley del streaming",
+     "t": "Brasil. El presidente Luiz Inácio Lula da Silva sancionó, con vetos, la ley que regula los servicios de video bajo demanda."
     },
     {
      "h": "F",
-     "t": "La investigación estuvo a cargo del CCN-CERT y la Guardia Civil, en coordinación con la Fiscalía de Madrid, según el especialista Carlo Seisdedos."
+     "t": "La norma, número 15.616, refuerza la presencia de obras brasileñas en los catálogos de las plataformas y crea una nueva modalidad de la contribución al cine nacional, la Condecine."
     },
     {
      "h": "M",
-     "hl": "Escala laboral brasileña",
-     "t": "Trabajo. En Brasil sigue el debate por el fin de la escala 6 por 1. Exame analizó qué puede cambiar para las constructoras."
+     "t": "Folha de São Paulo informó que los vetos alcanzaron párrafos que eximían de la cuota de 10 por ciento de contenido nacional a plataformas con menos de 200 mil usuarios, o que ya ofrecían más de 700 títulos nacionales."
     },
     {
      "h": "F",
-     "hl": "Chips de IA",
-     "t": "Semiconductores. Alphabet espera igualar en 2027 los volúmenes de producción de chips de inteligencia artificial de Nvidia, según fuentes citadas por Reuters."
-    },
-    {
-     "h": "M",
-     "t": "La información fue recogida esta madrugada por medios brasileños y por Techmeme. Los clientes de Nvidia estarían más abiertos a rivales."
-    },
-    {
-     "h": "F",
-     "hl": "Antena de Starlink",
-     "t": "Satélites. Dos estudiantes de la Universidad Técnica de Viena tomaron el control remoto de una antena de Starlink, según Andro4all."
-    },
-    {
-     "h": "M",
-     "t": "Según sus autores, es el primer ataque de este tipo que no exige tocar el hardware."
-    },
-    {
-     "h": "F",
-     "hl": "Cable de Antel",
-     "t": "Rivera. Un cable de Antel dejó gravemente herida a una recolectora, informó la diaria anoche."
-    },
-    {
-     "h": "M",
-     "hl": "Red Lunarlink",
-     "t": "Espacio. Starlink pidió permiso para desplegar satélites alrededor de la Luna. La red se llamará Lunarlink."
-    },
-    {
-     "h": "F",
-     "t": "SpaceX solicitó a la Comisión Federal de Comunicaciones de Estados Unidos una constelación de 605 satélites, según Banda Ancha. La petición está pendiente de respuesta."
+     "t": "Teletime informó que Lula sancionó la ley con vetos. El Ministerio de Cultura sostuvo que las medidas protegen los recursos destinados a la producción independiente."
     }
    ]
   },
@@ -277,88 +227,69 @@
     },
     {
      "h": "F",
-     "hl": "Inflación en España",
-     "t": "España. El IPC se moderó al 3,5 por ciento en diciembre, por la caída del precio de los carburantes, informó El Economista esta mañana."
+     "hl": "Investidura en España",
+     "t": "España. Alberto Núñez Feijóo envió una carta a los grupos parlamentarios para iniciar, a partir del 7 de enero, una ronda de contactos de cara a su investidura."
     },
     {
      "h": "M",
-     "t": "Es su cota más baja desde junio. La inflación subyacente se estabilizó en el 2,6 por ciento. El dato corresponde al indicador adelantado del Instituto Nacional de Estadística."
+     "t": "Fuentes del Partido Popular dijeron que Bildu no será contactado, por no condenar los años de sufrimiento del terrorismo. El equipo del PP en el Congreso organizará el calendario."
     },
     {
      "h": "F",
-     "hl": "Bonos del Tesoro",
-     "t": "Estados Unidos. El economista Lacalle señaló que los rendimientos del Tesoro suben antes de la publicación de las actas de la Reserva Federal."
+     "t": "La sesión de investidura está prevista para el 12 y el 13 de enero. El rey cerró el martes la ronda de consultas y propuso a Feijóo como candidato."
     },
     {
      "h": "M",
-     "t": "Los operadores evalúan una suba de tasas en enero, según su comentario de esta mañana."
+     "hl": "Arancel al cobre",
+     "t": "Estados Unidos. Donald Trump firmó una proclamación para imponer un arancel de 15 por ciento a las importaciones de cobre refinado desde el 1 de enero."
     },
     {
      "h": "F",
-     "hl": "Bolsas europeas",
-     "t": "Europa. Las bolsas desafían las dudas sobre la inteligencia artificial antes de despedir el año, según Cinco Días."
+     "t": "El gravamen subirá a 30 por ciento desde el 1 de enero de 2028, salvo modificación, reducción o revocación expresa, informó El Economista."
     },
     {
      "h": "M",
-     "t": "El Ibex 35 cotiza prácticamente plano, sobre los 19.540 puntos. El petróleo Brent está por debajo de los 90 dólares el barril. El mercado espera hoy las actas de la Fed."
+     "t": "La Casa Blanca invocó motivos de seguridad nacional y la necesidad de reducir la dependencia exterior. La medida se adopta al amparo de la Sección 232 de la ley de expansión comercial de 1962."
     },
     {
      "h": "F",
-     "t": "Los futuros estadounidenses remontan después de las caídas de ayer en Wall Street. Los índices europeos registran subas moderadas, del orden del 0,2 por ciento."
+     "hl": "Cierre en Wall Street",
+     "t": "Mercados. Wall Street cerró el miércoles por tercer día consecutivo en baja, lastrado por el sector tecnológico y por las actas de la Reserva Federal."
     },
     {
      "h": "M",
-     "hl": "Bono francés",
-     "t": "Francia. La incertidumbre política y fiscal disparó la brecha del bono francés con Alemania a los 145 puntos básicos, según El Economista."
+     "t": "El Dow Jones perdió casi 500 puntos y quedó por debajo de los 50.000 puntos, según Business Insider. El Nasdaq bajó 0,83 por ciento, a 24.729 puntos."
+    },
+    {
+     "h": "F",
+     "t": "El S&P 500 cayó 0,84 por ciento, a 7.331 puntos. Las actas de diciembre mostraron el debate interno de la Fed sobre las tasas. Cinco Días informó que las bolsas europeas también recortaban en la última sesión del año."
+    },
+    {
+     "h": "M",
+     "hl": "Actividad en China",
+     "t": "China. El índice oficial de gerentes de compras de la industria manufacturera subió a 49,5 en diciembre, una décima más que en noviembre."
+    },
+    {
+     "h": "F",
+     "t": "El dato sigue por debajo de 50, el umbral que separa la expansión de la contracción. La Oficina Nacional de Estadística lo publicó este jueves."
+    },
+    {
+     "h": "M",
+     "t": "El índice de actividad no manufacturera subió a 50, a la línea de equilibrio. El PMI compuesto de producción quedó en 50,4. La producción manufacturera se mantuvo en expansión, con un índice de 51,2."
+    },
+    {
+     "h": "F",
+     "hl": "Avalancha en Cachemira",
+     "t": "Asia. La BBC informó que se teme que haya decenas de muertos después de que una avalancha sepultara una aldea en la Cachemira india."
+    },
+    {
+     "h": "M",
+     "t": "El miércoles, Europa Press había informado que la cifra de muertos por las avalanchas y las grandes nevadas en Jammu y Cachemira había ascendido a 28."
     },
     {
      "h": "F",
      "hl": "Petróleo ruso",
-     "t": "Energía. El crudo Urales del Mar Negro cotiza a 48 dólares con 27 centavos el barril, según datos de Argus Media recogidos por El Economista."
-    },
-    {
-     "h": "M",
-     "t": "El mismo crudo en el Mar Báltico se ubica en 50 dólares con 22 centavos. Los abundantes envíos desde Oriente Medio aumentan la oferta alternativa."
-    },
-    {
-     "h": "F",
-     "hl": "Cuba y región",
-     "t": "Cuba. El presidente de Brasil, Lula da Silva, llamó al presidente de Cuba después del ataque de Estados Unidos y criticó la omisión de la ONU, según Exame."
-    },
-    {
-     "h": "M",
-     "t": "La presidenta de México, Claudia Sheinbaum, condenó los ataques y los calificó de violación del derecho internacional. Pidió a Washington abstenerse de nuevas acciones militares."
-    },
-    {
-     "h": "F",
-     "t": "Donald Trump dijo que Estados Unidos usará cualquier medio necesario y que no pedirá autorización ni se disculpará por el uso de la fuerza, según SBT News."
-    },
-    {
-     "h": "M",
-     "t": "En La Habana fue detenido un líder opositor cubano tras el ataque contra instalaciones militares, informó Telemundo."
-    },
-    {
-     "h": "F",
-     "hl": "Protestas por Cuba",
-     "t": "Hubo manifestaciones de apoyo a Cuba en Brasil, Alemania, España, Grecia, Italia, Inglaterra, Turquía y Francia, según Reuters, citada por Agência Brasil."
-    },
-    {
-     "h": "M",
-     "hl": "Ley de deforestación",
-     "t": "Unión Europea. La ley antidesforestación empieza a regir, con un impasse en el rastreo del agro brasileño, según Folha."
-    },
-    {
-     "h": "F",
-     "t": "El bloque exigirá comprobar que productos como soja, café, carne y madera no provienen de áreas desmontadas desde 2021."
-    },
-    {
-     "h": "M",
-     "hl": "Fondos y ETF",
-     "t": "Mercados. El dinero sale de los fondos clásicos y entra en los ETF, según Cárpatos."
-    },
-    {
-     "h": "F",
-     "t": "En una sola semana entraron 80.500 millones de dólares en ETF de bolsa y salieron 45.900 millones de los fondos tradicionales."
+     "t": "Energía. El crudo Urales del mar Negro cotizaba a 48 dólares con 27 centésimos el barril, por debajo de los 50 dólares, según El Economista."
     }
    ]
   },
@@ -373,32 +304,32 @@
     },
     {
      "h": "F",
-     "hl": "Mascota vaticana",
-     "t": "Vaticano. Max, un chow chow blanco, se convirtió en la mascota del papa León XIV y de la Santa Sede."
+     "hl": "Gordo de fin de año",
+     "t": "Lotería. El número 07597 se llevó el primer premio del Gordo de Fin de Año, de 160 millones de pesos."
     },
     {
      "h": "M",
-     "t": "Vatican News informó que el nombre alude al título latino del papa, Pontifex Maximus. El cachorro nació el 19 de junio, aniversario de la ordenación sacerdotal de León XIV."
+     "t": "El sorteo se realizó anoche, miércoles 30. El premio equivale a unos 3 millones 800 mil dólares, según Montevideo Portal."
     },
     {
      "h": "F",
-     "t": "Está al cuidado de toda la casa pontificia, integrada por los dos secretarios del papa y cinco monjas. No es la mascota personal del pontífice, según Telemundo."
+     "t": "El billete se vendió en Montevideo, en la agencia número 260. El segundo premio, de 50 millones de pesos, correspondió al 29762. El tercero, de 4 millones, fue para el 27820."
     },
     {
      "h": "M",
      "hl": "Cierre informativo",
-     "t": "Hasta aquí la edición de las 6 de la mañana de Radio CX20, el informativo. Soy Laura Méndez."
+     "t": "Hasta aquí la edición de las 6 de la mañana de Radio CX20, el informativo. Soy Andrés Ferreira."
     },
     {
      "h": "F",
-     "t": "Y quien les habla, Andrés Ferreira. Gracias por la compañía. Que tengan un buen miércoles."
+     "t": "Y quien les habla, Laura Méndez. Gracias por la compañía. Que tengan un buen jueves, y un buen cierre de año."
     }
    ]
   }
  ],
  "sources": [
   {
-   "title": "METAR Carrasco SUMU, 30 de diciembre 05:00",
+   "title": "METAR Carrasco SUMU, 31 de diciembre 05:00",
    "url": "https://aviationweather.gov/api/data/metar?ids=SUMU&format=json"
   },
   {
@@ -406,161 +337,117 @@
    "url": "https://www.inumet.gub.uy/tiempo/pronostico"
   },
   {
-   "title": "Inumet: advertencia naranja y amarilla",
+   "title": "Inumet: sin advertencia vigente",
    "url": "https://www.inumet.gub.uy/alerta"
   },
   {
-   "title": "Inumet en X: advertencia en curso",
-   "url": "https://x.com/Inumet_/status/2138185109198999886"
+   "title": "Inumet en X: cese de advertencias",
+   "url": "https://x.com/Inumet_/status/2138466983125438577"
   },
   {
-   "title": "la diaria: Tribunal de Cuentas y acuerdo Antel-Tenfield",
-   "url": "https://ladiaria.com.uy/politica/articulo/2026/12/tribunal-de-cuentas-observo-por-cuatro-votos-contra-tres-el-acuerdo-de-antel-con-tenfield-pero-la-empresa-estatal-lo-ratificara/"
+   "title": "El Cronista: aumento provisorio de jubilaciones",
+   "url": "https://www.cronista.com/uruguay/economia-uy/jubilaciones-y-pensiones-tendran-un-aumento-provisorio-de-551-en-enero/"
   },
   {
-   "title": "Búsqueda: empresariado y 2027",
-   "url": "https://www.busqueda.com.uy/economia/el-empresariado-proyecta-cauto-optimismo-el-2027-segun-sondeo-busqueda-n5421042"
+   "title": "Caras y Caretas: aumento de jubilaciones",
+   "url": "https://x.com/CarasyCaretasuy/status/2138543294619505005"
   },
   {
-   "title": "La R: cierre del Vilardebó",
-   "url": "https://grupormultimedio.com/el-cierre-del-vilardebo-abrio-un-debate-sobre-los-recursos-y-la-continuidad-de-la-atencion-en-salud-mental-id215105/"
+   "title": "Intendencia de Montevideo: ajuste del boleto",
+   "url": "https://montevideo.gub.uy/noticias/ajuste-anual-del-boleto-del-sistema-urbano"
   },
   {
-   "title": "La R: caso MiDinero",
-   "url": "https://grupormultimedio.com/cabildo-abierto-e-identidad-soberana-cuestionan-la-falta-de-convocatoria-parlamentaria-por-caso-midinero-id215097/"
+   "title": "MIEM: combustibles sin cambios en enero",
+   "url": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/precios-combustibles-se-mantienen-sin-cambios-enero-2027"
   },
   {
-   "title": "La R: cúpula del Ejército",
-   "url": "https://grupormultimedio.com/el-ejercito-renueva-su-cupula-de-mandos-con-seis-ascensos-a-general-y-desplaza-a-la-fau-en-el-esmade-id215112/"
+   "title": "Telenoche: balance de Rodrigo Arim",
+   "url": "https://www.telenoche.com.uy/nacionales/rodrigo-arim-hizo-un-balance-del-2026-y-adelanto-las-prioridades-del-gobierno-el-proximo-ano-n5409268"
   },
   {
-   "title": "Telemundo: rapiña en Salto",
-   "url": "https://www.teledoce.com/telemundo/policiales/rapina-millonaria-a-comercio-en-salto-policia-recupero-armas-prendas-policiales-y-mas-de-1-300-000/"
+   "title": "Montevideo Portal: Cosse y Sánchez en Salto",
+   "url": "https://www.montevideo.com.uy/Noticias/Cosse-y-Sanchez-en-Salto-tras-muertes-por-El-Nino--Me-llevo-solidaridad-mucho-trabajo--uc987266"
   },
   {
-   "title": "Telemundo: triple asesinato de Santa Lucía",
-   "url": "https://www.teledoce.com/telemundo/policiales/imputaron-a-uno-de-los-delincuentes-detras-del-triple-asesinato-de-santa-lucia-continua-la-busqueda-del-otro-presunto-homicida/"
+   "title": "El Economista: muerte en el puerto de Colonia",
+   "url": "https://eleconomista.com.ar/actualidad/un-muerto-incidente-remolcador-barco-buquebus-dijo-empresa-quien-era-victima-n100991"
   },
   {
-   "title": "Telemundo: contenedores desbordados",
-   "url": "https://x.com/TelemundoUY/status/2138188087180308605"
+   "title": "Ministerio del Interior: ingresos migratorios",
+   "url": "https://www.gub.uy/ministerio-interior/comunicacion/noticias/uruguay-registro-239687-ingresos-entre-20-29-diciembre"
   },
   {
-   "title": "Telemundo: alerta por semillas tóxicas",
-   "url": "https://x.com/TelemundoUY/status/2138064820620656882"
+   "title": "Telemundo: Pereira sobre Cuba",
+   "url": "https://www.teledoce.com/telemundo/nacionales/acaso-michelini-o-wilson-pidieron-que-se-invadiera-uruguay-pereira-dijo-que-son-los-cubanos-los-que-deben-resolver-su-futuro/"
   },
   {
-   "title": "UyPress: alerta por semillas tóxicas",
-   "url": "https://x.com/uypress/status/2138093607169233068"
+   "title": "Carlo Seisdedos: ciberataques en Italia",
+   "url": "https://x.com/CarloSeisdedos/status/2138548572580712681"
   },
   {
-   "title": "Sinae: personas desplazadas",
-   "url": "https://x.com/sinae_oficial/status/2138006859189506266"
+   "title": "Bloomberg: Italia y el salto de ciberataques",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election"
   },
   {
-   "title": "Telemundo: rescate en Punta Ballena",
-   "url": "https://x.com/TelemundoUY/status/2138195133527196069"
+   "title": "Folha: Lula sanciona la ley del streaming",
+   "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/lula-sanciona-pl-do-streaming-com-vetos-a-brechas-na-cota-de-conteudo-nacional.shtml"
   },
   {
-   "title": "Teletime: Anatel y Norma 4",
-   "url": "https://x.com/TeletimeNews/status/2138115982191481050"
+   "title": "Teletime: ley del streaming",
+   "url": "https://x.com/TeletimeNews/status/2138244293819297986"
   },
   {
-   "title": "la diaria: intentos de ciberataques en Uruguay",
-   "url": "https://ladiaria.com.uy/futuro/articulo/2026/12/uruguay-registro-482-millones-de-intentos-de-ciberataques-mientras-que-la-ia-democratizo-el-cibercrimen-advierte-empresa/"
+   "title": "Ministerio de Cultura de Brasil: vetos al streaming",
+   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/vetos-ao-pl-do-streaming-fortalecem-a-producao-audiovisual-independente-e-dao-efetividade-a-cota-de-obras-brasileiras"
   },
   {
-   "title": "Carlo Seisdedos: detenido por el hackeo a la DGT",
-   "url": "https://x.com/CarloSeisdedos/status/2138180842715271649"
+   "title": "El Debate: Feijóo y la ronda de contactos",
+   "url": "https://www.eldebate.com/espana/20261231/feijoo-pide-grupos-iniciar-partir-dia-7-contactos-investidura_496855.html"
   },
   {
-   "title": "Exame: fin de la escala 6x1 y constructoras",
-   "url": "https://exame.com/bussola/fim-da-escala-6x1-veja-como-a-nova-jornada-pode-afetar-as-construtoras/"
+   "title": "El País: Feijóo desde el 7 de enero",
+   "url": "https://x.com/el_pais/status/2138558911133192410"
   },
   {
-   "title": "Exame: escala 6x1 en otros países",
-   "url": "https://x.com/exame/status/2138121341668602266"
+   "title": "El Economista: arancel al cobre refinado",
+   "url": "https://www.eleconomista.es/economia/noticias/14041491/12/26/trump-impone-un-arancel-del-15-al-cobre-refinado-desde-el-1-de-enero-que-subira-al-30-en-2028.html"
   },
   {
-   "title": "Techmeme: Google y chips de Nvidia",
-   "url": "https://x.com/Techmeme/status/2138168538687045969"
+   "title": "Business Insider: cierre de Wall Street",
+   "url": "https://www.businessinsider.es/mercados/dow-jones-pierde-500-puntos-tercer-dia-caidas-wall-street-sp500-anthropic-bloqueo-spacex-grok-actas-fed_7079083_0.html"
   },
   {
-   "title": "MZ Investimentos: Alphabet y chips",
-   "url": "https://x.com/MZInvestimentos/status/2138112075457298850"
+   "title": "Cinco Días: bolsas en la última sesión del año",
+   "url": "https://x.com/CincoDiascom/status/2138549597983183348"
   },
   {
-   "title": "Andro4all: antena de Starlink",
-   "url": "https://x.com/andro4all/status/2138176277664157829"
+   "title": "Oficina Nacional de Estadística de China: PMI de diciembre",
+   "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966219.html"
   },
   {
-   "title": "la diaria: cable de Antel en Rivera",
-   "url": "https://x.com/ladiaria/status/2138073765707694418"
+   "title": "BBC: avalancha en Cachemira",
+   "url": "https://x.com/BBCWorld/status/2138558686289100991"
   },
   {
-   "title": "Banda Ancha: Lunarlink",
-   "url": "https://bandaancha.eu/articulos/starlink-pide-permiso-desplegar-12047"
-  },
-  {
-   "title": "El Economista: IPC de diciembre",
-   "url": "https://www.eleconomista.es/economia/noticias/14041066/12/26/el-ipc-se-modera-al-35-en-diciembre-por-la-caida-del-precio-de-los-carburantes-y-firma-su-cota-mas-baja-desde-junio.html"
-  },
-  {
-   "title": "INE España: indicador adelantado del IPC",
-   "url": "https://www.ine.es/dyngs/Prensa/adIPC1226.htm"
-  },
-  {
-   "title": "Daniel Lacalle: rendimientos del Tesoro",
-   "url": "https://x.com/dlacalle_IA/status/2138187577492443218"
-  },
-  {
-   "title": "Cinco Días: bolsas antes del cierre del año",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html"
-  },
-  {
-   "title": "El Economista: brecha del bono francés",
-   "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14040683/12/26/la-incertidumbre-politica-y-fiscal-dispara-la-brecha-del-bono-frances-con-alemania-a-los-145-puntos-basicos.html"
+   "title": "Europa Press: muertos por avalanchas en Cachemira",
+   "url": "https://www.europapress.es/internacional/noticia-aumentan-28-muertos-avalanchas-provocadas-grandes-nevadas-cachemira-india-20261230114155.html"
   },
   {
    "title": "El Economista: petróleo ruso",
    "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14041088/12/26/el-mundo-empieza-a-abandonar-de-nuevo-el-petroleo-ruso-ante-el-caudal-que-viaja-por-oriente-medio-y-su-barril-de-referencia-se-hunde-hasta-perforar-los-50-dolares.html"
   },
   {
-   "title": "Exame: Lula llama al presidente de Cuba",
-   "url": "https://x.com/exame/status/2138116787585589649"
+   "title": "Montevideo Portal: Gordo de Fin de Año",
+   "url": "https://www.montevideo.com.uy/Noticias/Gordo-de-Fin-de-Ano-2026-cuales-fueron-los-numeros-ganadores-y-cuanto-dinero-se-repartio-uc987281"
   },
   {
-   "title": "Sheinbaum condena ataques a Cuba",
-   "url": "https://x.com/ocafezinho/status/2138134416459272663"
-  },
-  {
-   "title": "SBT News: Trump sobre Cuba",
-   "url": "https://x.com/sbtnews/status/2138183312959242389"
-  },
-  {
-   "title": "Telemundo: detención de líder opositor cubano",
-   "url": "https://www.teledoce.com/telemundo/internacionales/detienen-en-la-habana-al-lider-opositor-cubano-tras-el-ataque-de-estados-unidos-contra-instalaciones-militares/"
-  },
-  {
-   "title": "Agência Brasil: protestas por Cuba",
-   "url": "https://x.com/agenciabrasil/status/2138113434738684304"
-  },
-  {
-   "title": "Folha: ley europea de deforestación",
-   "url": "https://c-level.folha.uol.com.br/agro/2026/12/lei-antidesmatamento-da-europa-comeca-a-valer-sob-impasse-no-rastreamento-do-agro-brasileiro.shtml"
-  },
-  {
-   "title": "José Luis Cárpatos: fondos y ETF",
-   "url": "https://x.com/carpatos/status/2138195257519124921"
-  },
-  {
-   "title": "Telemundo: Max, el chow chow del Vaticano",
-   "url": "https://www.teledoce.com/telemundo/internacionales/max-el-chow-chow-blanco-que-se-convirtio-en-la-mascota-del-papa-leon-xiv-y-del-vaticano/"
+   "title": "Cadena del Mar: agencia del billete ganador",
+   "url": "https://x.com/cadenadelmar2/status/2138447430589018453"
   }
  ],
  "audio": {
-  "url": "https://raw.githubusercontent.com/ismaelsaldivia/radio-cx20-datos/main/audio/cx20-6523b1f127.mp3",
-  "duration": 503.35,
+  "url": "https://raw.githubusercontent.com/ismaelsaldivia/radio-cx20-datos/main/audio/cx20-efceb1ffcb.mp3",
+  "duration": 473.24,
   "format": "mp3",
   "voices": {
    "M": "es-UY-MateoNeural",
@@ -572,481 +459,397 @@
     "b": 0,
     "l": 0,
     "start": 4.56,
-    "end": 10.7
+    "end": 10.74
    },
    {
     "b": 0,
     "l": 1,
-    "start": 10.87,
-    "end": 16.47
+    "start": 10.91,
+    "end": 15.09
    },
    {
     "b": 0,
     "l": 2,
-    "start": 16.64,
-    "end": 22.06
+    "start": 15.26,
+    "end": 20.86
    },
    {
     "b": 0,
     "l": 3,
-    "start": 22.23,
-    "end": 27.5
+    "start": 21.03,
+    "end": 27.97
    },
    {
     "b": 0,
     "l": 4,
-    "start": 27.67,
-    "end": 33.37
+    "start": 28.14,
+    "end": 32.76
    },
    {
     "b": 0,
     "l": 5,
-    "start": 33.54,
-    "end": 41.14
+    "start": 32.93,
+    "end": 40.02
    },
    {
     "b": 0,
     "l": 6,
-    "start": 41.31,
-    "end": 49.23
+    "start": 40.19,
+    "end": 46.82
    },
    {
     "b": 0,
     "l": 7,
-    "start": 49.4,
-    "end": 57.78
+    "start": 46.99,
+    "end": 53.58
    },
    {
     "b": 0,
     "l": 8,
-    "start": 57.95,
-    "end": 61.5
+    "start": 53.75,
+    "end": 59.81
    },
    {
     "b": 0,
     "l": 9,
-    "start": 61.67,
-    "end": 69.19
+    "start": 59.98,
+    "end": 67.49
    },
    {
     "b": 0,
     "l": 10,
-    "start": 69.36,
-    "end": 78.43
+    "start": 67.66,
+    "end": 74.04
    },
    {
     "b": 0,
     "l": 11,
-    "start": 78.6,
-    "end": 86.04
-   },
-   {
-    "b": 0,
-    "l": 12,
-    "start": 86.21,
-    "end": 92.29
-   },
-   {
-    "b": 0,
-    "l": 13,
-    "start": 92.46,
-    "end": 99.15
-   },
-   {
-    "b": 0,
-    "l": 14,
-    "start": 99.32,
-    "end": 106.82
-   },
-   {
-    "b": 0,
-    "l": 15,
-    "start": 106.99,
-    "end": 112.83
-   },
-   {
-    "b": 0,
-    "l": 16,
-    "start": 113.0,
-    "end": 121.56
+    "start": 74.21,
+    "end": 77.29
    },
    {
     "b": 1,
     "l": 0,
-    "start": 122.71,
-    "end": 123.2
+    "start": 78.44,
+    "end": 78.81
    },
    {
     "b": 1,
     "l": 1,
-    "start": 123.37,
-    "end": 129.74
+    "start": 78.98,
+    "end": 84.59
    },
    {
     "b": 1,
     "l": 2,
-    "start": 129.91,
-    "end": 136.38
+    "start": 84.76,
+    "end": 91.63
    },
    {
     "b": 1,
     "l": 3,
-    "start": 136.55,
-    "end": 142.54
+    "start": 91.8,
+    "end": 99.59
    },
    {
     "b": 1,
     "l": 4,
-    "start": 142.71,
-    "end": 147.99
+    "start": 99.76,
+    "end": 104.29
    },
    {
     "b": 1,
     "l": 5,
-    "start": 148.16,
-    "end": 155.51
+    "start": 104.46,
+    "end": 114.27
    },
    {
     "b": 1,
     "l": 6,
-    "start": 155.68,
-    "end": 162.1
+    "start": 114.44,
+    "end": 123.65
    },
    {
     "b": 1,
     "l": 7,
-    "start": 162.27,
-    "end": 168.79
+    "start": 123.82,
+    "end": 127.32
    },
    {
     "b": 1,
     "l": 8,
-    "start": 168.96,
-    "end": 174.44
+    "start": 127.49,
+    "end": 134.97
    },
    {
     "b": 1,
     "l": 9,
-    "start": 174.61,
-    "end": 179.87
+    "start": 135.14,
+    "end": 148.42
    },
    {
     "b": 1,
     "l": 10,
-    "start": 180.04,
-    "end": 187.41
+    "start": 148.59,
+    "end": 155.64
    },
    {
     "b": 1,
     "l": 11,
-    "start": 187.58,
-    "end": 192.32
+    "start": 155.81,
+    "end": 162.55
    },
    {
     "b": 1,
     "l": 12,
-    "start": 192.49,
-    "end": 199.64
+    "start": 162.72,
+    "end": 170.58
    },
    {
     "b": 1,
     "l": 13,
-    "start": 199.81,
-    "end": 205.47
+    "start": 170.75,
+    "end": 177.95
    },
    {
     "b": 1,
     "l": 14,
-    "start": 205.64,
-    "end": 213.04
+    "start": 178.12,
+    "end": 185.53
    },
    {
     "b": 1,
     "l": 15,
-    "start": 213.21,
-    "end": 219.3
+    "start": 185.7,
+    "end": 196.32
    },
    {
     "b": 1,
     "l": 16,
-    "start": 219.47,
-    "end": 224.06
+    "start": 196.49,
+    "end": 200.57
    },
    {
     "b": 1,
     "l": 17,
-    "start": 224.23,
-    "end": 228.5
+    "start": 200.74,
+    "end": 208.08
    },
    {
     "b": 1,
     "l": 18,
-    "start": 228.67,
-    "end": 234.47
+    "start": 208.25,
+    "end": 216.03
    },
    {
     "b": 1,
     "l": 19,
-    "start": 234.64,
-    "end": 241.7
+    "start": 216.2,
+    "end": 222.66
    },
    {
     "b": 1,
     "l": 20,
-    "start": 241.87,
-    "end": 249.81
+    "start": 222.83,
+    "end": 230.26
    },
    {
     "b": 1,
     "l": 21,
-    "start": 249.98,
-    "end": 254.37
+    "start": 230.43,
+    "end": 241.72
    },
    {
     "b": 1,
     "l": 22,
-    "start": 254.54,
-    "end": 258.12
+    "start": 241.89,
+    "end": 247.54
+   },
+   {
+    "b": 1,
+    "l": 23,
+    "start": 247.71,
+    "end": 254.76
    },
    {
     "b": 2,
     "l": 0,
-    "start": 259.27,
-    "end": 260.7
+    "start": 255.91,
+    "end": 257.34
    },
    {
     "b": 2,
     "l": 1,
-    "start": 260.87,
-    "end": 268.71
+    "start": 257.51,
+    "end": 263.01
    },
    {
     "b": 2,
     "l": 2,
-    "start": 268.88,
-    "end": 274.62
+    "start": 263.18,
+    "end": 270.37
    },
    {
     "b": 2,
     "l": 3,
-    "start": 274.79,
-    "end": 278.05
+    "start": 270.54,
+    "end": 279.38
    },
    {
     "b": 2,
     "l": 4,
-    "start": 278.22,
-    "end": 283.02
+    "start": 279.55,
+    "end": 285.27
    },
    {
     "b": 2,
     "l": 5,
-    "start": 283.19,
-    "end": 289.85
+    "start": 285.44,
+    "end": 294.66
    },
    {
     "b": 2,
     "l": 6,
-    "start": 290.02,
-    "end": 295.44
+    "start": 294.83,
+    "end": 304.04
    },
    {
     "b": 2,
     "l": 7,
-    "start": 295.61,
-    "end": 303.1
-   },
-   {
-    "b": 2,
-    "l": 8,
-    "start": 303.27,
-    "end": 308.99
-   },
-   {
-    "b": 2,
-    "l": 9,
-    "start": 309.16,
-    "end": 315.35
-   },
-   {
-    "b": 2,
-    "l": 10,
-    "start": 315.52,
-    "end": 318.92
-   },
-   {
-    "b": 2,
-    "l": 11,
-    "start": 319.09,
-    "end": 323.85
-   },
-   {
-    "b": 2,
-    "l": 12,
-    "start": 324.02,
-    "end": 328.88
-   },
-   {
-    "b": 2,
-    "l": 13,
-    "start": 329.05,
-    "end": 337.45
+    "start": 304.21,
+    "end": 311.2
    },
    {
     "b": 3,
     "l": 0,
-    "start": 338.6,
-    "end": 339.64
+    "start": 312.35,
+    "end": 313.4
    },
    {
     "b": 3,
     "l": 1,
-    "start": 339.81,
-    "end": 346.71
+    "start": 313.57,
+    "end": 321.11
    },
    {
     "b": 3,
     "l": 2,
-    "start": 346.88,
-    "end": 354.64
+    "start": 321.28,
+    "end": 328.64
    },
    {
     "b": 3,
     "l": 3,
-    "start": 354.81,
-    "end": 360.84
+    "start": 328.81,
+    "end": 335.4
    },
    {
     "b": 3,
     "l": 4,
-    "start": 361.01,
-    "end": 364.62
+    "start": 335.57,
+    "end": 341.89
    },
    {
     "b": 3,
     "l": 5,
-    "start": 364.79,
-    "end": 370.15
+    "start": 342.06,
+    "end": 349.37
    },
    {
     "b": 3,
     "l": 6,
-    "start": 370.32,
-    "end": 379.08
+    "start": 349.54,
+    "end": 358.95
    },
    {
     "b": 3,
     "l": 7,
-    "start": 379.25,
-    "end": 386.63
+    "start": 359.12,
+    "end": 366.09
    },
    {
     "b": 3,
     "l": 8,
-    "start": 386.8,
-    "end": 393.31
+    "start": 366.26,
+    "end": 375.58
    },
    {
     "b": 3,
     "l": 9,
-    "start": 393.48,
-    "end": 400.89
+    "start": 375.75,
+    "end": 388.15
    },
    {
     "b": 3,
     "l": 10,
-    "start": 401.06,
-    "end": 407.78
+    "start": 388.32,
+    "end": 394.69
    },
    {
     "b": 3,
     "l": 11,
-    "start": 407.95,
-    "end": 415.39
+    "start": 394.86,
+    "end": 401.59
    },
    {
     "b": 3,
     "l": 12,
-    "start": 415.56,
-    "end": 423.15
+    "start": 401.76,
+    "end": 412.46
    },
    {
     "b": 3,
     "l": 13,
-    "start": 423.32,
-    "end": 430.43
+    "start": 412.63,
+    "end": 418.45
    },
    {
     "b": 3,
     "l": 14,
-    "start": 430.6,
-    "end": 435.24
+    "start": 418.62,
+    "end": 424.64
    },
    {
     "b": 3,
     "l": 15,
-    "start": 435.41,
-    "end": 444.33
-   },
-   {
-    "b": 3,
-    "l": 16,
-    "start": 444.5,
-    "end": 449.75
-   },
-   {
-    "b": 3,
-    "l": 17,
-    "start": 449.92,
-    "end": 455.93
-   },
-   {
-    "b": 3,
-    "l": 18,
-    "start": 456.1,
-    "end": 460.44
-   },
-   {
-    "b": 3,
-    "l": 19,
-    "start": 460.61,
-    "end": 467.6
+    "start": 424.81,
+    "end": 432.79
    },
    {
     "b": 4,
     "l": 0,
-    "start": 468.75,
-    "end": 470.21
+    "start": 433.94,
+    "end": 435.4
    },
    {
     "b": 4,
     "l": 1,
-    "start": 470.38,
-    "end": 475.94
+    "start": 435.57,
+    "end": 441.88
    },
    {
     "b": 4,
     "l": 2,
-    "start": 476.11,
-    "end": 484.25
+    "start": 442.05,
+    "end": 448.22
    },
    {
     "b": 4,
     "l": 3,
-    "start": 484.42,
-    "end": 492.07
+    "start": 448.39,
+    "end": 460.81
    },
    {
     "b": 4,
     "l": 4,
-    "start": 492.24,
-    "end": 496.84
+    "start": 460.98,
+    "end": 465.61
    },
    {
     "b": 4,
     "l": 5,
-    "start": 497.01,
-    "end": 501.45
+    "start": 465.78,
+    "end": 471.34
    }
   ]
  }
